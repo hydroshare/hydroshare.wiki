@@ -1,8 +1,8 @@
-# Building a Hydroshare Development Environment
+# Building a HydroShare Development Environment
 
 ## Purpose of this document
 
-This document has been created to provide the recipe for creating a HydroShare development enviroment from scratch as it evolves based on developer feedback.
+This document has been created to provide the recipe for creating a HydroShare development environment from scratch as it evolves based on developer feedback.
 
 ### Overview
 
@@ -19,7 +19,9 @@ This document has been created to provide the recipe for creating a HydroShare d
 		- PyCharm (Sun Java)
 		- kdiff3
 		- vim
-1. Post-Build Conf
+1. Post-Build Configuration
+	1. PyCharm license
+	1. Git configuration
 
 
 <!-- Pandoc compilation notes
@@ -28,7 +30,7 @@ to pdf: $ pandoc -V geometry:margin=1in <source>.md -o <output>.pdf
 
 ## VirtualBox
 
-Devlopment VM is created using VirtualBox ([Download VirtualBox](https://www.virtualbox.org/wiki/Downloads)).
+Development VM is created using VirtualBox ([Download VirtualBox](https://www.virtualbox.org/wiki/Downloads)).
 In this example we are using version 4.3.16
 
 ![VirtualBox Version](images/virtualboxversion.png)
@@ -69,7 +71,7 @@ Choose **Dynamically allocated**.
 
 ### File location and size
 
-Default is 8 GB, we've increased this to **16 GB** in order to accomodate local building of Docker images within the Guest.
+Default is 8 GB, we've increased this to **16 GB** in order to accommodate local building of Docker images within the Guest.
 
 ![VirtualBox Disk Allocation](images/virtualboxhd4.png)
 
@@ -258,7 +260,7 @@ Java(TM) SE Runtime Environment (build 1.8.0_20-b26)
 Java HotSpot(TM) 64-Bit Server VM (build 25.20-b23, mixed mode)
 ```
 
-### PyCharm Professional Edition
+### Preferred - PyCharm Professional Edition
 
 Install Pycharm (Professional Edition)
 
@@ -278,13 +280,13 @@ $ ./pycharm.sh
 
 ![PyCharm Install Linux](images/pycharminstalllinux.png)
 
-At this point a window will pop-up asking for your PyCharm license infomration. This is the license key that was sent to you in a private email by the project PI, or other person in charge of distributing the license.
+At this point a window will pop-up asking for your PyCharm license information. This is the license key that was sent to you in a private email by the project PI, or other person in charge of distributing the license.
 
-If you do not have a valid licence, you can use the information below to install the community edition of PyCharm.
+If you do not have a valid license, you can use the information below to install the community edition of PyCharm.
 
 ![PyCharm Professional License](images/pycharmprofessionallicense.png)
 
-### PyCharm Community Edition
+### Optional - PyCharm Community Edition
 
 Install PyCharm (Community Edition)
 
