@@ -1,8 +1,31 @@
-# Building a HydroShare Development Environment
+# Building HydroShare Development Environment
 
 ## Purpose of this document
 
+---
+
 This document has been created to provide the recipe for creating a HydroShare development environment from scratch as it evolves based on developer feedback.
+
+## Pre-built image
+
+As this "recipe" gets iterated upon and updated, a pre-built image will also be available for users to download directly if they prefer.
+
+### Current hydrodev image
+* Date released: **10-06-2014**
+* Image size: **2.4 GB**
+* Link to image: **[Download](http://people.renci.org/~stealey/hydroshare/hydrodev_10-06-2014.zip)**
+
+### Installation notes
+* Unzip image contents to your **_VirtualBox VMs_** directory
+* From VirtualBox UI, choose **_Machine > Add_** and select the newly unzipped image
+* From VirtualBox UI, choose **_Start_**
+* Windows users may receive a **USB 2** related error. To fix this, from the VirtualBox UI, choose **_Settings > Ports > USB: Uncheck the "Enable USB 2.0 (EHCI) Controller"_**
+	* Screenshots of this to be added at a later date
+
+
+---
+
+## Building HydroShare development environment (hydrodev) from scratch
 
 ### Overview
 
