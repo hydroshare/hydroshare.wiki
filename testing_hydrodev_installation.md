@@ -119,7 +119,7 @@ From here forward, this prompt will be referred to using the `$` symbol, and sho
 		hydroshare_dockerworker_1    celery worker -A hydroshar ...   Up     
 	```
 	
-1. Open a browser **inside of the VM**, and check the followign URLs.
+1. Open a browser **inside of the VM**, and check the following URLs.
 	- **Main Page:** 127.0.0.1:8000/
 	
 	If you receive a **Page not found (404)** page, then the service is running correctly. The (404) error is due to the database not yet being restored.
