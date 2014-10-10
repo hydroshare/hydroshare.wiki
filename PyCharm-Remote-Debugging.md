@@ -47,7 +47,7 @@ pydevd.settrace('172.17.42.1', port=21000, suspend=False)
 frm = FilterForm(data=request.REQUEST)
 ```
 ### Step-4: Start the PyCharm Debug Server
-* From the PyCharm Run menu, select option "Debug 'HS_Remote_Debug'"  At this point within PyCharm debug window you should see the following output:
+* From the PyCharm Run menu, select option "Debug 'HS_Remote_Debug'"  At this point within PyCharm console window you should see the following output:
 
 ```
 Waiting for connection...
