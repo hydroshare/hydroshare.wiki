@@ -14,4 +14,11 @@ Step-1:
 * Check checkbox "Single instance only"
 * Click on the "Apply" button. Then click on "OK" button to close this window.
 
-Step-2:
+Step-2:Mounting PyCharm Debug Modules to Hydroshare Container
+* Create a new new directory called "pycharm-debug" under the /home/hydro/ directory
+* Change the permission for the "pycharm-debug" folder (type: sudo chmod -R 777 pycharm-debug)
+* Unzip the "pycharm-debug.egg" file (located under /home/hydro/pycharm-3.4.1/) to the above "pycharm-debug" folder you created.
+* Open the "fig.yml" file in PyCharm (or any other editor). In the 'volumes:' section of the 'hydroshare:' add the following line (as the last line in this section of the fig.yml):
+- "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
+
+Step-3:
