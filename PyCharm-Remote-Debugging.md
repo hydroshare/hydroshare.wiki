@@ -30,7 +30,7 @@ Step-2:Mounting PyCharm Debug Modules to Hydroshare Container
 <Screenshot to go here>
 
 Step-3:Editing hydroshare code to activate debugging
-* Open the "_init_.py" located under the 'hs_core/views/' in pycharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources"
+* Open the "\_init\_.py" located under the 'hs_core/views/' in pycharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources"
 
 ```
 import sys
