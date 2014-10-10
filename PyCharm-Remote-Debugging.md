@@ -1,4 +1,4 @@
-**Author:Pabitra Dash***
+**Author:Pabitra Dash**
 
 This document is part of the Hydroshare Developers' Guide. This guide describes how to configure PyCharm for remote debugging Hydroshare python code running inside docker container:
 
@@ -9,10 +9,16 @@ Step-1:
 * In the "Name" field type a name for the configuration (.e.g. HS_Remote_Debug).
 * In the "Local host name" field type(the host IP address): 172.17.42.1
 * In the "Port" field type: 21000
+* For the "Path mappings" field click the button (with three dots) to open the Edit Path Mappings window. Click the "+" toolbar button on this window to insert a new row. 
+* Under the "Local path" column type: /home/hydro/hydroshare  
+* Under the "Remote path" colum type: /home/docker/hydroshare
+* Then click OK to close this window
 * Uncheck checkbox "Redirect output to console"
 * Uncheck checkbox "Suspend after connection"
 * Check checkbox "Single instance only"
 * Click on the "Apply" button. Then click on "OK" button to close this window.
+
+<Screenshot to go here>
 
 Step-2:Mounting PyCharm Debug Modules to Hydroshare Container
 * Create a new new directory called "pycharm-debug" under the /home/hydro/ directory
@@ -21,4 +27,41 @@ Step-2:Mounting PyCharm Debug Modules to Hydroshare Container
 * Open the "fig.yml" file in PyCharm (or any other editor). In the 'volumes:' section of the 'hydroshare:' add the following line (as the last line in this section of the fig.yml):
 - "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
 
-Step-3:
+<Screenshot to go here>
+
+Step-3:Editing hydroshare code to activate debugging
+* Open the '__init__.py' located under the 'hs_core/views/' in pycharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources"
+
+```
+import sys
+sys.path.append("/home/docker/pycharm-debug")
+import pydevd
+pydevd.settrace('172.17.42.1', port=21000, suspend=False)
+```
+
+* Put a breakpoint (this is only to test that debugging works) inside the "my_resources" function on the following line:
+
+```
+frm = FilterForm(data=request.REQUEST)
+```
+Step-4: Start the debug server
+* From the PyCharm Run menu, select option "Debug 'HS_Remote_Debug'"  At this point within PyCharm debug window you should see the following output:
+
+```
+Waiting for connection...
+Starting debug server at port 21000
+Use the following code to connect to the debugger:
+import pydevd
+pydevd.settrace('172.17.42.1', port=21000, suspend=False)
+```
+Step-4: Starting Docker Containers
+* Run "fig stop" to stop containers if they are running
+* Run "fig up" to start containers
+* Run "fig ps" to make sure all containers are up
+
+Step-5: Test remote debugging
+* Using the browser navigate to the hydroshare home page. Login to the site.Then select "RESOURCES" menu option. The purpose of selecting this menu option is to run the 4 lines of debugging related code that you put inside the "my_resources" function (as described under Step-3). This allows the code running in the container to connect with PyCharm for remote debugging.
+* At this point you should hit the breakpoint that you set in Step-3.
+
+NOTES: 
+If for any reason you stop the PyCharm debugger and then you restart the PyCharm debugger, you have to stop the containers and then start those containers in order for the debugging to work.
