@@ -27,10 +27,10 @@ Step-2:Mounting PyCharm Debug Modules to Hydroshare Container
 * Open the "fig.yml" file in PyCharm (or any other editor). In the 'volumes:' section of the 'hydroshare:' add the following line (as the last line in this section of the fig.yml):
 - "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
 
-<Screenshot to go here>
+{Screenshot to go here}
 
 Step-3:Editing hydroshare code to activate debugging
-* Open the "\_init\_.py" located under the 'hs_core/views/' in pycharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources"
+* Open the "\__init\__.py" located under the 'hs_core/views/' in pycharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources"
 
 ```
 import sys
