@@ -63,7 +63,15 @@ pydevd.settrace('172.17.42.1', port=21000, suspend=False)
 
 ### Step-5: Test Remote Debugging
 * Using the browser navigate to the hydroshare home page. Login to the site.Then select "RESOURCES" menu option. The purpose of selecting this menu option is to run the 4 lines of debugging setup related code that you put inside the "my_resources" function (as described under Step-3). This allows the code running in the container to connect with PyCharm for remote debugging. Once you execute this debug setup code block (by selecting "RESOURCES" menu option), you can put breakpoints anywhere in python code and be able to hit those breakpoints.
-* At this point you should hit the breakpoint that you set in Step-3.
+* At this point you should hit the breakpoint that you set in Step-3. Also you should see the following PyCharm console output (which indicates that PyCharm is connected to the debugger):
+```
+Waiting for connection...
+Starting debug server at port 21000
+Use the following code to connect to the debugger:
+import pydevd
+pydevd.settrace('172.17.42.1', port=21000, suspend=False)
+Connected to pydev debugger (build 135.1057)
+```
 
 ### NOTES: 
 If for any reason you stop the PyCharm debugger and then you restart the debugger, you have to stop the containers and then start those containers in order for the debugging to work.Then do Step-5.
