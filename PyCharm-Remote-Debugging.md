@@ -66,4 +66,4 @@ pydevd.settrace('172.17.42.1', port=21000, suspend=False)
 * At this point you should hit the breakpoint that you set in Step-3.
 
 ### NOTES: 
-If for any reason you stop the PyCharm debugger and then you restart the PyCharm debugger, you have to stop the containers and then start those containers in order for the debugging to work.
+If for any reason you stop the PyCharm debugger and then you restart the debugger, you have to stop the containers and then start those containers in order for the debugging to work.
