@@ -18,7 +18,7 @@ Step-1:
 * Check checkbox "Single instance only"
 * Click on the "Apply" button. Then click on "OK" button to close this window.
 
-<Screenshot to go here>
+{Screenshot to go here}
 
 Step-2:Mounting PyCharm Debug Modules to Hydroshare Container
 * Create a new new directory called "pycharm-debug" under the /home/hydro/ directory
@@ -30,7 +30,7 @@ Step-2:Mounting PyCharm Debug Modules to Hydroshare Container
 <Screenshot to go here>
 
 Step-3:Editing hydroshare code to activate debugging
-* Open the "__init__.py" located under the 'hs_core/views/' in pycharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources"
+* Open the "_init_.py" located under the 'hs_core/views/' in pycharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources"
 
 ```
 import sys
