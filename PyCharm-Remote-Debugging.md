@@ -26,8 +26,9 @@ This document is part of the Hydroshare Developers' Guide. This guide describes 
 * Change the permission for the "pycharm-debug" folder (type: sudo chmod -R 777 pycharm-debug)
 * Unzip the "pycharm-debug.egg" file (located under /home/hydro/pycharm-3.4.1/) to the above "pycharm-debug" folder you created.
 * Open the "fig.yml" file in PyCharm (or any other editor). In the 'volumes:' section of the 'hydroshare:' add the following line (as the last line in this section of the fig.yml):
-\- "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
-
+```
+- "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
+```
 {Screenshot to go here}
 
 ### Step-3: Editing hydroshare code to activate debugging
