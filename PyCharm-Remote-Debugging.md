@@ -3,20 +3,20 @@
 This document is part of the [Hydroshare Developers' Guide] (https://github.com/hydroshare/hydroshare2/wiki/Hydroshare-Developers'-Guide). This guide describes how to configure PyCharm for remote debugging Hydroshare python code running inside a docker container:
 
 ### Step-1: PyCharm Configuration
-* Start PyCharm. 
-* From Run menu select "Edit Configurations". 
-* In the "Run/Debug Configurations" window click on the Plus (+) toolbar button to create a new debug configuration. 
+* Start PyCharm. Open the "hydroshare" project if it not already loaded. 
+* From the "Run" menu select "Edit Configurations". 
+* In the "Run/Debug Configurations" window click on the "+" toolbar button to create a new debug configuration. 
 * From the "Add New Configuration" dropdown menu, select "Python Remote Debug" option
-* In the "Name" field type a name for the configuration (.e.g. HS_Remote_Debug).
-* In the "Local host name" field type(the host IP address): 172.17.42.1
-* In the "Port" field type: 21000
+* In the "Name" field, type a name for the configuration (.e.g. HS_Remote_Debug).
+* In the "Local host name" field, type(the host IP address): 172.17.42.1
+* In the "Port" field, type: 21000
 * For the "Path mappings" field click the button (with three dots) to open the Edit Path Mappings window. Click the "+" toolbar button on this window to insert a new row. 
-* Under the "Local path" column type: /home/hydro/hydroshare  
-* Under the "Remote path" colum type: /home/docker/hydroshare
-* Then click OK to close this window
-* Uncheck checkbox "Redirect output to console"
-* Uncheck checkbox "Suspend after connection"
-* Check checkbox "Single instance only"
+* Under the "Local path" column, type (this is directory where you have cloned hydroshare): /home/hydro/hydroshare  
+* Under the "Remote path" column, type: /home/docker/hydroshare
+* Then click "OK" to close this window
+* Uncheck the checkbox "Redirect output to console"
+* Uncheck the checkbox "Suspend after connection"
+* Check the checkbox "Single instance only"
 * Click on the "Apply" button. Then click on "OK" button to close this window.
 
 {Screenshot to go here}
