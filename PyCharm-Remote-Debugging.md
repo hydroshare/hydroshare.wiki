@@ -32,7 +32,7 @@ This document is part of the [Hydroshare Developers' Guide] (https://github.com/
 {Screenshot to go here}
 
 ### Step-3: Editing Hydroshare Code to Activate Debugging
-* Open the "\__init\__.py" located under the 'hs_core/views/' in pycharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources"
+* Open the "\__init\__.py" located under the 'hs_core/views/' in PyCharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources"
 
 ```
 import sys
