@@ -1,6 +1,6 @@
 **Author:Pabitra Dash**
 
-This document is part of the Hydroshare Developers' Guide. This guide describes how to configure PyCharm for remote debugging Hydroshare python code running inside docker container:
+This document is part of the [Hydroshare Developers' Guide] (https://github.com/hydroshare/hydroshare2/wiki/Hydroshare-Developers'-Guide). This guide describes how to configure PyCharm for remote debugging Hydroshare python code running inside docker container:
 
 ### Step-1: PyCharm Configuration
 * Start PyCharm. 
