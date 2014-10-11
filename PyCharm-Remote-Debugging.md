@@ -22,7 +22,7 @@ This document is part of the [Hydroshare Developers' Guide] (https://github.com/
 {Screenshot to go here}
 
 ### Step-2:Mounting PyCharm Debug Modules to Hydroshare Container
-* Create a new new directory called "pycharm-debug" under the /home/hydro/ directory
+* Create a new directory called "pycharm-debug" under the "/home/hydro/" directory
 * Change the permission for the "pycharm-debug" folder (type: sudo chmod -R 777 pycharm-debug)
 * Unzip the "pycharm-debug.egg" file (located under /home/hydro/pycharm-3.4.1/) to the above "pycharm-debug" folder you created.
 * Open the "fig.yml" file in PyCharm (or any other editor). In the 'volumes:' section of the 'hydroshare:' add the following line (as the last line in this section of the fig.yml):
