@@ -29,6 +29,9 @@ This document is part of the [Hydroshare Developers' Guide] (https://github.com/
 ```
 - "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
 ```
+
+**NOTE:** Here it is assumed you are also mounting the hydroshare development volume (- "/home/hydro/hydroshare:/home/docker/hydroshare"). Without it PyCharm debugging won't work.
+
 {Screenshot to go here}
 
 ### Step-3: Editing Hydroshare Code to Activate Debugging
