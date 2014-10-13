@@ -61,7 +61,7 @@ pydevd.settrace('172.17.42.1', port=21000, suspend=False)
 ```
 ### Step-4: Starting Docker Containers
 * Run "fig stop" to stop containers if they are running
-* Run "fig up" to recreate/start containers. This should pick changes you made to the fig.yml file.
+* Run "fig up" to recreate/start containers. This should pick changes you made to the fig.yml file in Step-2.
 * Run "fig ps" to make sure all containers are up
 
 ### Step-5: Test Remote Debugging
