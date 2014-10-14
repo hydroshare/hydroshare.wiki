@@ -13,7 +13,7 @@ As this "recipe" gets iterated upon and updated, a pre-built image will also be 
 ### Current hydrodev image
 * Date released: **10-06-2014**
 * Image size: **2.4 GB**
-* Link to image: **[Download](http://hydroshare-distribution.renci.org/public_html/hydrodev_10-06-2014.zip)**
+* Link to image: **[Download](http://distribution.hydroshare.org/public_html/hydrodev_10-06-2014.zip)**
 
 ### Installation notes
 * Unzip image contents to your **_VirtualBox VMs_** directory
