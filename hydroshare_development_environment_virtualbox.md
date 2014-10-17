@@ -62,6 +62,8 @@ Images are updated periodically and created in the format: **_hydrodev_dd_mm_yyy
 
 ### Success!
 
+![VirtulBox hydrodev Running](images/virtualbox_started.png)
+
 If all goes well you should be boot into the new VM
 ![VirtulBox hydrodev Running](images/virtualbox_started.png)
 
