@@ -177,7 +177,7 @@ Prior to moving forward with the software updates it is best to install the Virt
 
 ```
 # install virtualbox guest additions
-$ sudo apt-get install virtualbox-guest-dkms
+$ sudo apt-get install -y virtualbox-guest-dkms
 ```
 
 Reboot VM in order for the updated screen resolution options from virtualbox guest additions to take effect.
@@ -247,6 +247,7 @@ $ sudo groupadd docker
 # If group already exists the ouput will be
 groupadd: group 'docker' already exists
 $ sudo gpasswd -a ${USER} docker
+Adding user hydro to group docker
 $ sudo service docker restart
 docker: unrecognized service
 $ sudo service docker.io restart
@@ -287,15 +288,15 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.20-b23, mixed mode)
 
 Install Pycharm (Professional Edition)
 
-Download the installer from [http://www.jetbrains.com/pycharm/download/](http://www.jetbrains.com/pycharm/download/)
+Download the professional installer from [http://www.jetbrains.com/pycharm/download/](http://www.jetbrains.com/pycharm/download/)
 
-The download will likely be placed in the `/tmp/` directory.
+The download will likely be placed in the `/home/hydro/Downloads` directory.
 
 Next perform the following
 
 ```
-$ mv /tmp/pycharm-professional-3.4.1.tar.gz ~/
-$ tar xfz pycharm-professional-3.4.1.tar.gz
+$ mv /home/hydro/Downloads/pycharm-professional-3.4.1.tar.gz ~/
+$ tar -xzf pycharm-professional-3.4.1.tar.gz
 $ rm pycharm-professional-3.4.1.tar.gz
 $ cd pycharm-3.4.1/bin/
 $ ./pycharm.sh
@@ -344,8 +345,16 @@ $ cat /dev/null > ~/.bash_history && history -c && exit
 This example was built on OS X, and as such the `zip` command requires some arguments to be passed in order to be usable on other platforms such as Windows.
 
 ```
-$ zip -r -X hydrodev.zip <path_to_VirtualBox_VM_folder>
+$ tar -zcvf hydrodev.tar.gz <path_to_VirtualBox_VM_folder>
 ```
+
+Windows
+
+using 7Zip
+
+Right Click > 7-Zip > Add to archive...
+
+
 
 ## Post Deployment Setup
 

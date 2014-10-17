@@ -1,7 +1,7 @@
 Welcome to the Hydroshare wiki! Hydroshare is a online collaboration for sharing data, models, and code related to hydrology and water sciences.
 
 ### On this wiki:
-* [Build HydroShare development environment (hydrodev)](build_hydroshare_dev_environment)
+* [HydroShare Development Environment - VirtualBox](hydroshare_development_environment_virtualbox)
 	* [Testing the hydrodev installation](testing_hydrodev_installation)
 * [[Hydroshare Developers' Guide]]
 * [[Troubleshooting Hydroshare Development]]
