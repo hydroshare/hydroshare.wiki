@@ -40,7 +40,7 @@ Images are updated periodically and created in the format: **_hydrodev_dd_mm_yyy
 ### Current hydrodev image
 * Date released: **10-16-2014**
 * Image size: **2.51 GB**
-* Link to image: **[Download Directory](http://hydroshare-distribution.renci.org/public_html/)**
+* Link to image: **[Download Directory](http://distribution.hydroshare.org/public_html/)**
 
 ### Installation notes
 - Extract the image contents to your **_VirtualBox VMs_** directory
