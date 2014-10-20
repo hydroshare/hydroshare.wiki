@@ -10,13 +10,13 @@ In your Django app for the NetCDFResource, open the 'models.py' file and import 
 
 `# models.py`
 
-`# import any other modules that are necessary for your app`
-
 `from django.contrib.contenttypes.models import ContentType`
 
 `from django.core.exceptions import ObjectDoesNotExist, ValidationError`
 
 `from hs_core.models import AbstractResource, CoreMetaData, AbstractMetadataElement`
+
+`# import any other modules that are necessary for your app`
 
 ##Step-2:
 We will first create our class for the 'NetCDFResource' resource type. This class must implement the following property:
@@ -174,4 +174,3 @@ class NetCDFMetaData(CoreMetaData):
 ```
 
   
-
