@@ -111,7 +111,7 @@ In your apps models.py file add the following code for the class 'Variable':
 
 
 ##Step-4:
-Now we need to create a metadata container class which must inherit from the 'CoreMetaData' container class. The purpose of a metadata container class is to associate a number of metadata element class types. By inheriting from the 'CoreMetaData' container class, our new container class will automatically have association with all the dublin core metadata element types. A resource of specific type is associated with a metadata container object of a given type. By having a relationship between a specific resource type and a specific metadata container type, we define what metadata elements are associated with a given resource type. For example, the 'GenericResource' resource type has been associated with the 'CoreMetaData' type in hs_core.
+Now we need to create a metadata container class which must inherit from the 'CoreMetaData' container class. The purpose of a metadata container class is to group a number of metadata element class types. By inheriting from the 'CoreMetaData' container class, our new container class will automatically have association with all the dublin core metadata element types. A resource of a specific type is associated with a metadata container object of a given type. By having a relationship between a specific resource type and a specific metadata container type, we define what metadata elements are associated with a given resource type. For example, the 'GenericResource' resource type has been associated with the 'CoreMetaData' type in hs_core.
 
 The name of the metadata container class for our resource type 'NetCDFResource' is 'NetCDFMetaData'. In this class we need to define generic relations to each of the additional metadata element class types that we want to be part of our 'NetCDFResource' resource type. For our current example we have only one additional metadata element called 'Variable'. We also need to define a generic relation to our resource type 'NetCDFResource'. This class must implement the following methods/properties:
 * get_supported_element_names(): This method needs to return a list of metadata element class names that are associated with this container class.
@@ -156,10 +156,10 @@ class NetCDFMetaData(CoreMetaData):
         # create an etree xml object
         RDF_ROOT = etree.fromstring(xml_string)
 
-        # get root 'Description' element that contains all other elements
+        # get the root 'Description' element that contains all other elements
         container = RDF_ROOT.find('rdf:Description', namespaces=self.NAMESPACES)
 
-        # inject netcdf resource specific metadata element 'variable' to container element
+        # inject netcdf resource specific metadata element 'variable' to the root container element
         for variable in self.variables.all():
             hsterms_variable = etree.SubElement(container, '{%s}variable' % self.NAMESPACES['hsterms'])
             hsterms_variable_rdf_Description = etree.SubElement(hsterms_variable, '{%s}Description' % self.NAMESPACES['rdf'])
