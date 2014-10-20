@@ -1,4 +1,4 @@
-# NOTE: This guide is not complete.
+** Author: Pabitra Dash
 This document is part of the [Hydroshare Developers' Guide](https://github.com/hydroshare/hydroshare2/wiki/Hydroshare-Developers'-Guide). This guide describes how to extend the Dublin core metadata elements to include new metadata elements for your specific resource type. 
 
 In this example, we will create a new resource type called "NetCDFResource". For this resource type we will have an additional metadata element called "Variable". The "Variable" metadata element will have the following 2 sub-elements:
@@ -116,6 +116,7 @@ Now we need to create a metadata container class which must inherit from the 'Co
 The name of the metadata container class for our resource type 'NetCDFResource' is 'NetCDFMetaData'. In this class we need to define generic relations to each of the additional metadata element class types that we want to be part of our 'NetCDFResource' resource type. For our current example we have only one additional metadata element called 'Variable'. We also need to define a generic relation to our resource type 'NetCDFResource'. This class must implement the following methods/properties:
 * get_supported_element_names(): This method needs to return a list of metadata element class names that are associated with this container class.
 * resource: This property needs to return a resource object associated with the instance of this container class.
+* delete_all_elements(): This method needs to delete all element type objects associated with this container object.
 * get_xml(): This method needs to return an xml string that represents the science metadata for the associated resource. 
 
 In the models.py file, the 'NetCDFMetaData' container class can be defined as shown below:
@@ -137,7 +138,13 @@ class NetCDFMetaData(CoreMetaData):
     def resource(self):
         return self._netcdf_resource.all().first()
 
-    def get_xml(self):
+   def delete_all_elements(self):
+        # delete all core metadata elements
+        super(NetCDFMetaData, self).delete_all_elements()
+        # delete all 'Variable' elements
+        self.variables.all().delete()
+
+   def get_xml(self):
         """
         example xml content created by the code below:
         <rdf:Description>
@@ -174,3 +181,4 @@ class NetCDFMetaData(CoreMetaData):
 ```
 
   
+**NOTE:** In the above additional example element "Variable", we have assumed that it is a repeatable element. Meaning our "NetCDFResource" can have more than one variable instances. But if want that this resource can have only one variable instance, then it is better to associate the "Variable" element with the container class (NetCDfMetaData) similar to how the "Title" element has been associated with the "CoreMetaData" container class in hs_core (note the additional 'title' property in the container class to access only one element from the collection). Please refer to the implementation of various core metadata element classes and the "CoreMetaData" container class for further help.
