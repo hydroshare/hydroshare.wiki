@@ -99,7 +99,7 @@ In your apps models.py file add the following code for the class 'Variable':
           variable = Variable.objects.get(id=element_id)
           if variable:
               metadata_id = variable.meta_data.id
-              # make sure we are not deleting all coverages of a resource
+              # make sure we are not deleting all variables of a resource
               if Variable.objects.filter(object_id=variable.object_id, content_type__pk=variable.content_type.id).count()== 1:
                   raise ValidationError("The only variable of the resource can't be deleted.")
 
