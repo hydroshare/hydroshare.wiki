@@ -63,7 +63,7 @@ In your apps models.py file add the following code for the class 'Variable':
                if 'metadata_obj' in kwargs:                
                    metadata_obj = kwargs['metadata_obj']
                    metadata_type = ContentType.objects.get_for_model(metadata_obj)
-                   variable = Variable.objects.filter(name_iexact=kwargs['name'], object_id=metadata_obj.id, content_type=metadata_type).first()
+                   variable = Variable.objects.filter(name__iexact=kwargs['name'], object_id=metadata_obj.id, content_type=metadata_type).first()
                    if variable:
                        raise ValidationError('Variable name:%s already exists' % kwargs['name'])                
                else:
