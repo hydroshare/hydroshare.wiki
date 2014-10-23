@@ -245,3 +245,9 @@ Show all tables
 
 Show tables in hydroprogram  
 `postgres-# \d+ hs_hydroprogram_hydroprogramresource`  
+
+Last resort.  Drop all hs_hydroprogram datatables
+```
+fig run -rm hydroshare python manage.py dbshell
+hs_hydroprogram_hydroprogramresource,hs_hydroprogram_hydroprogramresource_edit_groups,hs_hydroprogram_hydroprogramresource_edit_users,hs_hydroprogram_hydroprogramresource_owners,hs_hydroprogram_hydroprogramresource_view_groups,hs_hydroprogram_hydroprogramresource_view_users;
+```
