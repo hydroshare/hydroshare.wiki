@@ -251,3 +251,11 @@ Last resort.  Drop all hs_hydroprogram datatables
 fig run -rm hydroshare python manage.py dbshell
 hs_hydroprogram_hydroprogramresource,hs_hydroprogram_hydroprogramresource_edit_groups,hs_hydroprogram_hydroprogramresource_edit_users,hs_hydroprogram_hydroprogramresource_owners,hs_hydroprogram_hydroprogramresource_view_groups,hs_hydroprogram_hydroprogramresource_view_users;
 ```
+
+Delete all migrations in `hs_hydroprogram/migrations`
+
+build initial migration again:  
+`fig run --rm hydroshare python manage.py schemamigration --init hs_hydroprogram`
+
+migrate again:  
+`fig run --rm hydroshare python manage.py migrate hs_hydroprogram`
