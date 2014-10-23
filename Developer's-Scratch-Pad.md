@@ -208,4 +208,27 @@ You can get out of the container using:
 exit
 ```
 
+# Migration Issues
+**author: Tony Castronova**
 
+After making changes to the model.py of an existing app:
+
+```
+fig run --rm hydroshare python manage.py schemamigration --init hs_hydroprogram
+fig run --rm hydroshare python manage.py migrate hs_hydroprogram
+``` 
+
+results in an error:
+
+```
+...
+The error was: relation "hs_hydroprogram_hydroprogramresource" already exists
+...
+```
+
+To fix this, add --fake to run the initial migration as a fake:
+[Stack Overflow Question](http://stackoverflow.com/questions/3090648/django-south-table-already-exists)
+ 
+```
+fig run --rm hydroshare python manage.py migrate hs_hydroprogram --fake
+```
