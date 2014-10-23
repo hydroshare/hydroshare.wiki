@@ -232,3 +232,16 @@ To fix this, add --fake to run the initial migration as a fake:
 ```
 fig run --rm hydroshare python manage.py migrate hs_hydroprogram --fake
 ```
+
+---
+
+### See the columns in the django database:
+
+Enter dbshell mode  
+`fig run -rm hydroshare python manage.py dbshell`
+
+Show all tables  
+`postgres-# \dt`
+
+Show tables in hydroprogram  
+`postgres-# \d+ hs_hydroprogram_hydroprogramresource`  
