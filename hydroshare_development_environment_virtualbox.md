@@ -1,5 +1,7 @@
 # HydroShare Development Environment - VirtualBox
 
+This document is part of the [Hydroshare Developers' Guide](https://github.com/hydroshare/hydroshare/wiki/Hydroshare-Developers'-Guide)
+
 ## Preface
 
 The HydroShare development environment is known as **hydrodev**. Hydrodev is a Linux based environment distributed as a **VirtualBox** image for users to download and install on their local machines. VirtualBox is a powerful x86 and AMD64/Intel64 virtualization product for enterprise as well as home use. VirtualBox is freely available as Open Source Software under the terms of the GNU General Public License (GPL) version 2. See "About VirtualBox" for an introduction. Presently, VirtualBox runs on Windows, Linux, Macintosh, and Solaris hosts

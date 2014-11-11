@@ -1,6 +1,6 @@
 # HydroShare Development Environment - Running Code
 
-**Work in Progess**
+This document is part of the [Hydroshare Developers' Guide](https://github.com/hydroshare/hydroshare/wiki/Hydroshare-Developers'-Guide)
 
 ## Quick Overview
 

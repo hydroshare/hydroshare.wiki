@@ -1,6 +1,6 @@
 # HydroShare Development Environment - Setup
 
-**Work in Progess**
+This document is part of the [Hydroshare Developers' Guide](https://github.com/hydroshare/hydroshare/wiki/Hydroshare-Developers'-Guide)
 
 ## Post Deployment Setup
 
