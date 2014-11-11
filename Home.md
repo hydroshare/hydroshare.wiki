@@ -5,6 +5,7 @@ Welcome to the Hydroshare wiki! Hydroshare is a online collaboration for sharing
 	* HydroShare Development Environment - [Setup](hydroshare_development_environment_setup)
 	* HydroShare Development Environment - [Running Code](hydroshare_development_environment_runningcode)
 	* HydroShare Development Environment - [PyCharm](hydroshare_development_environment_pycharm)
+	* HydroShare Development Environment - [PyCharm Remote Debugging](hydroshare_development_environment_pycharm_remote_debugging)
 * [[Hydroshare Developers' Guide]]
 * [[Troubleshooting Hydroshare Development]]
 * [[Development Roadmap]]

@@ -85,7 +85,7 @@ This section helps you configure PyCharm so that the code you develop in the IDE
 * Check “Create empty directories”
 * Check “Delete target items when source ones do not exist”
 * Switch “Upload changed files automatically to the default server” to “Always”
-    * **NOTE** If you plan on setting up [PyCharm Remote Debugging](PyCharm-Remote-Debugging.md) then you may want set this to "Never", and control the uploads manually  
+    * **NOTE** If you plan on setting up [PyCharm Remote Debugging](https://github.com/hydroshare/hydroshare/wiki/hydroshare_development_environment_pycharm_remote_debugging.md) then you may want set this to "Never", and control the uploads manually  
 * Click "Apply"
 
 ![Deployment options](images/pycharm_deployment_options.png)
