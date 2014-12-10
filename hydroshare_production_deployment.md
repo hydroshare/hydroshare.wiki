@@ -2,9 +2,10 @@
 
 This tutorial applies to the HydroShare instances running on:
 
-1. beta.hydroshare.org
-2. dev.hydroshare.org
-3. sandbox.hydroshare.org
+1. alpha.hydroshare.org
+2. beta.hydroshare.org
+3. dev.hydroshare.org
+4. sandbox.hydroshare.org
 
 For purposes of the this tutorial, the users will be referenced as:
 
