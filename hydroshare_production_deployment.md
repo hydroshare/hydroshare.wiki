@@ -17,7 +17,7 @@ For purposes of the this tutorial, the users will be referenced as:
 
 ## 1.0 Backup Database and Media Files for HydroShare
 
-SSH into `{sandbox,dev,alpha, beta}.hydroshare.org` as a user that has `sudo` level permissions on the system. Change user to become the `hydrobuild` user.
+SSH into `{sandbox,dev,alpha,beta}.hydroshare.org` as a user that has `sudo` level permissions on the system. Change user to become the `hydrobuild` user.
 
 	[user]$ sudo su - hydrobuild
 	[sudo] password for user:
@@ -163,11 +163,11 @@ Copy and/or modify any of the relevant fig, docker or settings files
 	
 **fig.yml for hydroshare**
 
-	[hydrobuild]$ cp ~/hydroshare/{sandbox,dev,beta}.yml ~/hydroshare/fig.yml
+	[hydrobuild]$ cp ~/hydroshare/{sandbox,dev,alpha,beta}.yml ~/hydroshare/fig.yml
 	
 **local_settings.py for hydroshare**
 
-	[hydrobuild]$ cp ~/hydroshare/hydroshare/{sandbox,dev,beta}_settings.py ~/hydroshare/hydroshare/local_settings.py
+	[hydrobuild]$ cp ~/hydroshare/hydroshare/{sandbox,dev,alpha,beta}_settings.py ~/hydroshare/hydroshare/local_settings.py
 
 ### 2.4 Build
 
