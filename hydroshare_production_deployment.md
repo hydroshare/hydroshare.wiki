@@ -17,7 +17,7 @@ For purposes of the this tutorial, the users will be referenced as:
 
 ## 1.0 Backup Database and Media Files for HydroShare
 
-SSH into `{sandbox,dev,beta}.hydroshare.org` as a user that has `sudo` level permissions on the system. Change user to become the `hydrobuild` user.
+SSH into `{sandbox,dev,alpha, beta}.hydroshare.org` as a user that has `sudo` level permissions on the system. Change user to become the `hydrobuild` user.
 
 	[user]$ sudo su - hydrobuild
 	[sudo] password for user:
