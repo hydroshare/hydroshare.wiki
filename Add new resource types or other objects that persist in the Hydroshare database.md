@@ -56,7 +56,7 @@ Now that we have a new resource type, we need to create the tables in the databa
 
 # Super-classes
 
-The exact order of classes in `models.py` is important.  You must first inherit from `Page` then `RichText` and then `AbstractResource` to have everything work properly. For more information, see:
+The exact order of classes in `models.py` is important.  You must first inherit from `Page` then `AbstractResource` to have everything work properly. For more information, see:
 
  * [Mezzanine documentation about the Page model and content architecture](http://mezzanine.jupo.org/docs/content-architecture.html) 
  * [The models.py file in the mezzanine repository](https://github.com/stephenmcd/mezzanine/blob/master/mezzanine/pages/models.py)
