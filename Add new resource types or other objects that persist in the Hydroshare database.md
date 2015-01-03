@@ -25,7 +25,7 @@ A number of Hydroshare extensions define new Resource types. Resource types defi
         from hs_core.models import resource_processor
         from mezzanine.pages.page_processors import processor_For
 
-        class MyResourceType(Page, RichText, AbstractResource):
+        class MyResourceType(Page, AbstractResource):
             pass
 
         processor_for(MyResource)(resource_processor)
