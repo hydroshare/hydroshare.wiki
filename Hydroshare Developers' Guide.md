@@ -18,6 +18,7 @@ This document is primarily intended for developers looking to work on Hydroshare
 * [How to add web application endpoints](Adding-application-endpoints-to-the-website)
 * [How to use long-running tasks](Adding-Tasks)
 * [How to use automated tests](Adding-Tests)
+* [Resource creation guide using the new resource creation workflow](https://github.com/hydroshare/hydroshare/wiki/Resource-creation-guide-using-the-new-resource-creation-workflow)
 
 ## Using PyCharm
 * [[Developing with PyCharm Professional and the pre-built virtual machine]]
