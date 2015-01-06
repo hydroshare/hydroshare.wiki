@@ -2,7 +2,7 @@
 
 This document is part of the [Hydroshare Developers' Guide](https://github.com/hydroshare/hydroshare2/wiki/Hydroshare-Developers'-Guide). This guide describes how to extend the Dublin core metadata elements to include new metadata elements for your specific resource type. 
 
-In this example, we will create a new resource type called "NetCDFResource". For this resource type we will have an additional metadata element called "Variable". The "Variable" metadata element will have the following 2 sub-elements:
+In this example, we will create a new resource type called "NetcdfResource". For this resource type we will have an additional metadata element called "Variable". The "Variable" metadata element will have the following 2 sub-elements:
 * name
 * unit
 * type
@@ -12,7 +12,7 @@ In this example, we will create a new resource type called "NetCDFResource". For
 * missing_value
 
 ##Step-1:
-In your Django app for the NetCDFResource, open the 'models.py' file and import the following modules specific to core metadata:
+In your Django app for the NetcdfResource, open the 'models.py' file and import the following modules specific to core metadata:
 
 `from django.contrib.contenttypes import generic`
 
@@ -31,8 +31,8 @@ In your Django app for the NetCDFResource, open the 'models.py' file and import 
 `from django.core.exceptions import ObjectDoesNotExist, ValidationError`
 
 ##Step-2:
-We will first create our class for the 'NetCDFResource' resource type. This class must implement the following property:
-* metadata: This property needs to return the metadata container object associated with the resource. See Step-4 for details on metadata container class. The name of our metadata container class is 'NetCDFMetaData' (which we will define in Step-4). In our app's models.py file we define the 'NetCDfResource' class as shown below:
+We will first create our class for the 'NetcdfResource' resource type. This class must implement the following property:
+* metadata: This property needs to return the metadata container object associated with the resource. See Step-4 for details on metadata container class. The name of our metadata container class is 'NetcdfMetaData' (which we will define in Step-4). In our app's models.py file we define the 'NetcdfResource' class as shown below:
 
 ```
 class NetcdfResource(Page, RichText, AbstractResource):
