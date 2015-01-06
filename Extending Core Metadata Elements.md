@@ -209,6 +209,19 @@ class NetcdfMetaData(CoreMetaData):
         container = RDF_ROOT.find('rdf:Description', namespaces=self.NAMESPACES)
 
         # inject netcdf resource specific metadata element 'variable' to container element
+        # example xml code for one variable metadata based on the following python code 
+        # <hsterms:netcdfVariable>
+        # <rdf:Description>
+        # <hsterms:name>SWE</hsterms:name>
+        # <hsterms:unit>m</hsterms:unit>
+        # <hsterms:type>float</hsterms:type>
+        # <hsterms:shape>y,x,time</hsterms:shape>
+        # <hsterms:descriptiveName>snow water equivalent</hsterms:descriptiveName>
+        # <hsterms:method>UEB model simulation for TWDEF site</hsterms:method>
+        # <hsterms:missingValue>-9999</hsterms:missingValue>
+        # </rdf:Description>
+        # </hsterms:netcdfVariable>
+
         for variable in self.variables.all():
             hsterms_variable = etree.SubElement(container, '{%s}netcdfVariable' % self.NAMESPACES['hsterms'])
             hsterms_variable_rdf_Description = etree.SubElement(hsterms_variable, '{%s}Description' % self.NAMESPACES['rdf'])
