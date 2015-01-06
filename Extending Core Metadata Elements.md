@@ -5,6 +5,11 @@ This document is part of the [Hydroshare Developers' Guide](https://github.com/h
 In this example, we will create a new resource type called "NetCDFResource". For this resource type we will have an additional metadata element called "Variable". The "Variable" metadata element will have the following 2 sub-elements:
 * name
 * unit
+* type
+* shape
+* descriptive_name
+* method
+* missing_value
 
 ##Step-1:
 In your Django app for the NetCDFResource, open the 'models.py' file and import the following modules specific to core metadata:
@@ -83,9 +88,9 @@ class Variable(AbstractMetaDataElement):
     type = models.CharField(max_length=100, choices=VARIABLE_TYPES)
     shape = models.CharField(max_length=100)
     # optional variable attributes
-    descriptive_name = models.CharField(max_length=100)
-    method = models.TextField()
-    missing_value = models.CharField(max_length=100)
+    descriptive_name = models.CharField(max_length=100, blank=True)
+    method = models.TextField(blank=True)
+    missing_value = models.CharField(max_length=100, blank=True)
 
     def __unicode__(self):
         self.name
