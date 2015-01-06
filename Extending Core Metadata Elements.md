@@ -1,4 +1,4 @@
-**Author: Pabitra Dash**
+**Author: Pabitra Dash and Tian Gan**
 
 This document is part of the [Hydroshare Developers' Guide](https://github.com/hydroshare/hydroshare2/wiki/Hydroshare-Developers'-Guide). This guide describes how to extend the Dublin core metadata elements to include new metadata elements for your specific resource type. 
 
