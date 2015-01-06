@@ -63,7 +63,7 @@ processor_for(NetcdfResource)(resource_processor)
 ##Step-3:
 Create a class called 'Variable' to represent the new metadata element for your resource. This class must inherit the 'AbstractMetadataElement' class. The 'Variable' class must implement the following methods:
 * create(): This function needs to implement all business logic needed to create an element of type 'Variable'
-  * Rule:Variable name needs to be unique
+  * Rule:Variable name needs to be unique, data is required for sub-elements 'name, 'type', and 'shape'
 * update(): This function needs to implement all business logic needed to update an existing element of type 'Variable'
   * Rule:Variable name needs to be unique
 * remove(): This function needs to implement all business logic needed to delete an existing element of type 'Variable'
@@ -159,7 +159,7 @@ class Variable(AbstractMetaDataElement):
     def remove(cls, element_id):
         variable = Variable.objects.get(id=element_id)
         if variable:
-            # make sure we are not deleting all coverages of a resource
+            # make sure we are not deleting all variables of a netcdf resource
             if Variable.objects.filter(object_id=variable.object_id, content_type__pk=variable.content_type.id).count()== 1:
                 raise ValidationError("The only variable of the resource can't be deleted.")
             variable.delete()
