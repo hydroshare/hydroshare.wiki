@@ -222,6 +222,7 @@ From within the hydroshare container, drop the old database, create the new data
 	root@<containerID>:# psql -U postgres -h postgis -f $(databaseBackup)
 	root@<containerID>:# cd /home/docker/hydroshare/
 	root@<containerID>:# python manage.py migrate
+	root@<containerID>:# python manage.py collectstatic
 	root@<containerID>:# exit
 
 **Media**
@@ -337,6 +338,7 @@ From within the hydroshare container, drop the old database, create the new data
 	root@<containerID>:# psql -U postgres -h postgis -f $(databaseBackup)
 	root@<containerID>:# cd /home/docker/hydroshare/
 	root@<containerID>:# python manage.py migrate
+	root@<containerID>:# python manage.py collectstatic
 	root@<containerID>:# exit
 
 **Media**
