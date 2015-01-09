@@ -6,7 +6,7 @@ This document is primarily intended for developers looking to work on Hydroshare
 * **_(Deprecated)_** [[Developing with PyCharm Professional and the pre-built virtual machine]] 
 * [[Developing on Linux with docker and PyCharm]]
 * **_(Deprecated)_** [[Developing on Windows or Mac with PyCharm Professional and Boot2Docker]]
-* [[Developing on Mac with PyCharm Professional and Boot2Docker]]
+* **_(Deprecated)_** [[Developing on Mac with PyCharm Professional and Boot2Docker]]
 * [Policies & Procedures](Policies-&-Procedures)
 * [Getting started extending or customizing Hydroshare](Customizing-Hydroshare)
 * [Troubleshooting Hydroshare Development](https://github.com/hydroshare/hydroshare2/wiki/Troubleshooting-Hydroshare-Development)
