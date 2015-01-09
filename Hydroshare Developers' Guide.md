@@ -24,6 +24,7 @@ This document is primarily intended for developers looking to work on Hydroshare
 * [[Developing with PyCharm Professional and the pre-built virtual machine]]
 * [PyCharm Professional documentation](http://www.jetbrains.com/pycharm/quickstart/)
 * [[Developing Hydroshare with PyCharm on Linux]]
+* [[hydroshare_development_environment_pycharm_remote_debugging]]
 
 ## Resources Lists
 * [Javascript libraries available to Hydroshare apps](Javascript-libraries-available-to-Hydroshare-web-applications)
