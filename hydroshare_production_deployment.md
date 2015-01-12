@@ -1,8 +1,9 @@
-# HydroShare Production Deployment - http://beta.hydroshare.org
+# HydroShare Production Deployment
 
 This tutorial applies to the HydroShare instances running on:
 
 1. beta.hydroshare.org
+2. alpha.hydroshare.org
 2. dev.hydroshare.org
 3. sandbox.hydroshare.org
 
@@ -16,7 +17,7 @@ For purposes of the this tutorial, the users will be referenced as:
 
 ## 1.0 Backup Database and Media Files for HydroShare
 
-SSH into `{sandbox,dev,beta}.hydroshare.org` as a user that has `sudo` level permissions on the system. Change user to become the `hydrobuild` user.
+SSH into `{sandbox,dev,alpha,beta}.hydroshare.org` as a user that has `sudo` level permissions on the system. Change user to become the `hydrobuild` user.
 
 	[user]$ sudo su - hydrobuild
 	[sudo] password for user:
@@ -57,9 +58,9 @@ From the `/home/hydrobuild/hydroshare/` directory, use the `backup-db` script to
 	[hydrobuild]$ cd ~/hydroshare/
 	[hydrobuild]$ sh backup-db
 	Removing hydroshare_hydroshare_run_1...
-	[hydrobuild]$ cp pg.hydroshare.sql ~/backup
+	[hydrobuild]$ cp pg.hydroshare-mm-dd-yy.sql ~/backup
 	[hydrobuild]$ ls ~/backup/
-	pg.hydroshare.sql
+	pg.hydroshare-mm-dd-yy.sql
 
 ### 1.3 Backup Media Files
 
@@ -86,7 +87,7 @@ From the `/home/hydrobuild/hydroshare/` directory, use the `backup-media-linux` 
 	sent 258 bytes  received 2.37M bytes  431.13K bytes/sec
 	total size is 2.37M  speedup is 1.00
 	~/hydroshare ~/hydroshare
-	[hydrobuild]$ cp media-hydroshare.tar.gz ~/backup
+	[hydrobuild]$ cp media-hydroshare-mm-dd-yy.tar.gz ~/backup
 
 If the new deployment is going to be a clean install, go to section **2.0 Clean Install**. Otherwise proceed to section **3.0 Rebuild Incrementally**
 
@@ -162,15 +163,20 @@ Copy and/or modify any of the relevant fig, docker or settings files
 	
 **fig.yml for hydroshare**
 
-	[hydrobuild]$ cp ~/hydroshare/{sandbox,dev,beta}.yml ~/hydroshare/fig.yml
+	[hydrobuild]$ cp ~/hydroshare/fig.yml.prod ~/hydroshare/fig.yml
 	
 **local_settings.py for hydroshare**
 
-	[hydrobuild]$ cp ~/hydroshare/hydroshare/{sandbox,dev,beta}_settings.py ~/hydroshare/hydroshare/local_settings.py
+	[hydrobuild]$ cp ~/.hsconfig/local_settings.py ~/hydroshare/hydroshare/local_settings.py
 
 ### 2.4 Build
 
 Both `hs_base` and `hs_base_irods` should be kept up to date as image files on [dockerhub](https://hub.docker.com). In the case of the production build, image **mjstealey/hs_base_irods** is used in the **Dockerfile for hydroshare** as referenced above.
+
+To perform a fresh build of the **hs_base_irods**, make the fig build call using the same reference as found in the Dockerfile. For example, if the Dockerfile references mjstealey/hs_base_irods, then issue:
+
+    [hydrobuild]$ cd ~/hydroshare/hs_docker_base
+    [hydrobuild]$ fig build -t mjstealey/hs_base_irods .
 
 Use fig to build the containers
 
@@ -201,15 +207,14 @@ Once all containers have successfully started up, you can drop back into the sta
 
 Copy the database back up to a shared volume that is accessible from both the hydroshare container and the hydrobuild user. This should be defined in the fig.yml file under volumes: for the hydroshare container.
 
-from **fig.yml** `- "media:/home/docker/hydroshare/hydroshare/static/media"`
+from **fig.yml** `- "/home/hydrobuild/hydroshare:/home/docker/hydroshare"`
  
-As sudo level user:
-
-	[user]$ sudo cp /home/hydrobuild/backup/pg.hydroshare.sql /home/hydrobuild/hydroshare/media/pg.hydroshare.sql
+	[hydrobuild]$ sudo cp /home/hydrobuild/backup/pg.hydroshare-mm-dd-yy.sql /home/hydrobuild/hydroshare
 
 As hydrobuild user, launch into the hydroshare container:
 
 	[hydrobuild]$ cd ~/hydroshare/
+	[hydrobuild]$ fig stop
 	[hydrobuild]$ fig run --rm hydroshare /bin/bash
 	root@<containerID>:/home/docker/hydroshare#
 
@@ -222,14 +227,20 @@ From within the hydroshare container, drop the old database, create the new data
 	root@<containerID>:# cd /home/docker/hydroshare/
 	root@<containerID>:# python manage.py migrate
 	root@<containerID>:# exit
+	
+Again launch the containers by using fig up.
+
+	[hydrobuild]$ fig up
+	
+Once all containers have successfully started up, you can drop back into the standard shell by issuing `crtl z`.
 
 **Media**
 
 From within the hydroshare directory, copy the saved media file from ~/backup into the ~/hydroshare directory and run the restore-media-linux script.
 
     [hydrobuild]$ cd ~/hydroshare/
-    [hydrobuild]$ cp ~/backup/media-hydroshare.tar.gz ~/hydroshare
-    [hydrobuild]$ sh restore-media-linux media-hydroshare.tar.gz
+    [hydrobuild]$ cp ~/backup/media-hydroshare-mm-dd-yy.tar.gz ~/hydroshare
+    [hydrobuild]$ sh restore-media-linux media-hydroshare-mm-dd-yy.tar.gz
 	
 
 ---
@@ -316,11 +327,9 @@ Clean up
 
 Copy the database back up to a shared volume that is accessible from both the hydroshare container and the hydrobuild user. This should be defined in the fig.yml file under volumes: for the hydroshare container.
 
-from **fig.yml** `- "media:/home/docker/hydroshare/hydroshare/static/media"`
- 
-As sudo level user:
+from **fig.yml** `- "/home/hydrobuild/hydroshare:/home/docker/hydroshare"`
 
-	[user]$ sudo cp /home/hydrobuild/backup/pg.hydroshare.sql /home/hydrobuild/hydroshare/media/pg.hydroshare.sql
+	[hydrobuild]$ sudo cp /home/hydrobuild/backup/pg.hydroshare-mm-dd-yy.sql /home/hydrobuild/hydroshare/pg.hydroshare-mm-dd-yy.sql
 
 As hydrobuild user, launch into the hydroshare container:
 
@@ -343,8 +352,8 @@ From within the hydroshare container, drop the old database, create the new data
 From within the hydroshare directory, copy the saved media file from ~/backup into the ~/hydroshare directory and run the restore-media-linux script.
 
     [hydrobuild]$ cd ~/hydroshare/
-    [hydrobuild]$ cp ~/backup/media-hydroshare.tar.gz ~/hydroshare
-    [hydrobuild]$ sh restore-media-linux media-hydroshare.tar.gz
+    [hydrobuild]$ cp ~/backup/media-hydroshare-mm-dd-yy.tar.gz ~/hydroshare
+    [hydrobuild]$ sh restore-media-linux media-hydroshare-mm-dd-yy.tar.gz
     
 ---
 
