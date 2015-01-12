@@ -6,13 +6,14 @@ This document is primarily intended for developers looking to work on Hydroshare
 * **_(Deprecated)_** [[Developing with PyCharm Professional and the pre-built virtual machine]] 
 * [[Developing on Linux with docker and PyCharm]]
 * **_(Deprecated)_** [[Developing on Windows or Mac with PyCharm Professional and Boot2Docker]]
-* [[Developing on Mac with PyCharm Professional and Boot2Docker]]
+* **_(Deprecated)_** [[Developing on Mac with PyCharm Professional and Boot2Docker]]
 * [Policies & Procedures](Policies-&-Procedures)
 * [Getting started extending or customizing Hydroshare](Customizing-Hydroshare)
 * [Troubleshooting Hydroshare Development](https://github.com/hydroshare/hydroshare2/wiki/Troubleshooting-Hydroshare-Development)
 
 ## Specialized Guides
-* [Add new resource types or other objects that persist in the Hydroshare database](Add-new-resource-types-or-other-objects-that-persist-in-the-Hydroshare-database)
+* [Resource creation part I: add new resource types or other objects that persist in the Hydroshare database](Add-new-resource-types-or-other-objects-that-persist-in-the-Hydroshare-database)
+* [Resource creation part II: Resource creation guide using the new resource creation workflow](https://github.com/hydroshare/hydroshare/wiki/Resource-creation-guide-using-the-new-resource-creation-workflow)
 * [How to extend core metadata elements for a specific resource type](Extending Core Metadata Elements)
 * [How to add an API](Adding-an-API)
 * [How to add web application endpoints](Adding-application-endpoints-to-the-website)
@@ -23,6 +24,7 @@ This document is primarily intended for developers looking to work on Hydroshare
 * [[Developing with PyCharm Professional and the pre-built virtual machine]]
 * [PyCharm Professional documentation](http://www.jetbrains.com/pycharm/quickstart/)
 * [[Developing Hydroshare with PyCharm on Linux]]
+* [PyCharm Remote Debugging] (hydroshare_development_environment_pycharm_remote_debugging)
 
 ## Resources Lists
 * [Javascript libraries available to Hydroshare apps](Javascript-libraries-available-to-Hydroshare-web-applications)

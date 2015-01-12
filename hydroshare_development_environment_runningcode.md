@@ -26,6 +26,13 @@ $ fig build
 $ fig up -d
 ```
 
+Load sample database file and migrate
+
+```
+$ sh restore-db pg.hs_init_db.sql
+$ fig run --rm hydroshare python manage.py migrate
+```
+
 At this point you should be able to open a browser on hydrodev and see HydroShare running at **http://localhost:8000/**
 
 ![hydrodev first run](images/hydrodev_first_run.png)

@@ -2,10 +2,10 @@
 
 This tutorial applies to the HydroShare instances running on:
 
-1. beta.hydroshare.org
-2. alpha.hydroshare.org
-2. dev.hydroshare.org
-3. sandbox.hydroshare.org
+1. alpha.hydroshare.org
+2. beta.hydroshare.org
+3. dev.hydroshare.org
+4. sandbox.hydroshare.org
 
 For purposes of the this tutorial, the users will be referenced as:
 
@@ -226,6 +226,7 @@ From within the hydroshare container, drop the old database, create the new data
 	root@<containerID>:# psql -U postgres -h postgis -f $(databaseBackup)
 	root@<containerID>:# cd /home/docker/hydroshare/
 	root@<containerID>:# python manage.py migrate
+	root@<containerID>:# python manage.py collectstatic
 	root@<containerID>:# exit
 	
 Again launch the containers by using fig up.
@@ -345,6 +346,7 @@ From within the hydroshare container, drop the old database, create the new data
 	root@<containerID>:# psql -U postgres -h postgis -f $(databaseBackup)
 	root@<containerID>:# cd /home/docker/hydroshare/
 	root@<containerID>:# python manage.py migrate
+	root@<containerID>:# python manage.py collectstatic
 	root@<containerID>:# exit
 
 **Media**
