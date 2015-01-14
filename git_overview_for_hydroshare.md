@@ -7,10 +7,13 @@ New feature branch
     $ git checkout develop && git pull
     $ git branch <issue_no.>-<branch_desc>
     $ git checkout <issue_no.>-<branch_desc>
+    ...
+    $ git push --set-upstream origin <issue_no.>-<branch_desc>
   
 Commit with issue reference
 
     $ git commit -m "[#<issus_no.>] commit_message"
+    $ git push origin <issue_no.>-<branch_desc>
 
 Rebasing
 
