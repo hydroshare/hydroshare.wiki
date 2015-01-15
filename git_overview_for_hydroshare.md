@@ -98,7 +98,7 @@ In order to acccomplish this, you would want to make sure that the develop branc
 Assuming that you are on your feature branch
 
     $ git branch
-      * your-feature-description
+      * 21-your-feature-description
       develop
       master
       
