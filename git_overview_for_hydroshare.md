@@ -50,7 +50,7 @@ Next you will want to check out the **develop** branch, and make a local copy of
     $ git branch 21-your-feature-description 
     $ git checkout 21-your-feature-description
     $ git branch
-      * your-feature-description
+      * 21-your-feature-description
       develop
       master
 
