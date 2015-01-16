@@ -7,10 +7,13 @@ New feature branch
     $ git checkout develop && git pull
     $ git branch <issue_no.>-<branch_desc>
     $ git checkout <issue_no.>-<branch_desc>
+    ...
+    $ git push --set-upstream origin <issue_no.>-<branch_desc>
   
 Commit with issue reference
 
     $ git commit -m "[#<issus_no.>] commit_message"
+    $ git push origin <issue_no.>-<branch_desc>
 
 Rebasing
 
@@ -47,7 +50,7 @@ Next you will want to check out the **develop** branch, and make a local copy of
     $ git branch 21-your-feature-description 
     $ git checkout 21-your-feature-description
     $ git branch
-      * your-feature-description
+      * 21-your-feature-description
       develop
       master
 
@@ -95,7 +98,7 @@ In order to acccomplish this, you would want to make sure that the develop branc
 Assuming that you are on your feature branch
 
     $ git branch
-      * your-feature-description
+      * 21-your-feature-description
       develop
       master
       

@@ -77,4 +77,6 @@ Connected to pydev debugger (build 135.1057)
 ```
 
 ### NOTES: 
-If for any reason you stop the PyCharm debugger and then you restart the debugger, you have to stop the containers and then start those containers in order for the debugging to work.Then do Step-5.
+If for any reason you stop the PyCharm debugger and then you restart the debugger, you have to stop the containers and then start those containers in order for the debugging to work.Then do Step-5. 
+
+After doing the above debug configurations, if the interactive PyCharm debugging doesn't work (does not hit the breakpoint you have set, then reboot the VM.
