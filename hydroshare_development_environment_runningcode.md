@@ -30,6 +30,7 @@ Load sample database file, migrate and relaunch
 
 ```
 $ fig stop
+$ fig run --rm hydroshare /bin/bash
 ...
 # dropdb -U postgres -h postgis postgres
 # createdb -U postgres -h postgis postgres
