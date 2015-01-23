@@ -18,7 +18,7 @@ In your Django app for the NetcdfResource, open the 'models.py' file and import 
 
 `from django.db import models`
 
-`from mezzanine.pages.models import Page, RichText`
+`from mezzanine.pages.models import Page`
 
 `from mezzanine.pages.page_processors import processor_for`
 
@@ -35,7 +35,7 @@ We will first create our class for the 'NetcdfResource' resource type. This clas
 * metadata: This property needs to return the metadata container object associated with the resource. See Step-4 for details on metadata container class. The name of our metadata container class is 'NetcdfMetaData' (which we will define in Step-4). In our app's models.py file we define the 'NetcdfResource' class as shown below:
 
 ```
-class NetcdfResource(Page, RichText, AbstractResource):
+class NetcdfResource(Page, AbstractResource):
 
     @property
     def metadata(self):
