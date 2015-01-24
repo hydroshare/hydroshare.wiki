@@ -25,25 +25,46 @@ $ cd ../
 $ fig build
 $ fig up -d
 ```
+Note that at the last line an alternative is just
+```
+$ fig up
+```
+This will leave a terminal running in which you can see output from the programs.  This is sometimes helpful for debugging.  If you do this, you need to open a separate terminal to continue with the remaining commands.
 
-Load sample database file, migrate and relaunch
+Download the [HydroShare Development Database](http://beta.hydroshare.org/r/efb22981d62347e4a8b1b0e02dfd1fdb/) put it in the folder /home/hydro/hydroshare
+ 
+Stop the docker components and migrate to synchronize this database with the latest code
 
 ```
 $ fig stop
 $ fig run --rm hydroshare /bin/bash
-...
+```
+At this point you are running inside a docker container as indicated by the # prompt.
+```
 # dropdb -U postgres -h postgis postgres
 # createdb -U postgres -h postgis postgres
 # psql -U postgres -h postgis -f pg.hs_init_db.sql
 # python manage.py migrate
 # exit
-...
+```
+Now you are back in the main virtual machine
+```
 $ fig up -d
 ```
 
 At this point you should be able to open a browser on hydrodev and see HydroShare running at **http://localhost:8000/**
 
 ![hydrodev first run](images/hydrodev_first_run.png)
+
+If the networking for the virtual machine is bridged (The prebuilt image has been set as bridged) the HydroShare website can also be accessed from a browser on the host (and perhaps beyond if you register the ip address or name).  Obtain the guest ip address
+```
+ifconfig
+```
+Note the eth0 address
+
+Use following URL to test from the host
+http://192.168.1.109:8000 
+
 
 ---
 
