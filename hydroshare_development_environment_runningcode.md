@@ -31,7 +31,7 @@ $ fig up
 ```
 This will leave a terminal running in which you can see output from the programs.  This is sometimes helpful for debugging.  If you do this, you need to open a separate terminal to continue with the remaining commands.
 
-Download the [HydroShare Development Database](http://beta.hydroshare.org/r/efb22981d62347e4a8b1b0e02dfd1fdb/) pg.hydroshare_base_db.sql and put it in the folder /home/hydro/hydroshare
+Download the HydroShare Development Database [pg.hydroshare_base_db.sql](images/pg.hydroshare_base_db.sql) and put it in the folder /home/hydro/hydroshare
  
 Stop the docker components and migrate to synchronize this database with the latest code
 
