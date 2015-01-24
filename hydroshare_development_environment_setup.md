@@ -9,6 +9,7 @@ PyCharm Professional is pre-installed on the hydrodev VM image.
 
 You should enter your license key for PyCharm by doing the following.
 
+Open a terminal 
 ```
 $ cd ~/pycharm-4.0.4/bin/
 $ ./pycharm.sh
