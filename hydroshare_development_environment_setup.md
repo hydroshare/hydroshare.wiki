@@ -2,18 +2,15 @@
 
 This document is part of the [Hydroshare Developers' Guide](https://github.com/hydroshare/hydroshare/wiki/Hydroshare-Developers'-Guide)
 
-## Post Deployment Setup
-
-This document was formerly distirbuted as the "README.pdf" on the **hydrodev** Desktop.
 
 ### PyCharm information
 
-By default PyCharm Professional is installed on the hydrodev VM.
+PyCharm Professional is pre-installed on the hydrodev VM image.
 
 You should enter your license key for PyCharm by doing the following.
 
 ```
-$ cd ~/pycharm-3.4.1/bin/
+$ cd ~/pycharm-4.0.4/bin/
 $ ./pycharm.sh
 ```
 
@@ -39,16 +36,7 @@ Once input, verify your information with
 $ git config --list
 ```
 
-## Get the hydroshare repository codebase
-
-### Preferred Method - Local repository on hydrodev
-
-From `/home/hydro/` clone the `hydroshare` repository.
-
-`$ git clone https://github.com/hydroshare/hydroshare.git`
-
-
-### Optional Method - Shared repository with Host
+### Optional Shared Folder with Host
 
 **On the Host (Your platform)**
 
@@ -69,3 +57,5 @@ $ mkdir hydroshare
 $ sudo chmod 777 hydroshare
 $ sudo mount -t vboxsf hydroshare /home/hydro/hydroshare
 ```
+
+With this done files in the hydroshare folder are accessible on the host and guest.
