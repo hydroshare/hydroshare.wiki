@@ -2,7 +2,7 @@
 
 This document is part of the [Hydroshare Developers' Guide](https://github.com/hydroshare/hydroshare/wiki/Hydroshare-Developers'-Guide)
 
-## Quick Overview
+## Quick Start
 
 Open a terminal on **hydrodev**
 
@@ -61,6 +61,7 @@ If the networking for the virtual machine is bridged (The prebuilt image has bee
 ifconfig
 ```
 Note the eth0 address
+![ifconfig image](images/ifconfig.png)
 
 Use following URL to test from the host
 http://192.168.1.109:8000 
