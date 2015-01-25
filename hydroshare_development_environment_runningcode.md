@@ -15,14 +15,14 @@ $ git clone https://github.com/hydroshare/hydroshare.git
 
 In git switch to the branch of code that you want to work from
 ```
+$ cd /home/hydro/hydroshare/
 $ git checkout develop && git pull
 $ git branch <issue_no.>-<branch_desc>
 $ git checkout <issue_no.>-<branch_desc>
 ```
-From the cloned **hydroshare** repository
+From the checked out **hydroshare** repository
 
 ```
-$ cd /home/hydro/hydroshare/
 $ git submodule init
 $ git submodule update
 $ cd hs_docker_base/
