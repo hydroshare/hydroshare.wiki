@@ -40,8 +40,8 @@ The pre-built **hydrodev** VM is also set to Log in automatically on boot.
 Images are updated periodically and created in the format: **_hydrodev_dd_mm_yyyy.tar.gz_**. You should download the most recent image in the **Download Directory** as indicated below.
 
 ### Current hydrodev image
-* Date released: **10-16-2014**
-* Image size: **2.51 GB**
+* Date released: **01-27-2015**
+* Image size: **2.9 GB**
 * Link to image: **[Download Directory](http://distribution.hydroshare.org/public_html/)**
 
 ### Installation notes
