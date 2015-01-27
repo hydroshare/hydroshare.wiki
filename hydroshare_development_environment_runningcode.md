@@ -31,15 +31,7 @@ $ cd ../
 $ fig build
 $ fig up -d
 ```
-Note that at the last line an alternative is just
-```
-$ fig up
-```
-This will leave a terminal running in which you can see output from the programs.  This is sometimes helpful for debugging.  If you do this, you need to open a separate terminal to continue with the remaining commands.
-
-Download the HydroShare Development Database [pg.hydroshare_base_db.sql](images/pg.hydroshare_base_db.sql) and put it in the folder /home/hydro/hydroshare
- 
-Stop the docker components and migrate to synchronize this database with the latest code
+Stop the docker components and migrate to synchronize the database with the latest code
 
 ```
 $ fig stop
@@ -49,14 +41,26 @@ At this point you are running inside a docker container as indicated by the # pr
 ```
 # dropdb -U postgres -h postgis postgres
 # createdb -U postgres -h postgis postgres
-# psql -U postgres -h postgis -f pg.hydroshare_base_db.sql
+# psql -U postgres -h postgis -f pg.hs_init_db.sql
 # python manage.py migrate
+```
+If you want an admin password
+```
+python manage.py createsuperuser 
+```
+Return to the main machine
+```
 # exit
 ```
-Now you are back in the main virtual machine
+Now at the main machine
 ```
 $ fig up -d
 ```
+Note that at the last line an alternative is just
+```
+$ fig up
+```
+This will leave a terminal running in which you can see output from the programs.  This is sometimes helpful for debugging.  If you do this, you need to open a separate terminal to continue with the remaining commands.
 
 At this point you should be able to open a browser on hydrodev and see HydroShare running at **http://localhost:8000/**
 
