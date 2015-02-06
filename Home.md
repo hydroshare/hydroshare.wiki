@@ -13,6 +13,7 @@ Git/Github [primer](git_overview_for_hydroshare)
 * [[Hydroshare Developers' Guide]]
 * [[Troubleshooting Hydroshare Development]]
 * [[Development Roadmap]]
+* [[Server troubleshooting]]
 
 ### External links:
 * [Hydroshare Development Site](http://dev.hydroshare.org/): Running version of the latest build for testing purposes.
