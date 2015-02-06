@@ -11,6 +11,6 @@ before the rule:
 
 in /etc/sysconfig/iptables
 
-Then, reload iptables rules
+Then, reload iptables rules:
 
     service iptables --full-restart
