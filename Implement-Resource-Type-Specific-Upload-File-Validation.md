@@ -36,5 +36,5 @@ There is also provision for server side file type/file content validation.The **
 
 If any resource type sets the key **'are_file_valid'** of the above dictionary to **False**, then the resource will not be created. You can see an example of server side file validation using the **pre_create_resource** signal handler in **hs_app_timeseries** app in **receivers.py**.
 
-**TO DO:**
+**TODO:**
 Document how server side validation will work when uploading a file to an existing resource.
