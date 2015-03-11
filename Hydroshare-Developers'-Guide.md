@@ -15,6 +15,7 @@ This document is primarily intended for developers looking to work on Hydroshare
 * [Resource creation part I: add new resource types or other objects that persist in the Hydroshare database](Add-new-resource-types-or-other-objects-that-persist-in-the-Hydroshare-database)
 * [Resource creation part II: Resource creation guide using the new resource creation workflow](https://github.com/hydroshare/hydroshare/wiki/Resource-creation-guide-using-the-new-resource-creation-workflow)
 * [How to extend core metadata elements for a specific resource type](Extending Core Metadata Elements)
+* [How to implement resource specific upload file type validation](Implement Resource Type Specific Upload File Validation)
 * [How to add an API](Adding-an-API)
 * [How to add web application endpoints](Adding-application-endpoints-to-the-website)
 * [How to use long-running tasks](Adding-Tasks)
