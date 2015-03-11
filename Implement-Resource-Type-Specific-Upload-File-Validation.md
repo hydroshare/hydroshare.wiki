@@ -1,4 +1,8 @@
-The following 2 methods in AbstractResource class are used for client side validation of uploaded file. These methods are inherited by each resource type class in HydroShare:
+Author: **Pabitra Dash**
+
+Version:**DRAFT**
+
+The following 2 methods in **AbstractResource** class are used for client side validation of uploaded file. These methods are inherited by each resource type class in HydroShare:
 
     @classmethod
     def get_supported_upload_file_types(cls):
@@ -22,12 +26,15 @@ If your resource type resource can have any file types and more than one file (s
 
 However, most likely your resource type only supports specific file types and may have only one file. The comments provided in the above 2 methods should help you to override these 2 methods in your resource class definition to meet the file validation requirements of your resource type.
 
-You can also refer to the "hs_app_timeseries" to see how TimeSeriesResource class overrides these 2 methods .
+You can also refer to the **"hs_app_timeseries"** to see how **TimeSeriesResource** class overrides these 2 methods .
 
-There is also provision for server side file type/file content validation.The pre_create_resource signal now sends the following additional dictionary which a resource type can listen to and in the case of invalid files need to change the values of this dictionary:
+There is also provision for server side file type/file content validation.The **pre_create_resource** signal now sends the following additional dictionary which a resource type can listen to and in the case of invalid files need to change the values of this dictionary:
 
     # receivers need to change the values of this dict if file validation fails
     # e.g., {'are_files_valid': False, 'message': "Invalid files"}
     file_validation_dict = {'are_files_valid': True, 'message': 'Files are valid'}
 
-If any resource type sets the key 'are_file_valid' of the above dictionary to False, then the resource will not be created. You can see an example of server side file validation using the pre_create_resource signal handler in 'hs_app_timeseries' app in receivers.py.
+If any resource type sets the key **'are_file_valid'** of the above dictionary to **False**, then the resource will not be created. You can see an example of server side file validation using the **pre_create_resource** signal handler in **hs_app_timeseries** app in **receivers.py**.
+
+**TO DO:**
+Document how server side validation will work when uploading a file to an existing resource.
