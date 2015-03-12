@@ -69,7 +69,7 @@ Restart xinetd: (run this twice in case it fails the first time)
 ```
 sudo /etc/init.d/xinetd restart
 ```
-Open your firewall, if necessary to let in iRODS – Add the following to your /etc/sysconfig/iptables file (before any REJECT entries in the chain)
+Open your firewall, if necessary to let in iRODS. Add the following to your /etc/sysconfig/iptables file (before any REJECT entries in the chain)
 ```
 -A INPUT -m state --state NEW -m tcp -p tcp --dport 5432 -j ACCEPT
 -A INPUT -m state --state NEW -m tcp -p tcp --dport 80 -j ACCEPT
@@ -177,7 +177,7 @@ Then run the following setup script:
 ----------
 
 
-Following the instructions in the output above, run the iRODS iCAT server setup script (type when prompted or just hit return to except default entry; hostname for database server should be entered as “localhost” unless the DB is on a different machine):
+Following the instructions in the output above, run the iRODS iCAT server setup script (type when prompted or just hit return to accept default entry; hostname for database server should be entered as *localhost* unless the DB is on a different machine):
 ```
 sudo /var/lib/irods/packaging/setup_irods.sh
 ```
