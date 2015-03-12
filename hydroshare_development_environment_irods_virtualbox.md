@@ -46,6 +46,7 @@ exit
 ```
 From the VM Devices menu select Install Guest Additions CD Image.... If running a GUI the virtual CD image for guest additions will automount. The reason for guest additions is so you can cut-and-paste the instructions herein to the Centos VirtualBox linux window.
 
+Reboot your VM after installing VirtualBox Guest Additions CD Image.
 
 ##Instructions for installing v4.03 iRODS on CentOS 6.6  with Postgresql 9.3 
 ###Install dependencies for iRODS
