@@ -86,7 +86,7 @@ Get the linux hostname:
 ```
 hostname
 ```
-Get the host IP address of the VirtualBox VM (remember that **"Bridged Adapter" **should have been selected as the VM networking type):
+Get the host IP address of the VirtualBox VM (remember that **Bridged Adapter**should have been selected as the VM networking type):
 ```
 ifconfig
 ```
