@@ -187,7 +187,7 @@ This should complete with 5 steps of various output displayed in succession to y
 
 You are now ready to access this VirtualBox VM iRODS iCAT Server from your development platform.
 
-
+As a suggestion, before you use the VirtualBox VM iRODS iCAT Server you created for the first time, make a copy of it so you always have a version you can later copy and use that has no resources or collections populated in it.
 
 
 
