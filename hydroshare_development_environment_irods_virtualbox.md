@@ -48,6 +48,8 @@ From the VM Devices menu select Install Guest Additions CD Image.... If running 
 
 Reboot your VM after installing VirtualBox Guest Additions CD Image.
 
+After reboot, you can eject the CD Image by right-clicking the CD icon on the desktop.
+
 ##Instructions for installing v4.03 iRODS on CentOS 6.6  with Postgresql 9.3 
 ###Install dependencies for iRODS
 ```
