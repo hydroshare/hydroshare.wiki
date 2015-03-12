@@ -13,10 +13,7 @@ Create a VirtualBox VM with the following:
 
 Download the 64-bit Centos version 6.6 iso from here: http://mirror.lug.udel.edu/pub/centos/6.6/isos/x86_64/
 
-Install the Centos .iso on the VirtualBox VM just created.  Use RedHat 64-bit as the type of linux.
-
-- Choose type Desktop
-- Choose Advanced Network Configuration during install to assign DHCP address to VM
+Install the Centos .iso on the VirtualBox VM just created.  Use RedHat 64-bit as the type of linux.  Choose Centos *Desktop* type installation.
 
 After Centos is installed and rebooted:
 
