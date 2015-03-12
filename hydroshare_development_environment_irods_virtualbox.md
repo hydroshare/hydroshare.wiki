@@ -33,6 +33,8 @@ exit  to get out of root shell back into your user shell
 - Update /etc/resolve.conf to reflect your organization's network (hint: look at another Centos linux machine's resolve.conf file on your network)
 - As sudo, cp /etc/resolv.conf /etc/resolv.conf.new to have a backup of your modified settings in case they get overwritten
 
+Start Centos networking by selecting the network drop-down menu in the title bar at the top of the window and choosing the ethernet controller you would like to enable and use.
+
 Do the following commands:
 ```
 sudo su -
