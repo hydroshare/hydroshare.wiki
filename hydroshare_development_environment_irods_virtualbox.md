@@ -149,6 +149,11 @@ psql> GRANT ALL PRIVILEGES ON DATABASE "ICAT" TO irods;
 **IMPORTANT** Whatever 'pickapassword' you entered above for psql must be the same password you enter in the irods_setup.sh script below
 
 ###Install iRODS 4.03:
+Download the following iRODS rpm packages:
+```
+ftp://ftp.renci.org/pub/irods/releases/4.0.3/irods-icat-4.0.3-64bit-centos6.rpm
+ftp://ftp.renci.org/pub/irods/releases/4.0.3-with-v1.4-database-plugins/irods-database-plugin-postgres93-1.4-centos6.rpm
+```
 Install irods-icat and irods-database-plugin packages. The general format of the command looks like this:
 ```
 rpm -i irods-icat-XXX.rpm irods-databse-plugin-NNN-XXX.rpm
@@ -200,7 +205,6 @@ This should complete with 5 steps of various output displayed in succession to y
 You are now ready to access this VirtualBox VM iRODS iCAT Server from your development platform.
 
 As a suggestion, before you use the VirtualBox VM iRODS iCAT Server you created for the first time, make a copy of it so you always have a version you can later copy and use that has no resources or collections populated in it.
-
 
 
 
