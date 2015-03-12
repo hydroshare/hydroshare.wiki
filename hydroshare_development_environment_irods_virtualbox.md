@@ -106,7 +106,7 @@ Write down the nnn.nnn.nnn.nnn value next to the output inet addr:nnn.nnn.nnn.nn
 
 Enter the VirtualBox VM hostname and ip address as the last entry in /etc/hosts as follows substituting your actual hostname for the hostname_from_above and your actual IP address for nnn.nnn.nnn.nnn:
 ```
-hostname_from_above hostname_from_above.yourdomain.org(or .edu or .com) nnn.nnn.nnn.nnn
+nnn.nnn.nnn.nnn hostname_from_above hostname_from_above.yourdomain.org(or .edu or .com) 
 ```
 
 
@@ -200,7 +200,6 @@ This should complete with 5 steps of various output displayed in succession to y
 You are now ready to access this VirtualBox VM iRODS iCAT Server from your development platform.
 
 As a suggestion, before you use the VirtualBox VM iRODS iCAT Server you created for the first time, make a copy of it so you always have a version you can later copy and use that has no resources or collections populated in it.
-
 
 
 
