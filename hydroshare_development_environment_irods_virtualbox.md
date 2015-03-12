@@ -68,7 +68,7 @@ Remove the '-E' command line argument for auth, changing:
 to
 [ server_args = -t60 --xerror --os ]
 ```
-Save and exit out of your editor.
+Save and exit out of your editor, then exit out of sudo shell.
 
 Set the proper runlevel for authd:
 ```
