@@ -79,7 +79,9 @@ Restart xinetd: (run this twice as it seems to fail the first time)
 sudo /etc/init.d/xinetd restart
 ```
 Open your firewall, if necessary to let in iRODS. Add the following to your /etc/sysconfig/iptables file (before any REJECT entries in the chain)
+```
 sudo vi /etc/sysconfig/iptables
+```
 ```
 -A INPUT -m state --state NEW -m tcp -p tcp --dport 5432 -j ACCEPT
 -A INPUT -m state --state NEW -m tcp -p tcp --dport 80 -j ACCEPT
@@ -198,7 +200,6 @@ This should complete with 5 steps of various output displayed in succession to y
 You are now ready to access this VirtualBox VM iRODS iCAT Server from your development platform.
 
 As a suggestion, before you use the VirtualBox VM iRODS iCAT Server you created for the first time, make a copy of it so you always have a version you can later copy and use that has no resources or collections populated in it.
-
 
 
 
