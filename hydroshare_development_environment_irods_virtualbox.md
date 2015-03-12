@@ -6,7 +6,7 @@ For most of the linux command lines listed below, please cut-and-paste and execu
 ## Create VirtualBox Image of Centos 6.6 ##
 Create a VirtualBox VM with the following:
 
-- 16GB VDI disk
+- 16GB VDI disk (8GB VDI disk may suffice if you are only testing with small files)
 - 1GB or more CPU memory
 - 1 or 2 CPUs
 - Bridged Adapter Networking
