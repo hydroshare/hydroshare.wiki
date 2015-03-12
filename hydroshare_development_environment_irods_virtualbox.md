@@ -21,6 +21,14 @@ Install the Centos .iso on the VirtualBox VM just created.  Use RedHat 64-bit as
 After Centos is installed and rebooted:
 
 - Add yourself to /etc/sudoers
+```
+su -
+cd /etc
+vi sudoers
+add the following after the root ALL=(ALL) ALL line
+your_user_name All=(ALL) ALL
+:wq!  to exit out of vi
+```
 - Update /etc/resolve.conf to reflect your organization's network (hint: look at another Centos linux machine's resolve.conf file on your network)
 - As sudo, cp /etc/resolv.conf /etc/resolv.conf.new to have a backup of your modified settings in case they get overwritten
 
