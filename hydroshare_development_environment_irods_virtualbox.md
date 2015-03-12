@@ -58,9 +58,9 @@ sudo yum install openssl
 sudo yum install openssl098
 ```
 ###Misc configuration steps
-As sudo, modify authd config file for xinetd.d (shown here with the editor vi):
+Edit authd config file for xinetd.d (shown here with the editor vi):
 ```
-vi /etc/xinetd.d/auth
+sudo vi /etc/xinetd.d/auth
 ```
 Remove the '-E' command line argument for auth, changing:
 ```
@@ -68,17 +68,18 @@ Remove the '-E' command line argument for auth, changing:
 to
 [ server_args = -t60 --xerror --os ]
 ```
-Save and exit out of your editor, then exit out of sudo shell.
+Save and exit out of your editor.
 
 Set the proper runlevel for authd:
 ```
 sudo /sbin/chkconfig --level=3 auth on
 ```
-Restart xinetd: (run this twice in case it fails the first time)
+Restart xinetd: (run this twice as it seems to fail the first time)
 ```
 sudo /etc/init.d/xinetd restart
 ```
 Open your firewall, if necessary to let in iRODS. Add the following to your /etc/sysconfig/iptables file (before any REJECT entries in the chain)
+sudo vi /etc/sysconfig/iptables
 ```
 -A INPUT -m state --state NEW -m tcp -p tcp --dport 5432 -j ACCEPT
 -A INPUT -m state --state NEW -m tcp -p tcp --dport 80 -j ACCEPT
