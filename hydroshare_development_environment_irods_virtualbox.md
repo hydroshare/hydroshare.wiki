@@ -183,7 +183,7 @@ sudo /var/lib/irods/packaging/setup_irods.sh
 ```
 **IMPORTANT** Whatever 'pickapassword' you entered above for psql must be the same password you enter in the irods_setup.sh script.
 
-This should complete with 5 steps of various output display in succession to your terminal, perhaps with some warnings, but no errors.  The final line of output should be "Done."  Scoll through the output to make sure there were no errors.  If errors, email support@hydroshare.org with the error and we'll try to help debug it.
+This should complete with 5 steps of various output displayed in succession to your terminal, perhaps with some warnings, but no errors.  The final line of output should be "Done."  Scoll through the output to make sure there were no errors.  If errors, email support@hydroshare.org with the error and we'll try to help debug it.
 
 You are now ready to access this VirtualBox VM iRODS iCAT Server from your development platform.
 
