@@ -55,7 +55,7 @@ After reboot, you can eject the CD Image by right-clicking the CD icon on the de
 ```
 sudo yum install unixODBC perl authd fuse-libs perl-JSON
 sudo yum install openssl
-sudo yum install openssl098
+sudo yum install openssl098e
 ```
 ###Misc configuration steps
 Edit authd config file for xinetd.d (shown here with the editor vi):
@@ -149,11 +149,13 @@ psql> GRANT ALL PRIVILEGES ON DATABASE "ICAT" TO irods;
 **IMPORTANT** Whatever 'pickapassword' you entered above for psql must be the same password you enter in the irods_setup.sh script below
 
 ###Install iRODS 4.03:
-Download the following iRODS rpm packages:
+Download the following iRODS rpm packages by cutting-and-pasting each of the following into your browser one-at-a-time:
 ```
 ftp://ftp.renci.org/pub/irods/releases/4.0.3/irods-icat-4.0.3-64bit-centos6.rpm
 ftp://ftp.renci.org/pub/irods/releases/4.0.3-with-v1.4-database-plugins/irods-database-plugin-postgres93-1.4-centos6.rpm
 ```
+Change directory to Download
+
 Install irods-icat and irods-database-plugin packages. The general format of the command looks like this:
 ```
 rpm -i irods-icat-XXX.rpm irods-databse-plugin-NNN-XXX.rpm
