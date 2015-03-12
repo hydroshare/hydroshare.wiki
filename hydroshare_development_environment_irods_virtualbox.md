@@ -11,7 +11,7 @@ Create a VirtualBox VM with the following:
 - 1 or 2 CPUs
 - Bridged Adapter Networking
 
-Download the 64-bit Centos version 6.6 iso from here: http://www.centos.org/download/
+Download the 64-bit Centos version 6.6 iso from here: http://mirror.lug.udel.edu/pub/centos/6.6/isos/x86_64/
 
 Install the Centos .iso on the VirtualBox VM just created.  Use RedHat 64-bit as the type of linux.
 
