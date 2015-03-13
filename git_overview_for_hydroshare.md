@@ -86,7 +86,7 @@ The reference of this commit to issue number 21 can now be found in the Github i
 
 What is rebase?
 
-- Rebase means taking commits to made to an older revision of a branch and applying them to a newer revision of that branch (usually when the origin branch has changed while we were commiting).
+- Rebase means taking commits made to an older revision of a branch and applying them to a newer revision of that branch (usually when the origin branch has changed while we were commiting).
 - Rebase is an alternative for merge, it's main advantage over merging is that it allows you to maintain a clean linear history.
 
 [Tutorial](https://www.atlassian.com/git/tutorials/rewriting-history/git-commit--amend)
