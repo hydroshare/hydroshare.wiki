@@ -146,7 +146,7 @@ psql> GRANT ALL PRIVILEGES ON DATABASE "ICAT" TO irods;
 \q
 -bash-$ exit
 ```
-**IMPORTANT** Whatever 'pickapassword' you entered above for psql must be the same password you enter in the irods_setup.sh script below
+**IMPORTANT** Whatever 'pickapassword' you entered above (single quotes necessary above) for psql must be the same password you enter in the irods_setup.sh script below
 
 ###Install iRODS 4.03:
 Download the following iRODS rpm packages by cutting-and-pasting each of the following into your browser one-at-a-time:
