@@ -74,7 +74,7 @@ Set the proper runlevel for authd:
 ```
 sudo /sbin/chkconfig --level=3 auth on
 ```
-Restart xinetd: (run this twice as it seems to fail the first time)
+Restart xinetd: (**run this twice** as it seems to fail the first time)
 ```
 sudo /etc/init.d/xinetd restart
 ```
