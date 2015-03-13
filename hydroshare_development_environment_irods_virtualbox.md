@@ -156,7 +156,7 @@ Download the following iRODS rpm packages by cutting-and-pasting each of the fol
 ftp://ftp.renci.org/pub/irods/releases/4.0.3/irods-icat-4.0.3-64bit-centos6.rpm
 ftp://ftp.renci.org/pub/irods/releases/4.0.3-with-v1.4-database-plugins/irods-database-plugin-postgres93-1.4-centos6.rpm
 ```
-Change directory to Download
+Change to the Download director (probably in your home directory) where you downloaded the files above.
 
 Install irods-icat and irods-database-plugin packages. The general format of the command looks like this:
 ```
