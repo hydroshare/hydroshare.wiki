@@ -1,7 +1,7 @@
 # Installing iRODS 4.03 iCAT Server on Centos 6.6 VirtualBox Deskop Image #
 Instructions on how to install an iRODS iCAT server on Centos version 6.6 linux on a VirtualBox image for the purposes of HydroShare iRODS development.
 
-For most of the linux command lines listed below, please cut-and-paste and execute these one-at-at-time rather than attempting to cut-and-paste and execute blocks of command lines all-at-once.
+For most of the linux command lines listed below, it is recommend but not always required to cut-and-paste and execute these one-at-at-time rather than attempting to cut-and-paste and execute blocks of command lines all-at-once.
 
 ## Create VirtualBox Image of Centos 6.6 ##
 Create a VirtualBox VM with the following:
