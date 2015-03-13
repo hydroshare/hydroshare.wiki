@@ -46,7 +46,7 @@ yum install kernel-devel
 yum install kernel-devel-2.6.32-504.el6.x86_64
 exit
 ```
-From the VM Devices menu select Install Guest Additions CD Image.... If running a GUI the virtual CD image for guest additions will automount. The reason for guest additions is so you can cut-and-paste the instructions herein to the Centos VirtualBox linux window.
+From the VM Devices menu select *Install Guest Additions CD Image....* If running a GUI the virtual CD image for guest additions will automount. The reason for guest additions is so you can cut-and-paste the instructions herein to the Centos VirtualBox linux window.
 
 Reboot your VM after installing VirtualBox Guest Additions CD Image.
 
