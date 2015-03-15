@@ -1,5 +1,5 @@
 # Removing iRODS
-To remove iRODS from your linux development environment, execute the following commands:
+To remove iRODS from your Ubuntu linux development environment, execute the following commands:
 
 Stop the iRODS iCAT server:
 ```
