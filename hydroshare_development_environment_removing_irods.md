@@ -1,5 +1,5 @@
 # Removing iRODS
-To remove iRODS from your Ubuntu linux development environment, execute the following commands:
+To remove iRODS from your linux development environment, execute the following commands:
 
 Stop the iRODS iCAT server:
 ```
@@ -20,14 +20,18 @@ sudo rm -rf /tmp/irods
 sudo rm -rf /etc/irods
 ```
 
-Uninstall iRODS
+Uninstall iRODS (use only the sudo command below for your flavor of linux):
 ```
-sudo dpkg --purge --force-all irods-icat irods-database-plugin-postgres
+DEB (e.g. Ubuntu): sudo dpkg --purge --force-all irods-icat irods-database-plugin-postgres
+RPM (e.g. Centos): sudo yum remove irods-icat irods-database-plugin-postgres
 ```
 
-Uninstall PostgreSQL
+Uninstall PostgreSQL (use only the sudo commands below for your flavor of linux):
 ```
-sudo dpkg --purge --force-all postgresql93 postgresql93-server  postgresql93-odbc
+DEB (e.g. Ubuntu): sudo dpkg --purge --force-all postgresql93 postgresql93-server  postgresql93-odbc
+DEB (e.g. Ubuntu): sudo dpkg --purge --force-all postgresql postgresql-server  postgresql-odbc
+RPM (e.g. Centos): sudo yum remove postgresql93 postgresql93-server  postgresql93-odbc
+RPM (e.g. Centos): sudo yum remove postgresql postgresql-server  postgresql-odbc
 ```
 (note: the above assumes iRODS is the only user of your postgresql installation.  If there are other users of postgrsql on your machine unrelated to the use of iRODS, you should **not** execute the above command since you would be deleting their data also)
 
