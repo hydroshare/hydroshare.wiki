@@ -31,6 +31,6 @@ sudo dpkg --purge --force-all postgresql93 postgresql93-server  postgresql93-odb
 ```
 (note: the above assumes iRODS is the only user of your postgresql installation.  If there are other users of postgrsql on your machine unrelated to the use of iRODS, you should **not** execute the above command since you would be deleting their data also)
 
-Note that any of the commands above may end in an error if you are trying to uininstall iRODS after a botched install.  That's okay since the above commands are meant to purge everything related your initial iRODS install regardless of the state it is in.
+Note that any of the commands above may end in an error if you are trying to uininstall iRODS after a botched install.  That's okay since the above commands are meant to purge everything related your initial iRODS installation regardless of the state it is in.
 
 
