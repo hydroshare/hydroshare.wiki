@@ -104,7 +104,7 @@ Get the host IP address of the VirtualBox VM (remember that **Bridged Adapter** 
 ```
 ifconfig
 ```
-Write down the nnn.nnn.nnn.nnn value next to the output inet addr:nnn.nnn.nnn.nnn
+Write down the nnn.nnn.nnn.nnn value next to the output *inet addr:nnn.nnn.nnn.nnn*
 
 Enter the VirtualBox VM hostname and ip address as the last entry in /etc/hosts as follows substituting your actual hostname for the hostname_from_above and your actual IP address for nnn.nnn.nnn.nnn:
 ```
