@@ -5,7 +5,7 @@ Stop the iRODS iCAT server:
 ```
 /var/lib/irods/iRODS/irodsctl stop
 ```
-(note: this command may end in an error if the iRODS server isn't running - that's okay)
+(note: this command may end in an error if the iRODS server isn't running or isn't installed - that's okay)
 
 Stop the postgresql server
 ```
