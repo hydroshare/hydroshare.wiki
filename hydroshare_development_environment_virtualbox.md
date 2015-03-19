@@ -61,7 +61,8 @@ Images are updated periodically and created in the format: **_hydrodev_dd_mm_yyy
 ![VirtualBox USB 2.0 Error](images/virtualbox_usb2_error.png)
 	- To fix this, from the VirtualBox UI, choose **_Settings > Ports > USB: Uncheck the "Enable USB 2.0 (EHCI) Controller"_**
 ![VirtualBox USB 2.0 Error - Fix](images/virtualbox_usb2_error_checkbox.png)
-
+	- Some Windows users have reported a **virtualization** error: VT-x/AMD-V hardware acceleration is not available on your system. Your 64-bit guest will fail to detect a 64-bit CPU and will not be able to boot.
+	- To fix this, enter your **BIOS** and enable **Virtualization Technology**.
 ### Success!
 
 If all goes well you should be boot into the new VM
