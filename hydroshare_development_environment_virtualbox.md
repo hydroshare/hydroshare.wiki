@@ -66,7 +66,7 @@ Images are updated periodically and created in the format: **_hydrodev_dd_mm_yyy
 
 ### Success!
 
-If all goes well you should be boot into the new VM
+If all goes well you should be able to boot into the new VM
 ![VirtulBox hydrodev Running](images/virtualbox_started.png)
 
 Feel free to adjust the hydrodev settings from the **Settings** window in the VirtualBox Manager to best fit your needs. Common adjustments are:
