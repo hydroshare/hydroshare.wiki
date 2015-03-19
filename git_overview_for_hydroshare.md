@@ -33,7 +33,7 @@ Using the hydrodev VM the hydroshare git repository would be cloned into the hom
 At this point there will be a hydroshare directory in the `/home` directory. Change into this directory, execute a git pull, and verify that you are on the master branch.
 
     $ cd /home/hydroshare
-    $ cd git pull
+    $ git pull
       From https://github.com/hydroshare/hydroshare
       ...
       Already up-to-date.
