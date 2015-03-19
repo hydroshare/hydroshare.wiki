@@ -10,6 +10,7 @@ Git/Github [primer](git_overview_for_hydroshare)
 	* HydroShare Development Environment - [Running Code](hydroshare_development_environment_runningcode)
 	* HydroShare Development Environment - [PyCharm](hydroshare_development_environment_pycharm)
 	* HydroShare Development Environment - [PyCharm Remote Debugging](hydroshare_development_environment_pycharm_remote_debugging)
+* [HydroShare Development Environment - iRODS]
 	* HydroShare Development Environment - [Setting up iRODS iCAT Server with VirtualBox](hydroshare_development_environment_irods_virtualbox)
 	* HydroShare Development Environment - [Removing iRODS](hydroshare_development_environment_removing_irods)
 * [[Hydroshare Developers' Guide]]
