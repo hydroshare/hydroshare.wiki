@@ -76,8 +76,7 @@ Feel free to adjust the hydrodev settings from the **Settings** window in the Vi
 
 #### Optional - Use PyCharm Community Edition on Pre-built VM
 
-The machine comes with PyCharm Professional which requires a license. If you'd like to use the free PyCharm Community Edition instead, see installation instructions in the section [Optional - PyCharm Community Edition](#optional---pycharm-community-edition).
-
+The machine comes with PyCharm Professional which requires a license. If you'd like to use the free PyCharm Community Edition instead, see installation instructions in the section [Optional - PyCharm Community Edition](#optional---pycharm-community-edition). However, the PyCharm Professional version offers a more complete feature set including debugging features that are not found in the CE. You should really be using it if you plan to do development.
 
 ---
 
