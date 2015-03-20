@@ -64,10 +64,6 @@ Images are updated periodically and created in the format: **_hydrodev_dd_mm_yyy
 	- Some Windows users have reported a **virtualization** error: _VT-x/AMD-V hardware acceleration is not available on your system. Your 64-bit guest will fail to detect a 64-bit CPU and will not be able to boot._
 	- To fix this, enter your **BIOS** and enable **Virtualization Technology**.
 
-#### Installing PyCharm Community Edition
-
-The machine comes with PyCharm Professional which requires a license. If you'd like to use the free PyCharm Community Edition instead, see installation instructions in the section [Optional - PyCharm Community Edition](#optional---pycharm-community-edition).
-
 ### Success!
 
 If all goes well you should be able to boot into the new VM
@@ -77,6 +73,11 @@ Feel free to adjust the hydrodev settings from the **Settings** window in the Vi
 
 - Increase RAM
 - Increase CPUs
+
+#### Optional - Use PyCharm Community Edition on Pre-built VM
+
+The machine comes with PyCharm Professional which requires a license. If you'd like to use the free PyCharm Community Edition instead, see installation instructions in the section [Optional - PyCharm Community Edition](#optional---pycharm-community-edition).
+
 
 ---
 
