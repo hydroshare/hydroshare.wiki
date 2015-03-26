@@ -28,7 +28,7 @@ iRODS_bag_exists=False
   * Download Full
 
 
-5 Process on iRODS iCAT Server creates unzipped bagit-formatted folder. This creates a new folder called data/ within the original folder and addes bagit-specific files as follows:
+5 Microservice on iRODS iCAT Server uses bagit.py to create unzipped bagit-formatted folder. This creates a new folder called data/ within the original folder and addes bagit-specific files as follows:
 ```
 data/
 bag-info.txt
@@ -37,7 +37,7 @@ manifest-md5.txt
 tagmanifest-md5.txt
 ```
 
- 6 iRODS then executes microservice that executes bagit.py to put folder into a bag within the HydroShare iRODS zone
+ 6 iRODS then executes microservice that executes bagit.py to put folder into a .zip bag within the HydroShare iRODS zone
 
  7 iRODS changes the iROSD_bag_extist ACL to say bag now exists and points to it:
 ```
