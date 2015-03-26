@@ -37,7 +37,7 @@ tagmanifest-md5.txt
 
  6 iRODS then executes a C microservice that execs bagit.py to put folder into a .zip bag within the HydroShare iRODS zone
 
-Underneath the hood, Steps 5 and 6 above perform the following iRODS commands to accomplish this step:
+Underneath the hood, Steps 5 and 6 above perform the following iRODS commands to accomplish these steps:
 ```
 iget -r {<GUID> of HydroShare Resource} some_temp_directory in local linux envionment on iRODS iCAT VM
 irm -rf {everything underneath <GUID>-named iRODS directory, but leaving <GUID>-named directory in tact}
