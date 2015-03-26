@@ -1,5 +1,5 @@
 # Adding Bagit to Centos 6.x
-To add Bagit to your Centos linux development environment, execute the following commands:
+HydroShare uses Bagit specification to the store resources in iRODS.  To add Bagit to your Centos linux and iRODS development environment, execute the following commands:
 
 First install EPEL (Extra Packages for Enterprise Linux) on Centos
 ```
