@@ -1,5 +1,5 @@
 # HydroShare iRODS Bagit Workflow
-The following is the iRODS Bagit Workflow:
+HydroShare uses the Bagit specification to the store resources in iRODS. The following is the iRODS Bagit Workflow:
 
  1 User creates HydroShare Resource
 
