@@ -28,7 +28,7 @@ iRODS_bag_exists=False
   * Download Full
 
 
-5 Process on iRODS Resource Server creates unzipped bagit-formatted folder. This creates a new folder called data/ within the original folder and addes bagit-specific files as follows:
+5 Process on iRODS iCAT Server creates unzipped bagit-formatted folder. This creates a new folder called data/ within the original folder and addes bagit-specific files as follows:
 ```
 data/
 bag-info.txt
