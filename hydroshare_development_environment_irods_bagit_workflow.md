@@ -14,7 +14,9 @@ resourcemap.xml
 resourcemetadata.xml
 ```
   iRODS maintains an ACL with <GUID> that says
+```
   * Bag does not exist
+```
 
 4. User executes one of the following:
   * Snapshot
