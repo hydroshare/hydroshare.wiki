@@ -3,8 +3,18 @@ The following is the iRODS Bagit Workflow:
 
 1. User creates HydroShare Resource.
 
+2. User uploads file.
 
-First install EPEL on Centos
+3. Django puts the following in the HydroShare iRODS zone in non-zipped format:
 ```
-sudo rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpmp
+<GUID>
+Contents/
+Visualization/
+resourcemap.xml
+resourcemetadata.xml
 ```
+iRODS maintains an ACL with <GUID> that says
+- Bag does not exist
+
+
+
