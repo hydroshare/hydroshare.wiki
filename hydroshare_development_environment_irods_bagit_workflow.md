@@ -35,7 +35,7 @@ manifest-md5.txt
 tagmanifest-md5.txt
 ```
 
- 6 iRODS then executes microservice that executes bagit.py to put folder into a .zip bag within the HydroShare iRODS zone
+ 6 iRODS then executes a C microservice that execs bagit.py to put folder into a .zip bag within the HydroShare iRODS zone
 
 Underneath the hood, Steps 5 and 6 above perform the following iRODS commands to accomplish this step:
 ```
