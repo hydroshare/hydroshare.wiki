@@ -5,7 +5,7 @@ HydroShare uses the Bagit specification to the store resources in iRODS. The fol
 
  2 User uploads file
 
- 3 Django puts the following folder and contents associated with a HydroShare in the HydroShare iRODS zone (i.e. in non-zipped format):
+ 3 Django puts the following folder and contents associated with a HydroShare Resource in the HydroShare iRODS zone (i.e. in non-zipped format):
 
 
 ```
