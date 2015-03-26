@@ -1,0 +1,32 @@
+# Adding Bagit to Centos
+To add Bagit to your Centos linux development environment, execute the following commands:
+
+First install EPEL on Centos
+```
+sudo rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpmp
+```
+
+Next install pip
+```
+yum install -y python-pip
+```
+
+Finally, install bagit-python (make sure you have at least Python 2.6 installed)
+```
+pip install bagit
+```
+
+Verify that bagit is installed in /usr/bin
+```
+which bagit.py
+```
+
+You are now ready to type bagit.py from the linux commnand line.
+
+See the following repo for instructions and more information:
+```
+https://github.com/LibraryOfCongress/bagit-python/blob/master/README.md
+```
+
+
+
