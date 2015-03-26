@@ -43,7 +43,7 @@ iget -r {<GUID> of HydroShare Resource} some_temp_directory in local linux envio
 irm -rf {everything underneath <GUID>-named iRODS directory, but leaving <GUID>-named directory in tact}
 irule {name of rule with C microservice that execs bagit.py on contents of some_temp_directory thus making some_temp_directory bagit-compliant and also forming a .zip bag file}
 iput {contents of some_temp_directory in bagit-compliant format back into <GUID>-named directory in iRODS}
-iput .zip bag file
+iput .zip bag file {in a place where Django knows about it}
 ```
  7 iRODS changes the iROSD_bag_extist ACL to say bag now exists and points to it:
 ```
@@ -60,8 +60,8 @@ iRODS_bag_exists=False
 iget -r {<GUID> of HydroShare Resource} some_temp_directory in local linux envionment on iRODS iCAT VM
 irm -rf {everything underneath <GUID>-named iRODS directory, but leaving <GUID>-named directory in tact}
 irule {name of rule with C microservice that execs bagit.py on contents of some_temp_directory thus making some_temp_directory bagit-compliant and also forming a .zip bag file}
-iput {contents of some_temp_directory in bagit-compliant format back into <GUID>-named directory in iRODS}
-iput .zip bag file
+iput -r {contents of some_temp_directory in bagit-compliant format back into <GUID>-named directory in iRODS}
+iput .zip bag file {in a place where Django knows about it}
 iRODS_bag_exists=True
 ```
 
