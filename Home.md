@@ -13,7 +13,6 @@ Git/Github [primer](git_overview_for_hydroshare)
 * HydroShare Development Environment - iRODS
 	* HydroShare Development Environment - [Setting up iRODS iCAT Server with VirtualBox](hydroshare_development_environment_irods_virtualbox)
 	* HydroShare Development Environment - [Adding Bagit to Centos](hydroshare_development_environment_adding_bagit_centos)
-* [[Hydroshare Developers' Guide]]
 * HydroShare Development Environment - [Removing iRODS](hydroshare_development_environment_removing_irods)
 * [[Hydroshare Developers' Guide]]
 * [[Troubleshooting Hydroshare Development]]
