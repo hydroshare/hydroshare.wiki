@@ -14,12 +14,12 @@ resourcemap.xml
 resourcemetadata.xml
 ```
 iRODS maintains an ACL with <GUID> that says
-- Bag does not exist
+* Bag does not exist
 
 4. User executes one of the following:
-- Snapshot
-- Publish
-- Download Full
+* Snapshot
+* Publish
+* Download Full
 
 5. Process on iRODS Resource Server creates unzipped bagit-formatted folder
 
