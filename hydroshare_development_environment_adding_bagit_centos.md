@@ -1,4 +1,4 @@
-# Adding Bagit to Centos
+# Adding Bagit to Centos 6.x
 To add Bagit to your Centos linux development environment, execute the following commands:
 
 First install EPEL on Centos
