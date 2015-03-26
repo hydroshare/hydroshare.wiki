@@ -3,7 +3,7 @@ HydroShare uses the Bagit specification to the store resources in iRODS.  To add
 
 First install EPEL (Extra Packages for Enterprise Linux) on Centos:
 ```
-sudo rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpmp
+sudo rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
 ```
 
 Next install pip:
