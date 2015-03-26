@@ -5,7 +5,7 @@ HydroShare uses the Bagit specification to the store resources in iRODS. The fol
 
  2 User uploads file
 
- 3 Django puts the following in the HydroShare iRODS zone in non-zipped format:
+ 3 Django puts the following folder and contents associated with a HydroShare in the HydroShare iRODS zone (i.e. in non-zipped format):
 
 
 ```
@@ -28,7 +28,7 @@ iRODS_bag_exists=False
   * Download Full
 
 
-5 Microservice on iRODS iCAT Server uses bagit.py to create unzipped bagit-formatted folder. This creates a new folder called data/ within the original folder and addes bagit-specific files as follows:
+5 Microservice on iRODS iCAT Server uses bagit.py to create bagit-formatted folder. This creates a new folder called data/ within the original folder and addes bagit-specific files as follows:
 ```
 data/
 bag-info.txt
