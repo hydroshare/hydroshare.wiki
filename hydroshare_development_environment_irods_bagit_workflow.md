@@ -36,7 +36,7 @@ bagit.txt
 manifest-md5.txt
 tagmanifest-md5.txt
 ```
-Underneath the hood, the following combination of iRODS and native linux commands are used to accomplish this step:
+Underneath the hood, the following iRODS commands are used to accomplish this step:
 ```
 iget -r {<GUID> of HydroShare Resource} some_temp_directory
 irm -rf {everything underneath <GUID>-named iRODS directory, but leaving <GUID>-named directory in tact}
