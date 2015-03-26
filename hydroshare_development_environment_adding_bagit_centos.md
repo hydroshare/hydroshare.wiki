@@ -8,12 +8,12 @@ sudo rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noa
 
 Next install pip:
 ```
-yum install -y python-pip
+sudo yum install -y python-pip
 ```
 
 Finally, install bagit-python (make sure you have at least Python 2.6 installed):
 ```
-pip install bagit
+sudo pip install bagit
 ```
 
 Verify that bagit is installed in /usr/bin:
