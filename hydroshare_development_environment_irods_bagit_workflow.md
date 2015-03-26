@@ -52,5 +52,17 @@ iRODS_bag_exists=True
 
  8 iRODS follows up on original request
 
+ 9 If any change is made by a user to the contents of the HydroShare Resource bag, the following commands are executed:
 
+```
+iRODS_bag_exists=False
+{User updates file(s) within HydroShare Resource}
+iget -r {<GUID> of HydroShare Resource} some_temp_directory in local linux envionment
+irm -rf {everything underneath <GUID>-named iRODS directory, but leaving <GUID>-named directory in tact}
+irule {name of rule with C microservice that execs bagit.py on contents of some_temp_directory thus making some_temp_directory bagit-compliant and also forming a .zip bag file}
+iput {contents of some_temp_directory in bagit-compliant format back into <GUID>-named directory in iRODS}
+iput .zip bag file
+iRODS_bag_exists=True
+```
 
+```
