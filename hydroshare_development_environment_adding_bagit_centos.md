@@ -1,22 +1,22 @@
 # Adding Bagit to Centos 6.x
 HydroShare uses the Bagit specification to the store resources in iRODS.  To add Bagit to your Centos linux and iRODS development environment, execute the following commands:
 
-First install EPEL (Extra Packages for Enterprise Linux) on Centos
+First install EPEL (Extra Packages for Enterprise Linux) on Centos:
 ```
 sudo rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpmp
 ```
 
-Next install pip
+Next install pip:
 ```
 yum install -y python-pip
 ```
 
-Finally, install bagit-python (make sure you have at least Python 2.6 installed)
+Finally, install bagit-python (make sure you have at least Python 2.6 installed):
 ```
 pip install bagit
 ```
 
-Verify that bagit is installed in /usr/bin
+Verify that bagit is installed in /usr/bin:
 ```
 which bagit.py
 ```
