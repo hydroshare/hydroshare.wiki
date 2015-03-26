@@ -52,7 +52,7 @@ iRODS_bag_exists=True
 
  8 iRODS follows up on original request
 
- 9 If any change is made by a user to the contents of the HydroShare Resource bag, the following commands are executed:
+ 9 If any change is made by a user to the contents of a HydroShare Resource bag, the following commands are executed:
 
 ```
 iRODS_bag_exists=False
