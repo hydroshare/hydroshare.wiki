@@ -39,7 +39,7 @@ tagmanifest-md5.txt
 
 Underneath the hood, Steps 5 and 6 above perform the following iRODS commands to accomplish this step:
 ```
-iget -r {<GUID> of HydroShare Resource} some_temp_directory in local linux envionment
+iget -r {<GUID> of HydroShare Resource} some_temp_directory in local linux envionment on iRODS VM
 irm -rf {everything underneath <GUID>-named iRODS directory, but leaving <GUID>-named directory in tact}
 irule {name of rule with C microservice that execs bagit.py on contents of some_temp_directory thus making some_temp_directory bagit-compliant and also forming a .zip bag file}
 iput {contents of some_temp_directory in bagit-compliant format back into <GUID>-named directory in iRODS}
