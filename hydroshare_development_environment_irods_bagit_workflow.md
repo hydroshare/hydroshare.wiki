@@ -28,11 +28,18 @@ iRODS_bag_exists=False
   * Download Full
 
 
-5 Process on iRODS Resource Server creates unzipped bagit-formatted folder
+5 Process on iRODS Resource Server creates unzipped bagit-formatted folder. This creates a new folder called data/ within the original folder and addes bagit-specific files as follows:
+```
+data/
+bag-info.txt
+bagit.txt
+manifest-md5.txt
+tagmanifest-md5.txt
+```
 
  6 iRODS then executes microservice that executes bagit.py to put folder into a bag within the HydroShare iRODS zone
 
- 7 iRODS changes the iROSD_bag_extist ACL to say bag  now exists and points to it:
+ 7 iRODS changes the iROSD_bag_extist ACL to say bag now exists and points to it:
 ```
 iRODS_bag_exists=True
 
