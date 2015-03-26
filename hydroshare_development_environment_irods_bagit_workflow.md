@@ -9,8 +9,8 @@ The following is the iRODS Bagit Workflow:
 
 
 ```
-Contents
-Visualization
+Contents/
+Visualization/
 resourcemap.xml
 resourcemetadata.xml
 
