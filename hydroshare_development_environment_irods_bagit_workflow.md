@@ -1,4 +1,4 @@
-# iRODS Bagit Workflow
+# HydroShare iRODS Bagit Workflow
 The following is the iRODS Bagit Workflow:
 
  1 User creates HydroShare Resource
