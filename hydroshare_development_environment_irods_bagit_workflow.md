@@ -5,17 +5,13 @@ The following is the iRODS Bagit Workflow:
 
 2. User uploads file
 
-3. Django puts the following in the HydroShare iRODS zone in non-zipped format:
+3. Django puts the following in the HydroShare iRODS zone in non-zipped format and maintains an ACL that says bag does not exist:
 ```
 <GUID>
 Contents/
 Visualization/
 resourcemap.xml
 resourcemetadata.xml
-```
-  iRODS maintains an ACL with <GUID> that says
-```
-  * Bag does not exist
 ```
 
 4. User executes one of the following:
