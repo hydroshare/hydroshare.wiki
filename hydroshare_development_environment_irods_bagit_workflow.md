@@ -1,30 +1,44 @@
 # iRODS Bagit Workflow
 The following is the iRODS Bagit Workflow:
 
-1. User creates HydroShare Resource
+ 1 User creates HydroShare Resource
 
-2. User uploads file
+ 2 User uploads file
 
-3. Django puts the following in the HydroShare iRODS zone in non-zipped format and maintains an ACL that says bag does not exist:
-<GUID>
-Contents/
-Visualization/
+ 3 Django puts the following in the HydroShare iRODS zone in non-zipped format:
+
+
+```
+Contents
+Visualization
 resourcemap.xml
 resourcemetadata.xml
 
+```
+iRODS maintains an ACL flag that says bag does not exist:
 
-4. User executes one of the following:
+```
+iRODS_bag_exists=False
+
+```
+
+ 4 User executes one of the following:
   * Snapshot
   * Publish
   * Download Full
 
-5. Process on iRODS Resource Server creates unzipped bagit-formatted folder
 
-6. iRODS then executes microservice that executes bagit.py to put folder into a bag within the HydroShare iRODS zone
+5 Process on iRODS Resource Server creates unzipped bagit-formatted folder
 
-7. iRODS changes ACL to say bag exists and points to it
+ 6 iRODS then executes microservice that executes bagit.py to put folder into a bag within the HydroShare iRODS zone
 
-8. iRODS follows up on original request.
+ 7 iRODS changes the iROSD_bag_extist ACL to say bag  now exists and points to it:
+```
+iRODS_bag_exists=True
+
+```
+
+ 8 iRODS follows up on original request
 
 
 
