@@ -50,5 +50,5 @@ iRODS_current_bag=NULL
 irods postprocforput is used to update checksums to be bagit-compliant
 
 ```
-  9 If at any time there are more that two zipped bags without zipbag_retain=true, delete the older ones.  This retains one level of backup plus snapshots that a user may make.
+  9 If at any time there are more than two zipped bags without zipbag_retain=true, delete the older ones.  This retains one level of backup plus snapshots that a user may make.
 ```
