@@ -29,22 +29,20 @@ iRODS_current_bag=NULL
   * Publish
   * Download Full
 
-
- 6 iRODS then zips the HydroShare Resource bag directory using ibun if necessary:
+ 5 iRODS then zips the HydroShare Resource bag directory using ibun if necessary:
 ```
 if iRODS_current_bag=NULL  # Create zip file if one does not exist.
   ibun -c irods_path_plus_filename.zip HydroShare_irods_resource
 ```
 
-
- 7 iRODS changes the iRODS_current_bag ACL to the name of the current bag:
+ 6 iRODS changes the iRODS_current_bag ACL to the name of the current bag:
 ```
 iRODS_current_bag=Bagzip_<date>.zip
 ```
 
- 8 iRODS follows up on original request.  If the user command that created the zipped bag was a snapshot request tag the bag with an ACL zipbag_retain=true  
+ 7 iRODS follows up on original request.  If the user command that created the zipped bag was a snapshot request tag the bag with an ACL zipbag_retain=true  
 
- 9 If any change is made by a user to the contents of a HydroShare Resource bag, the following commands are executed:
+ 8 If any change is made by a user to the contents of a HydroShare Resource bag, the following commands are executed:
 
 ```
 iRODS_current_bag=NULL
