@@ -5,11 +5,10 @@ HydroShare uses the [Bagit specification](https://github.com/LibraryOfCongress/b
 
  2 User uploads file
 
- 3 Django puts the following folder and contents associated with a HydroShare Resource in the HydroShare iRODS zone in bag-compliant (but non-zipped) format:
+ 3 Django puts the following folder and contents associated with a HydroShare Resource in the HydroShare iRODS zone in bag-compliant (but non-zipped) format.  The 4 top level bag files are derived using Rule :: LibraryOfCongress :: rulegenerateBagIt.r:
 
 
 ```
-data/
 bag-info.txt
 bagit.txt
 manifest-md5.txt
@@ -19,42 +18,39 @@ data/Visualization/
 data/resourcemap.xml
 data/resourcemetadata.xml
 ```
-iRODS maintains an ACL flag that says bag does not exist:
+iRODS maintains an ACL flag that holds the name of the current bag:
 
 ```
-iRODS_bag_exists=False
+iRODS_current_bag=NULL
 ```
 
- 4 User executes one of the following:
+ 4 User executes one of the following that requires a bag:
   * Snapshot
   * Publish
   * Download Full
 
 
-5 Additional files are added to bag directory for HydroShare resource on iRODS.  
-iRODS updates manifest and checksum with variation of Rule :: LibraryOfCongress :: rulegenerateBagIt.r
-
- 6 iRODS then zips the HydroShare Resource bag directory using ibun:
+ 6 iRODS then zips the HydroShare Resource bag directory using ibun if necessary:
 ```
-ibun -c irods_path_plus_filename.zip HydroShare_irods_resource
+if iRODS_current_bag=NULL  # Create zip file if one does not exist.
+  ibun -c irods_path_plus_filename.zip HydroShare_irods_resource
 ```
 
 
- 7 iRODS changes the iROSD_bag_extist ACL to say bag now exists and points to it:
+ 7 iRODS changes the iRODS_current_bag ACL to the name of the current bag:
 ```
-iRODS_bag_exists=True
+iRODS_current_bag=Bagzip_<date>.zip
 ```
 
- 8 iRODS follows up on original request
+ 8 iRODS follows up on original request.  If the user command that created the zipped bag was a snapshot request tag the bag with an ACL zipbag_retain=true  
 
  9 If any change is made by a user to the contents of a HydroShare Resource bag, the following commands are executed:
 
 ```
-iRODS_bag_exists=False
+iRODS_current_bag=NULL
 {User updates file(s) within HydroShare Resource using HydroShare Django that uses iRODS iput}
 irods postprocforput is used to update checksums to be bagit-compliant
-ibun -c irods_path_plus_filename.zip HydroShare_irods_resource
-iRODS_bag_exists=True
-```
 
+```
+  9 If at any time there are more that two zipped bags without zipbag_retain=true, delete the older ones.  This retains one level of backup plus snapshots that a user may make.
 ```
