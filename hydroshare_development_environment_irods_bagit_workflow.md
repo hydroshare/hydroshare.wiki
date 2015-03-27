@@ -18,37 +18,35 @@ data/Visualization/
 data/resourcemap.xml
 data/resourcemetadata.xml
 ```
-iRODS maintains an ACL flag that holds the name of the current bag:
+iRODS maintains an ACL flag that indicates whether a zipped bag exists:
 
 ```
-iRODS_current_bag=NULL
+iRODS_zipped_bag_exists=false
 ```
 
- 4 User executes one of the following that requires a bag:
+ 4 User executes one of the following that requires a zipped bag:
   * Snapshot
   * Publish
   * Download Full
 
-5 iRODS then zips the HydroShare Resource bag directory using ibun if necessary:
+5 iRODS creates a zipped bag using ibun if necessary:
 ```
-if iRODS_current_bag=NULL  # Create zip file if one does not exist.
+if iRODS_zipped_bag_exists=false 
+  # Create zip file if one does not exist.
   ibun -c irods_path_plus_filename.zip HydroShare_irods_resource
+  iRODS_zipped_bag_exists=true
 ```
 
- 6 iRODS changes the iRODS_current_bag ACL to the name of the current bag:
-```
-iRODS_current_bag=Bagzip_<date>.zip
-```
+ 6 iRODS follows up on original request as follows
+  * Snapshot.  Make a date stamped copy of the zipped bag. 
+  * Publish.  Make the resource immutable
+  * Download full.  Send the zipped bag 
 
- 7 iRODS follows up on original request.  If the user command that created the zipped bag was a snapshot request tag the bag with an ACL zipbag_retain=true  
-
- 8 If any change is made by a user to the contents of a HydroShare Resource bag, the following commands are executed:
+ 8 If any change is made by a user to the contents of a HydroShare Resource bag data folder, the following commands are executed:
 
 ```
-iRODS_current_bag=NULL
+iRODS_zipped_bag_exists=false
 {User updates file(s) within HydroShare Resource using HydroShare Django that uses iRODS iput}
 irods postprocforput is used to update checksums to be bagit-compliant
+delete any non date stamped zipped bag file
 
-```
-  9 If at any time there are more than two zipped bags without zipbag_retain=true, delete the older ones.  This retains one level of backup plus snapshots that a user may make.
-```
