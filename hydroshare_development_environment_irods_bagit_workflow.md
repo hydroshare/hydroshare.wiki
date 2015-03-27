@@ -42,8 +42,7 @@ if iRODS_zipped_bag_exists=false
   * Publish.  Make the resource immutable
   * Download full.  Send the zipped bag 
 
-
- 8 If any change is made by a user to the contents of a HydroShare Resource bag data folder, the following commands are executed:
+ 7 If any change is made by a user to the contents of a HydroShare Resource bag data folder, the following commands are executed:
 
 ```
 iRODS_zipped_bag_exists=false
