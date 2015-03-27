@@ -29,7 +29,7 @@ iRODS_current_bag=NULL
   * Publish
   * Download Full
 
- 5 iRODS then zips the HydroShare Resource bag directory using ibun if necessary:
+5 iRODS then zips the HydroShare Resource bag directory using ibun if necessary:
 ```
 if iRODS_current_bag=NULL  # Create zip file if one does not exist.
   ibun -c irods_path_plus_filename.zip HydroShare_irods_resource
