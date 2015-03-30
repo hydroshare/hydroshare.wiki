@@ -18,7 +18,7 @@ data/Visualization/
 data/resourcemap.xml
 data/resourcemetadata.xml
 ```
-iRODS maintains an ACL flag that indicates whether a zipped bag exists:
+iRODS maintains a flag that indicates whether a zipped bag exists:
 
 ```
 iRODS_zipped_bag_exists=false
