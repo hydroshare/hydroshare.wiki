@@ -35,15 +35,14 @@ Start Centos networking by selecting the network drop-down menu in the title bar
 Do the following commands:
 ```
 sudo su -
-wget http://packages.sw.be/rpmforge-release/rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm
-rpm -Uvh rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm
+wget http://pkgs.repoforge.org/rpmforge-release/rpmforge-release-0.5.3-1.el7.rf.x86_64.rpm
+rpm -Uvh rpmforge-release-0.5.3-1.el7.rf.x86_64.rpm
 
 yum --enablerepo rpmforge install dkms
 
 yum groupinstall "Development Tools"
 yum install kernel-devel
 
-yum install kernel-devel-2.6.32-504.el6.x86_64
 exit
 ```
 From the VM Devices menu select *Install Guest Additions CD Image....* If running a GUI the virtual CD image for guest additions will automount. The reason for guest additions is so you can cut-and-paste the instructions herein to the Centos VirtualBox linux window.
