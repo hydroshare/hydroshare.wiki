@@ -9,10 +9,8 @@ HydroShare uses the [Bagit specification](https://github.com/LibraryOfCongress/b
 
 
 ```
-bag-info.txt
 bagit.txt
 manifest-md5.txt
-tagmanifest-md5.txt
 data/Contents/
 data/Visualization/
 data/resourcemap.xml
