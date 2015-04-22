@@ -9,8 +9,8 @@ In your **local_settings.py** file, you will find a section like this:
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST_USER = 'hydroshare@hydroshare.org'
 EMAIL_HOST_PASSWORD = 'PASSWORD'
-EMAIL_HOST = 'gator3038.hostgator.com'
-EMAIL_PORT = '26'
+EMAIL_HOST = 'EMAIL_HOSTING_SERVICE'
+EMAIL_PORT = 'EMAIL_PORT_NUMBER'
 EMAIL_USE_TLS= True
 DEFAULT_FROM_EMAIL= 'hydroshare@hydroshare.org'
 ```
