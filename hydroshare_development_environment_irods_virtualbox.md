@@ -35,8 +35,8 @@ Start Centos networking by selecting the network drop-down menu in the title bar
 Do the following commands:
 ```
 sudo su -
-wget http://pkgs.repoforge.org/rpmforge-release/rpmforge-release-0.5.3-1.el7.rf.x86_64.rpm
-rpm -Uvh rpmforge-release-0.5.3-1.el7.rf.x86_64.rpm
+wget http://pkgs.repoforge.org/rpmforge-release/rpmforge-release-0.5.3-1.el6.rf.x86_64.rpm
+rpm -Uvh rpmforge-release-0.5.3-1.el6.rf.x86_64.rpm
 
 yum --enablerepo rpmforge install dkms
 
