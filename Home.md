@@ -7,6 +7,7 @@ Git/Github [primer](git_overview_for_hydroshare)
 
 * [HydroShare Development Environment - VirtualBox](hydroshare_development_environment_virtualbox)
 	* HydroShare Development Environment - [Setup](hydroshare_development_environment_setup)
+	    * Email Server Configuration - [Configure Email](hydroshare_email_using_gmail)
 	* HydroShare Development Environment - [Running Code](hydroshare_development_environment_runningcode)
 	* HydroShare Development Environment - [PyCharm](hydroshare_development_environment_pycharm)
 	* HydroShare Development Environment - [PyCharm Remote Debugging](hydroshare_development_environment_pycharm_remote_debugging)
