@@ -172,9 +172,8 @@ class Variable(AbstractMetaDataElement):
 ##Step-4:
 Now we need to create a metadata container class which must inherit from the 'CoreMetaData' container class. The purpose of a metadata container class is to group a number of metadata element class types. By inheriting from the 'CoreMetaData' container class, our new container class will automatically have association with all the dublin core metadata element types. A resource of a specific type is associated with a metadata container object of a given type. By having a relationship between a specific resource type and a specific metadata container type, we define what metadata elements are associated with a given resource type. For example, the 'GenericResource' resource type has been associated with the 'CoreMetaData' container class in hs_core.
 
-The name of the metadata container class for our resource type 'NetcdfResource' is 'NetcdfMetaData'. In this class we need to define generic relations to each of the additional metadata element class types that we want to be part of our 'NetcdfResource' resource type. For our current example we have only one additional metadata element called 'Variable'. We also need to define a generic relation to our resource type 'NetcdfResource'. This class must implement the following methods/properties:
+The name of the metadata container class for our resource type 'NetcdfResource' is 'NetcdfMetaData'. In this class we need to define generic relations to each of the additional metadata element class types that we want to be part of our 'NetcdfResource' resource type. For our current example we have only one additional metadata element called 'Variable'. This class must implement the following methods/properties:
 * get_supported_element_names(): This method needs to return a list of metadata element class names that are associated with this container class.
-* resource: This property needs to return a resource object associated with the instance of this container class.
 * delete_all_elements(): This method needs to delete all element type objects associated with this container object.
 * get_xml(): This method needs to return an xml string that represents the science metadata for the associated resource. 
 
@@ -183,8 +182,7 @@ In the models.py file, the 'NetcdfMetaData' container class can be defined as sh
 ```
 class NetcdfMetaData(CoreMetaData):
     variables = generic.GenericRelation(Variable)
-    _netcdf_resource = generic.GenericRelation(NetcdfResource)
-
+   
     @classmethod
     def get_supported_element_names(cls):
         # get the names of all core metadata elements
@@ -192,11 +190,7 @@ class NetcdfMetaData(CoreMetaData):
         # add the name of any additional element to the list
         elements.append('Variable')
         return elements
-
-    @property
-    def resource(self):
-        return self._netcdf_resource.all().first()
-
+    
     def get_xml(self):
         from lxml import etree
         # get the xml string representation of the core metadata elements
