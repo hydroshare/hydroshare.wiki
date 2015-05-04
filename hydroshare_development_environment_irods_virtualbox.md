@@ -216,3 +216,35 @@ You are now ready to access this VirtualBox VM iRODS iCAT Server from your devel
 As a suggestion, before you use the VirtualBox VM iRODS iCAT Server you created for the first time, make a copy of it so you always have a version you can later copy and use that has no resources or collections populated in it.
 
 
+----------
+
+# Tips for Complete removal of an iRODS Installation #
+
+If you would like to completely remove an iRODS installation (perhaps to re-install without an upgrade option) use the following steps:
+## WARNING: If you use this method ALL EXISTING iRODS DATA WILL BE LOST
+
+### Shut down iRODS: sudo service irods stop
+
+### Remove all iRODS packages installed
+(use 'sudo rpm -qa | grep rods' to see which packages are installed for CentOS)
+For example: sudo rpm -e irods-icat-4.1.0-0.x86_64 irods-database-plugin-postgres93-1.5-0.x86_64
+
+### Verify iRODS related directories are removed and remove if they are not
+sudo su - irods
+rm -rf /var/lib/irods
+rm -rf /etc/irods
+
+### Remove old vault directory, if it is in place other than the default location in /var/lib/irods
+
+### Drop ICAT database:
+$ sudo su - postgres
+bash-4.1$ psql
+psql (9.3.6)
+Type "help" for help.
+
+postgres=# drop database "ICAT";
+DROP DATABASE
+postgres=# \q
+bash-4.1$
+
+### Remove iRODS system user: sudo /usr/sbin/userdel irods
