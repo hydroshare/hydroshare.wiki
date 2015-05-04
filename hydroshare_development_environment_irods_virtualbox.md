@@ -218,7 +218,7 @@ As a suggestion, before you use the VirtualBox VM iRODS iCAT Server you created 
 
 ----------
 
-## Tips for Complete removal of an iRODS Installation #
+## Tips for the complete removal of an iRODS installation #
 
 If you would like to completely remove an iRODS installation (perhaps to re-install without an upgrade option) use the following steps:
 ### WARNING: If you use this method ALL EXISTING iRODS DATA WILL BE LOST
