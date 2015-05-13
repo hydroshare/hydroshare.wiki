@@ -239,6 +239,7 @@ For example: sudo rpm -e irods-icat-4.1.0-0.x86_64 irods-database-plugin-postgre
 sudo su - irods
 rm -rf /var/lib/irods
 rm -rf /etc/irods
+rm -rf /tmp/irods
 ```
 
 #### Remove old vault directory, if it is in place other than the default location in /var/lib/irods
