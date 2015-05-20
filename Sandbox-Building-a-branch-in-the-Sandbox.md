@@ -1,4 +1,4 @@
-You can do an automated build of your branch in https://jenkins.renci.org. This will use http://sandbox.hydrosahre.org
+You can do an automated build of your branch in https://jenkins.renci.org. This will use http://sandbox.hydroshare.org
 
 The status will show up in the hydoshare_builds hipchat room (https://hydroshare.hipchat.com/rooms/show/1543541)
 
