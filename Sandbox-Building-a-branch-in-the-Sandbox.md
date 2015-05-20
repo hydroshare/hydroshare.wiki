@@ -12,5 +12,10 @@ Replace CHECKOUT_BRANCH in the following URL:
 *    CLEAN_DATABASE = setup a clean database. If this is the first time testing a branch, use true, otherwise use false.
 
 
+Two users are automatically created, and used for testing scripts which will run after the build:
+* viewer
+* creator
+
+Several generic resources will be added to the sandbox during testing.
 
 
