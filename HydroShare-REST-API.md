@@ -10,5 +10,6 @@ The original design document for the REST API can be found [here](/hydroshare/hy
 
 ## Implemented REST end points
 
+- [getResourceTypes](http://dev.hydroshare.org/hsapi/resourceTypes/)
 
 ## Python client library
