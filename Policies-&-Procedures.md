@@ -22,7 +22,9 @@ We use GitHub Flow as our standard Git workflow. GitHub recommends reading [Scot
 
 ## Migrations
 1) Missing migrations must be committed and merged
+
 2) The makemigrations command must be a part of creating a new branch, not deployment (running them should be part of deployment, though)
+
 3) No branch or pull request will be accepted for merge that does not provide a complete set of migrations. No branch should be accepted for which the makemigrations command would try to generate anything that isn't already included.
 
 ## Coding standards
