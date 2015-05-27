@@ -4,13 +4,10 @@ This document is part of the [Hydroshare Developers' Guide](https://github.com/h
 
 This section documents the standards we employ within the core development group for contributing code and getting things into the dev and production environments.
 
-The [hydroshare2](https://github.com/hydroshare/hydroshare2) project contains what is necessary to run Hydroshare, but it should not contain any "extra bells and whistles." With this theory in mind, please follow the following practices:
+The [hydroshare](https://github.com/hydroshare/hydroshare) project contains what is necessary to run Hydroshare, but it should not contain any "extra bells and whistles." With this theory in mind, please follow the following practices:
 
-* Code that introduces new features into Hydroshare should be encapsulated into a Django app.  As features are completed, they will be rolled in as submodules in the [hydroshare2](https://github.com/hydroshare/hydroshare2) repository.  
+* Code that introduces new features into Hydroshare should be encapsulated into a Django app.  As features are completed, they will be rolled in as submodules in the [hydroshare](https://github.com/hydroshare/hydroshare) repository.  
 
-* All apps should be forked from the [hs_app_template](https://github.com/hydroshare/hs_app_template) repository in the [Hydroshare organization](https://github.com/hydroshare).
-
-* Bugfixes to the [hydroshare2](https://github.com/hydroshare/hydroshare2) repository should be handled as pull requests from personal forks of the [hydroshare2](https://github.com/hydroshare/hydroshare2) repository.
 
 ## Branching procedures
 
@@ -22,6 +19,11 @@ We use GitHub Flow as our standard Git workflow. GitHub recommends reading [Scot
 * When you need feedback or help, or you think the branch is ready for merging, open a pull request
 * After someone else has reviewed and signed off on the feature, you can merge it into master
 * Once it is merged and pushed to ‘master’, you can and should deploy immediately
+
+## Migrations
+1) Missing migrations must be committed and merged
+2) The makemigrations command must be a part of creating a new branch, not deployment (running them should be part of deployment, though)
+3) No branch or pull request will be accepted for merge that does not provide a complete set of migrations. No branch should be accepted for which the makemigrations command would try to generate anything that isn't already included.
 
 ## Coding standards
 
