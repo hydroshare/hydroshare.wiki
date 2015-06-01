@@ -10,8 +10,8 @@ The original design document for the REST API can be found [here](/hydroshare/hy
 
 ## Implemented REST end points
 
-- [getResourceTypes](http://dev.hydroshare.org/hsapi/resourceTypes/)
-- [getResourceList](http://dev.hydroshare.org/hsapi/resourceList/)
+- getResourceTypes: http://dev.hydroshare.org/hsapi/resourceTypes/
+- getResourceList: http://dev.hydroshare.org/hsapi/resourceList/
   - Supports filtering on:
     - creator (HydroShare user ID)
     - owner (HydroShare user ID)
@@ -24,7 +24,7 @@ The original design document for the REST API can be found [here](/hydroshare/hy
   - Return essential system metadata for a resource
 - getResource: GET http://dev.hydroshare.org/hsapi/resource/RESOURCE_ID/
   - Get zipped BagIt archive representation of a resource
-- [createResource](http://dev.hydroshare.org/hsapi/resource/)
+- createResource: http://dev.hydroshare.org/hsapi/resource/)
 - deleteResource: DELETE http://dev.hydroshare.org/hsapi/resource/RESOURCE_ID/
 - setAcccessRules: PUT http://dev.hydroshare.org/hsapi/resource/accessRules/RESOURCE_ID/
   - Support rules:
