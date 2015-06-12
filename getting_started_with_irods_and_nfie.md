@@ -40,7 +40,7 @@ Then save and exit these changes
 
 
 -----------
-## Make sure your irods_environment.json has a line that says:  "irods_default_resource": "nfieBASE_Resc",
+### Make sure your irods_environment.json has a line that says:  "irods_default_resource": "nfieBASE_Resc",
 
 or iRODS won't work correctly for you.
 
