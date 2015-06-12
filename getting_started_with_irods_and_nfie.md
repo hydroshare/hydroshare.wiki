@@ -219,6 +219,8 @@ Type the following at the linux command line prompt:
 ```
 cd {to a location on linux where you have a directory of model output}
 icd /nfiehydroZone/home/nfiepublic
+imkdir some_model_output_directory
+icd some_model_output_directory
 iput -r {name of your model ouptut directory on linux}
 ils
 ils -r
