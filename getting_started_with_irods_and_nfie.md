@@ -27,6 +27,7 @@ or
 vi irods_environment.json
 ```
 Change the line that says "your_irods_user_name" to your iRODS user name:
+```
 {
     "irods_host": "nfie.hydroshare.org",
     "irods_port": 1247,
@@ -34,7 +35,7 @@ Change the line that says "your_irods_user_name" to your iRODS user name:
     "irods_user_name": "your_irods_user_name",
     "irods_zone_name": "nfiehydroZone"
 }
-
+```
 Then save and exit these changes
 
 
