@@ -22,6 +22,8 @@ HydroShare [REST API](HydroShare-REST-API)
 * [[Troubleshooting Hydroshare Development]]
 * [[Development Roadmap]]
 * [[Server troubleshooting]]
+* [[NFIE]]
+        * Getting Started - [Getting Started With iRODS and NFIE]
 
 ### External links:
 * [Hydroshare Development Site](http://dev.hydroshare.org/): Running version of the latest build for testing purposes.
