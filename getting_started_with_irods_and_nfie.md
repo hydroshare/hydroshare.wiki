@@ -213,7 +213,7 @@ It should display the following:
 
 -----------
 
-## Recursively Put A Whole Model Output Linux Directory Into The Public Area on NFIE iRODS
+## Recursively Put A Whole Model Output Linux Directory Into The Public Area On NFIE iRODS
 
 Type the following at the linux command line prompt:
 ```
