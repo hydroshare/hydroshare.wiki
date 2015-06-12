@@ -22,7 +22,7 @@ HydroShare [REST API](HydroShare-REST-API)
 * [[Troubleshooting Hydroshare Development]]
 * [[Development Roadmap]]
 * [[Server troubleshooting]]
-* [[NFIE]]
+* NFIE
 	* Getting Started - [Getting Started With iRODS and NFIE](getting_started_with_irods_and_nfie)
 
 ### External links:
