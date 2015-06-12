@@ -109,7 +109,7 @@ It should print out something like the following on your computer screen, where 
 -----------
 
 ## Explanation Of The Previous Step
-The following is the exact text above, except there are // after each of the commands to explain what they did:
+The following is the same text as above, except there are // after each of the commands to explain what they did:
 
 Don't type this in - it's just for documentation purposes:
 ```
