@@ -7,9 +7,9 @@ This guide will get students of the National Floodplain Interoperability Experim
 -----------
 ## Get Your Linux Account Credentials
 Contact one of the following individuals to get your linux account credentials on Azure and information on where and how to login:
-Fernando Salas <fernando.r.salas@gmail.com>
-Marcelo Somos Valenzuela <marcelo.somos1@gmail.com>
-Kevin Smith <Kevin.Smith@tufts.edu>
+* Fernando Salas <fernando.r.salas@gmail.com>
+* Marcelo Somos Valenzuela <marcelo.somos1@gmail.com>
+* Kevin Smith <Kevin.Smith@tufts.edu>
 
 -----------
 ## Setup Your Personal iRODS Information
@@ -217,4 +217,3 @@ ils -r
 ```
 
 -----------
-
