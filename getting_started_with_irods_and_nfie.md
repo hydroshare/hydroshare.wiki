@@ -72,13 +72,14 @@ ipwd
 ils
 ```
 It should print out something like the following on your computer screen, where testuser will instead be your iRODS user name:
+```
 [testuser@nfie-teamtest ~]$ icd
 [testuser@nfie-teamtest ~]$ ipwd
 /nfiehydroZone/home/testuser
 [testuser@nfie-teamtest ~]$ ils
 /nfiehydroZone/home/testuser:
 [testuser@nfie-teamtest ~]$ 
-
+```
 
 Now type the following at the linux command line prompt:
 ```
@@ -90,6 +91,7 @@ ils -l
 
 It should print out something like the following on your computer screen, where testuser will instead be your iRODS user name:
 
+```
 [testuser@nfie-teamtest ~]$ cd 
 [testuser@nfie-teamtest ~]$ iput testfile.txt
 [testuser@nfie-teamtest ~]$ ils
@@ -99,7 +101,7 @@ It should print out something like the following on your computer screen, where 
 /nfiehydroZone/home/testuser:
   testuser          0 nfieBASE_Resc           93 2015-06-12.19:14 & testfile.txt
 [testuser@nfie-teamtest ~]$ 
-
+```
 
 **Congratulations!!**  You have just put your first file into iRODS!
 
@@ -116,13 +118,14 @@ ipwd // This displays your current iRODS working directory in iRODS
 ils // This lists the contents of all files in your current iRODS working directory
 ```
 It should print out something like the following on your computer screen, where testuser will instead be your iRODS user name:
+```
 [testuser@nfie-teamtest ~]$ icd // Change directory to your iRODS home directory
 [testuser@nfie-teamtest ~]$ ipwd // Display your current iRODS working directory
 /nfiehydroZone/home/testuser
 [testuser@nfie-teamtest ~]$ ils // List the contents of your current iRODS working directory
 /nfiehydroZone/home/testuser:
 [testuser@nfie-teamtest ~]$ 
-
+```
 
 Don't type this in - it's for documentation purposes:
 ```
@@ -144,6 +147,7 @@ ils
 imv testfile.text newtestfile.txt
 ```
 
+```
 [testuser@nfie-teamtest ~]$ cd
 [testuser@nfie-teamtest ~]$ icd
 [testuser@nfie-teamtest ~]$ ils
@@ -154,6 +158,7 @@ imv testfile.text newtestfile.txt
 /nfiehydroZone/home/testuser:
   newtestfile.txt
 [testuser@nfie-teamtest ~]$ 
+```
 
 The imv command above renamed the testfile.txt in iRODS to newtestfile.txt
 
@@ -197,10 +202,12 @@ ipwd
 
 It should display the following:
 
+```
 [testuser@nfie-teamtest ~]$ icd /nfiehydroZone/home/nfiepublic
 [testuser@nfie-teamtest ~]$ ipwd
 /nfiehydroZone/home/nfiepublic
 [testuser@nfie-teamtest ~]$ 
+```
 
 ### /nfiehydroZone/home/nfiepublic/ is a special NFIE iRODS directory that all NFIE students and users can read from and write to (unless you one changes the permissions)
 
