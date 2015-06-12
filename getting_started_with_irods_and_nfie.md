@@ -209,7 +209,7 @@ It should display the following:
 [testuser@nfie-teamtest ~]$ 
 ```
 
-### /nfiehydroZone/home/nfiepublic/ is a special NFIE iRODS directory that all NFIE students and users can read from and write to (unless you one changes the permissions)
+### /nfiehydroZone/home/nfiepublic/ is a special NFIE iRODS directory that all NFIE students and users can read from and write to (unless one changes the permissions)
 
 -----------
 
