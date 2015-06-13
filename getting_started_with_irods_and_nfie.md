@@ -145,8 +145,9 @@ cd
 icd
 ils
 imv testfile.text newtestfile.txt
+ils
 ```
-
+It should print out something like the following on your computer screen, where testuser will instead be your iRODS user name:
 ```
 [testuser@nfie-teamtest ~]$ cd
 [testuser@nfie-teamtest ~]$ icd
