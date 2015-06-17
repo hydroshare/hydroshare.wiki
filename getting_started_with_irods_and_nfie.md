@@ -1,4 +1,4 @@
-# NFIE - Getting Started with iRODS
+# NFIE - Getting Started With iRODS Command Line
 
 This guide will get students of the National Flood Interoperability Experiment (NFIE) summer institute (https://www.cuahsi.org/NFIE) quickly up-to-speed on using basic iRODS icommands from the linux command line.  iRODS is the Integrated Rule-Oriented Data System (http://irods.org). 
 
