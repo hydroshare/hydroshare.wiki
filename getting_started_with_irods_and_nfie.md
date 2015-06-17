@@ -193,7 +193,7 @@ Stick to simple iput and iget commands without any command line options.
 
 -----------
 
-## Put Files Into NFIE Public Space
+## Navigate To NFIE Public Space Where All NFIE Users Can Put Files
 
 Type the following at the linux command line prompt:
 ```
