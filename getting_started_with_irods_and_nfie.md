@@ -197,20 +197,20 @@ Stick to simple iput and iget commands without any command line options.
 
 Type the following at the linux command line prompt:
 ```
-icd /nfiehydroZone/home/nfiepublic
+icd /nfiehydroZone/home/public
 ipwd
 ```
 
 It should display the following:
 
 ```
-[testuser@nfie-teamtest ~]$ icd /nfiehydroZone/home/nfiepublic
+[testuser@nfie-teamtest ~]$ icd /nfiehydroZone/home/public
 [testuser@nfie-teamtest ~]$ ipwd
-/nfiehydroZone/home/nfiepublic
+/nfiehydroZone/home/public
 [testuser@nfie-teamtest ~]$ 
 ```
 
-### /nfiehydroZone/home/nfiepublic/ is a special NFIE iRODS directory that all NFIE students and users can read from and write to (unless one changes the permissions)
+### /nfiehydroZone/home/public/ is a special NFIE iRODS directory that all NFIE students and users can read from and write to (unless one changes the permissions)
 
 -----------
 
@@ -219,7 +219,7 @@ It should display the following:
 Type the following at the linux command line prompt:
 ```
 cd {to a location on linux where you have a directory of model output}
-icd /nfiehydroZone/home/nfiepublic
+icd /nfiehydroZone/home/public
 imkdir some_model_output_directory
 icd some_model_output_directory
 iput -r {name of your model ouptut directory on linux}
