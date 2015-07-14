@@ -167,7 +167,7 @@ Now type the following at the linux command line prompt:
 ```
 iget newtestfile.txt
 ```
-**Congratulations!!**  You have just retrieved your first from iRODS!
+**Congratulations!!**  You have just retrieved your first file from iRODS!
 
 -----------
 
