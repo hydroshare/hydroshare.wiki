@@ -4,7 +4,7 @@ Welcome to the Hydroshare wiki! Hydroshare is a online collaboration for sharing
 
 Git/Github [primer](git_overview_for_hydroshare)
 
-Unit testing / code coverage [primer](unit_testing_code_coverage)
+Unit testing / code coverage [primer](Unit-testing-and-Code-coverage-primer)
 
 HydroShare [REST API](HydroShare-REST-API)
 
