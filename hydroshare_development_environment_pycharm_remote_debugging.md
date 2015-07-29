@@ -34,7 +34,7 @@ This guide describes how to configure PyCharm for remote debugging Hydroshare py
 * Create a new directory called "pycharm-debug" under the "/home/hydro/" directory
 * Change the permission for the "pycharm-debug" folder (type: sudo chmod -R 777 pycharm-debug)
 * Unzip the "pycharm-debug.egg" file (located under /home/hydro/pycharm-3.4.1/) to the above "pycharm-debug" folder you created.
-* Open the "fig.yml" file in PyCharm (or any other editor). In the 'volumes:' section of the 'hydroshare:' add the following line (as the last line in this section of the fig.yml):
+* Open the "docker-compose.yml" file in PyCharm (or any other editor). In the 'volumes:' section of the 'hydroshare:' add the following line (as the last line in this section of the docker-compose.yml):
 ```
 - "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
 ```
@@ -69,9 +69,9 @@ import pydevd
 pydevd.settrace('172.17.42.1', port=21000, suspend=False)
 ```
 ### Step-4: Starting Docker Containers
-* Run "fig stop" to stop containers if they are running
-* Run "fig up" to recreate/start containers. This should pick changes you made to the fig.yml file in Step-2.
-* Run "fig ps" to make sure all containers are up
+* Run "docker-compose stop" to stop containers if they are running
+* Run "docker-compose up" to recreate/start containers. This should pick changes you made to the fig.yml file in Step-2.
+* Run "docker-compose ps" to make sure all containers are up
 
 ### Step-5: Test Remote Debugging
 * Using the browser navigate to the hydroshare home page. Login to the site.Then select "RESOURCES" menu option. The purpose of selecting this menu option is to run the 4 lines of debugging setup related code that you put inside the "my_resources" function (as described under Step-3). This allows the code running in the container to connect with PyCharm for remote debugging. Once you execute this debug setup code block (by selecting "RESOURCES" menu option), you can put breakpoints anywhere in python code and be able to hit those breakpoints.
