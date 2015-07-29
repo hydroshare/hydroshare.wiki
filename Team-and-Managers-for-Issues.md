@@ -17,6 +17,7 @@ Clean up | Hong Yi
 Refactor | Michael Stealey
 Geographic Feature | Dan Ames
 Reference Resources | Dan Ames
+Time Series | Jeff Horsburgh
 Infrastructure | Michael Stealey
 Design | David Tarboton
 Modeling | Jon Goodall
