@@ -69,7 +69,7 @@ import pydevd
 pydevd.settrace('172.17.42.1', port=21000, suspend=False)
 ```
 ### Step-4: Starting Docker Containers
-* Run "docker-compose stop" to stop containers if they are running
+* Run ```docker-compose stop``` to stop containers if they are running
 * Run "docker-compose up" to recreate/start containers. This should pick changes you made to the docker-compose.yml file in Step-2.
 * Run "docker-compose ps" to make sure all containers are up
 
