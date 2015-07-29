@@ -33,7 +33,7 @@ This guide describes how to configure PyCharm for remote debugging Hydroshare py
 ### Step-2:Mounting PyCharm Debug Modules to Hydroshare Container
 * Create a new directory called "pycharm-debug" under the "/home/hydro/" directory
 * Change the permission for the "pycharm-debug" folder (type: sudo chmod -R 777 pycharm-debug)
-* Unzip the "pycharm-debug.egg" file (located under /home/hydro/pycharm-3.4.1/) to the above "pycharm-debug" folder you created.
+* Unzip the "pycharm-debug.egg" file (located under /home/hydro/pycharm-[version]/) to the above "pycharm-debug" folder you created.
 * Open the "docker-compose.yml" file in PyCharm (or any other editor). In the 'volumes:' section of the 'hydroshare:' add the following line (as the last line in this section of the docker-compose.yml):
 ```
 - "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
