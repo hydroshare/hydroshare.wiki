@@ -13,14 +13,14 @@ $ cd /home/hydro
 $ git clone https://github.com/hydroshare/hydroshare.git
 ```
 
-In git switch to the branch of code that you want to work from
+In git, switch to the branch of code that you want to work from:
 ```
 $ cd /home/hydro/hydroshare/
 $ git checkout develop && git pull
 $ git branch <issue_no.>-<branch_desc>
 $ git checkout <issue_no.>-<branch_desc>
 ```
-From the checked out **hydroshare** repository
+Then cd to the checked out **hydroshare** repository, and 
 
 ```
 $ git submodule init
@@ -28,27 +28,28 @@ $ git submodule update
 $ cd hs_docker_base/
 $ docker build -t hs_base .
 $ cd ../
-$ fig build
-$ fig up -d
+$ ./deploy-hs
+$ docker-compose up -d
 ```
 Stop the docker components and migrate to synchronize the database with the latest code
 
 ```
-$ fig stop
-$ fig run --rm hydroshare /bin/bash
+$ docker-compose stop
+$ docker-compose run --rm hydroshare /bin/bash
 ```
-At this point you are running inside a docker container as indicated by the # prompt.
+At this point you are running inside a docker container as indicated by the # prompt. Now: 
+
 ```
 # dropdb -U postgres -h postgis postgres
 # createdb -U postgres -h postgis postgres
 # psql -U postgres -h postgis -f pg.hs_init_db.sql
 # python manage.py migrate
 ```
-If you want an admin password
+If you want an admin password, then: 
 ```
 python manage.py createsuperuser 
 ```
-Return to the main machine
+Return to the main machine:
 ```
 # exit
 ```
@@ -58,7 +59,7 @@ $ fig up -d
 ```
 Note that at the last line an alternative is just
 ```
-$ fig up
+$ docker-compose up
 ```
 This will leave a terminal running in which you can see output from the programs.  This is sometimes helpful for debugging.  If you do this, you need to open a separate terminal to continue with the remaining commands.
 
@@ -75,7 +76,6 @@ Note the eth0 address
 
 Use following URL to test from the host
 http://192.168.1.109:8000 
-
 
 ---
 
@@ -284,3 +284,7 @@ From here forward, this prompt will be referred to using the `$` symbol, and sho
 	![Superuser login screen](images/hydrodev_superuser_login.png)
 	
 	![Superuser admin page](images/hydrodev_superuser_adminpage.png)
+
+## Fig vs. docker-compose
+
+The above instructions are written for docker-compose. Installation is also possible via the workalike 'fig'. Caution: if you install both of these on your host OS for docker, fig will be used for **deploy-hs**. 
