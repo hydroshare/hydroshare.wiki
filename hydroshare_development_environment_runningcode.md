@@ -42,7 +42,7 @@ At this point you are running inside a docker container as indicated by the # pr
 ```
 # dropdb -U postgres -h postgis postgres
 # createdb -U postgres -h postgis postgres
-# psql -U postgres -h postgis -f pg.hs_init_db.sql
+# psql -U postgres -h postgis -f pg.development.sql
 # python manage.py migrate
 ```
 If you want an admin password, then: 
