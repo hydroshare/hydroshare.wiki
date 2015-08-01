@@ -9,12 +9,12 @@ Unit testing / code coverage [primer](Unit-testing-and-Code-coverage-primer)
 HydroShare [REST API](HydroShare-REST-API)
 
 
-* [HydroShare Development Environment - VirtualBox](hydroshare_development_environment_virtualbox)
-	* HydroShare Development Environment - [Setup](hydroshare_development_environment_setup)
-	    * Email Server Configuration - [Configure Email](hydroshare_email_using_gmail)
-	* HydroShare Development Environment - [Running Code](hydroshare_development_environment_runningcode)
-	* HydroShare Development Environment - [PyCharm](hydroshare_development_environment_pycharm)
-	* HydroShare Development Environment - [PyCharm Remote Debugging](hydroshare_development_environment_pycharm_remote_debugging)
+* [HydroShare Development Environment - VirtualBox (hydrodev)](hydroshare_development_environment_virtualbox)
+	* HydroShare Development Environment - [Basic configuration for a specific user](hydroshare_development_environment_setup)
+	    * Email Server Configuration - [Configuring Email to test email features](hydroshare_email_using_gmail)
+	* HydroShare Development Environment - [Creating a running hydrodev server](hydroshare_development_environment_runningcode)
+	* HydroShare Development Environment - [How to use pycharm with hydrodev](hydroshare_development_environment_pycharm)
+	* HydroShare Development Environment - [How to use remote PyCharm debugging](hydroshare_development_environment_pycharm_remote_debugging)
 * HydroShare Development Environment - iRODS
 	* HydroShare Development Environment - [Setting up iRODS iCAT Server with VirtualBox](hydroshare_development_environment_irods_virtualbox)
 	* HydroShare Development Environment - [Adding Bagit to Centos](hydroshare_development_environment_adding_bagit_centos)
