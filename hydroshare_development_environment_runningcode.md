@@ -55,9 +55,9 @@ Return to the main machine:
 ```
 Now at the main machine
 ```
-$ fig up -d
+$ docker-compose up -d
 ```
-Note that at the last line an alternative is just
+Note that at the last line an alternative is just:
 ```
 $ docker-compose up
 ```
