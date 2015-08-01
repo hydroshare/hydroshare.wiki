@@ -67,7 +67,7 @@ At this point you should be able to open a browser on hydrodev and see HydroShar
 
 ![hydrodev first run](images/hydrodev_first_run.png)
 
-If the networking for the virtual machine is bridged (The prebuilt image has been set as bridged) the HydroShare website can also be accessed from a browser on the host (and perhaps beyond if you register the ip address or name).  Obtain the guest ip address
+If the networking is configured for external access (e.g. bridged for a virtual machine) the HydroShare website can also be accessed from a browser elsewhere such as the host.  Obtain the guest ip address
 ```
 ifconfig
 ```
