@@ -34,6 +34,15 @@ The easiest way to begin with HydroShare development is to download VirtualBox a
 * [Getting started extending or customizing Hydroshare](Customizing-Hydroshare)
 * [Troubleshooting Hydroshare Development](https://github.com/hydroshare/hydroshare2/wiki/Troubleshooting-Hydroshare-Development)
 
+## Other helpful information 
+
+It is extremely useful for the HydroShare developer to be familiar with: 
+
+* Basic Django development and manage.py.
+* How to interact with docker containers. 
+
+These are beyond the scope of this wiki but there are many online resources. 
+
 ## Specialized Guides
 * [Resource creation part I: add new resource types or other objects that persist in the Hydroshare database](Add-new-resource-types-or-other-objects-that-persist-in-the-Hydroshare-database)
 * [Resource creation part II: Resource creation guide using the new resource creation workflow](https://github.com/hydroshare/hydroshare/wiki/Resource-creation-guide-using-the-new-resource-creation-workflow)
