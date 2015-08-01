@@ -17,7 +17,7 @@ Thus it is extremely difficult to build a deployment of HydroShare for developme
 
 ## Where to Begin
 
-The easiest way to begin with HydroShare development is to download VirtualBox and the VirtualBox image of HydroShare. This creates a running HydroShare deployment within VirtualBox that contains all of the docker containers HydroShare needs to run (and no data). 
+The easiest way to begin with HydroShare development is to download VirtualBox and the VirtualBox image of HydroShare. Follow the instructions below to create a running HydroShare deployment within VirtualBox that contains all of the docker containers HydroShare needs to run (without data). 
 
 * [HydroShare Development Environment - VirtualBox (hydrodev)](hydroshare_development_environment_virtualbox)
     * hydrodev - [Creating a running hydrodev HydroShare](hydroshare_development_environment_runningcode)
