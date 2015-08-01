@@ -11,8 +11,8 @@ HydroShare [REST API](HydroShare-REST-API)
 
 * [HydroShare Development Environment - VirtualBox (hydrodev)](hydroshare_development_environment_virtualbox)
     * hydrodev - [Creating a running hydrodev server](hydroshare_development_environment_runningcode)
-    * hydrodev - [Basic configuration for a specific user](hydroshare_development_environment_setup)
-        * hydrodev - [Email server configuration](hydroshare_email_using_gmail)
+    * hydrodev - [Basic configuration for a specific developer](hydroshare_development_environment_setup)
+    * hydrodev - [Email server configuration](hydroshare_email_using_gmail)
     * hydrodev - [How to configure and use PyCharm](hydroshare_development_environment_pycharm)
     * hydrodev - [How to use remote PyCharm debugging](hydroshare_development_environment_pycharm_remote_debugging)
 * hydrodev - iRODS
