@@ -10,12 +10,12 @@ HydroShare [REST API](HydroShare-REST-API)
 
 
 * [HydroShare Development Environment - VirtualBox (hydrodev)](hydroshare_development_environment_virtualbox)
-	* HydroShare Development Environment - [Basic configuration for a specific user](hydroshare_development_environment_setup)
-	    * Email Server Configuration - [Configuring Email to test email features](hydroshare_email_using_gmail)
-	* HydroShare Development Environment - [Creating a running hydrodev server](hydroshare_development_environment_runningcode)
-	* HydroShare Development Environment - [How to use pycharm with hydrodev](hydroshare_development_environment_pycharm)
-	* HydroShare Development Environment - [How to use remote PyCharm debugging](hydroshare_development_environment_pycharm_remote_debugging)
-* HydroShare Development Environment - iRODS
+        * [hydrodev - Creating a running hydrodev server](hydroshare_development_environment_runningcode)
+        * [hydrodev - Basic configuration for a specific user](hydroshare_development_environment_setup)
+	        * [hydrodev - Email server configuration](hydroshare_email_using_gmail)
+	* [hydrodev - How to configure and use PyCharm](hydroshare_development_environment_pycharm)
+	* [hydrodev - How to use remote PyCharm debugging (hydroshare_development_environment_pycharm_remote_debugging)
+        * HydroShare Development Environment - iRODS
 	* HydroShare Development Environment - [Setting up iRODS iCAT Server with VirtualBox](hydroshare_development_environment_irods_virtualbox)
 	* HydroShare Development Environment - [Adding Bagit to Centos](hydroshare_development_environment_adding_bagit_centos)
 	* HydroShare Development Environment - [iRODS Bagit Workflow](hydroshare_development_environment_irods_bagit_workflow)
@@ -24,12 +24,12 @@ HydroShare [REST API](HydroShare-REST-API)
 * [[Troubleshooting Hydroshare Development]]
 * [[Development Roadmap]]
 * [[Server troubleshooting]]
-* NFIE
-	* [Getting Started With HydroShare, iRODS, and NFIE](getting_started_with_irods_and_nfie)
+* [NFIE: Getting Started With HydroShare, iRODS, and NFIE](getting_started_with_irods_and_nfie)
 * [Team and Managing Issues](Team-and-Managers-for-Issues)
 
 ### External links:
-* [Hydroshare Development Site](http://dev.hydroshare.org/): Running version of the latest build for testing purposes.
+* [Hydroshare Development Site (http://dev.hydroshare.org)](http://dev.hydroshare.org/): Running version of the latest build for testing purposes.
+* [HydroShare Production Site (http://www.hydroshare.org)](http://www.hydroshare.org/): Current production release. 
 * [API Design Document](https://github.com/hydroshare/hydroshare2/raw/master/docs/HydroShareWebServiceInterfaceDesign.pdf)
 * [Metadata Dictionary Design Document](https://github.com/hydroshare/hydroshare2/raw/master/docs/HydroShareResourceDescriptionVocabularies.xlsx)
 * [How to Push/Pull Changes to Hydroshare in GitHub](https://github.com/hydroshare/hydroshare2/raw/master/docs/How%20To%20Push-Pull%20Changes%20in%20GitHub.pdf)
