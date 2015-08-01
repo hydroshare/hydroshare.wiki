@@ -5,13 +5,15 @@ This document is primarily intended for developers looking to work on Hydroshare
 ## Overview
 
 HydroShare is a complex project composed from several interacting services, including: 
+
 * A Django/python website
 * An iRODS distributed file store. 
 * A queue store with rabbitmq and celery, and two queue workers. 
 * A Redis application cache. 
+
 New components are constantly being added, so this list can expand quickly. 
 
-Thus it is extremely difficult to build a deployment of HydroShare for development purposes without help. There are -- however -- several scripts in the base HydroShare distribution that can help you build instances of the whole HydroShare suite as docker instances. Thus, you can have all of the interconnected components running on one machine rather than several. 
+Thus it is extremely difficult to build a deployment of HydroShare for development purposes without help. There are several scripts in the base HydroShare distribution that can help you build instances of the whole HydroShare suite as docker instances. Thus, you can have all of the interconnected components running on one machine rather than several. This is the way that most of us develop for HydroShare.  
 
 ## Where to Begin
 
