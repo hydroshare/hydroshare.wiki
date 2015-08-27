@@ -186,7 +186,7 @@ If you are developing on a Mac, you can share the hydroshare repository from you
     
     exit 0
     ```
-4. Run the bind call using sudo
+4. Run the `rc.local` script call using sudo
 
     ```bash
     hydro@hydro-VirtualBox:~$ sudo /etc/rc.local
