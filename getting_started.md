@@ -1,6 +1,6 @@
 # Getting Started
 
-The HydroShare code is meant to be run by the developers in a local Linux development environment making use of [Docker](https://docs.docker.com) and [docker-compose](https://docs.docker.com/compose/install/).
+The HydroShare code is meant to be run by developers in a local Linux development environment making use of [Docker](https://docs.docker.com) and [docker-compose](https://docs.docker.com/compose/install/).
 
 A predefined Xubuntu image has been created in [VirtualBox](https://www.virtualbox.org) and is available for download here: [hydrodev-xubuntu-MM-DD-YYYY-vbox.ova](http://distribution.hydroshare.org/public_html/). 
 
@@ -16,7 +16,7 @@ A predefined user named `hydro` with sudo rights has been designated as the defa
 
 ## Running HydroShare
 
-The hydroshare code is configured with the assumption the the developer is using the **hydrodev** VM and will be operating as user **hydro** from the `/home/hydro` directory.
+The hydroshare code is configured with the assumption that the developer is using the **hydrodev** VM and will be operating as user **hydro** from the `/home/hydro` directory.
 
 A new installation would first require the cloning of the hydroshare repository.
 
