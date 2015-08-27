@@ -2,12 +2,12 @@
 
 The HydroShare code is meant to be run by the developers in a local Linux development environment making use of [Docker](https://docs.docker.com) and [docker-compose](https://docs.docker.com/compose/install/).
 
-A predefined Xubuntu image has been created in VirtualBox and is available for download here: [hydrodev-xubuntu-MM-DD-YYYY-vbox.ova](http://distribution.hydroshare.org/public_html/). 
+A predefined Xubuntu image has been created in [VirtualBox](https://www.virtualbox.org) and is available for download here: [hydrodev-xubuntu-MM-DD-YYYY-vbox.ova](http://distribution.hydroshare.org/public_html/). 
 
 - Use the most recent MM-DD-YYY image if there are multiples listed
 - This image is updated from time to time, but it is the developer's responsibility to keep the VM in good running order once they've installed it locally.
 
-The **hydrodev** VM is distributed as a [VirtualBox](https://www.virtualbox.org) Appliance and can be installed by choosing `File > Import Appliance` from the VirtualBox menu.
+The **hydrodev** VM is distributed as a *VirtualBox Appliance* and can be installed by choosing `File > Import Appliance` from the VirtualBox menu.
 
 A predefined user named `hydro` with sudo rights has been designated as the default user.
 
@@ -38,8 +38,8 @@ The developer should base any work they do from the develop branch as follows.
 hydro@hydro-VirtualBox:~/hydroshare$ git checkout develop
 Branch develop set up to track remote branch develop from origin.
 Switched to a new branch 'develop'
-hydro@hydro-VirtualBox:~/hydroshare$ git checkout -b my-development-branch
-Switched to a new branch 'my-development-branch'
+hydro@hydro-VirtualBox:~/hydroshare$ git checkout -b 123-my-development-branch
+Switched to a new branch '123-my-development-branch'
 ```
 At this point the developer could deploy the base hydroshare code in hydrodev using the `hsctl` script.
 
@@ -59,7 +59,7 @@ Running migrations:
 
 When the build is finished the developer would be able to access the running hydroshare site at [http://localhost:8000/](http://localhost:8000/)
 
-A single administrative user is included with the deployment.
+A single administrative user is included with the django deployment of HydroShare.
 
 - username: **admin**
 - password: **default**
