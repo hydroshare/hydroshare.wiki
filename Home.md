@@ -2,6 +2,8 @@ Welcome to the Hydroshare wiki! Hydroshare is a online collaboration for sharing
 
 ### On this wiki:
 
+[Getting Started](getting_started) with HydroShare
+
 Git/Github [primer](git_overview_for_hydroshare)
 
 Unit testing / code coverage [primer](Unit-testing-and-Code-coverage-primer)
