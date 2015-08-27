@@ -135,3 +135,60 @@ Meaning of each entry:
 - SSL_CERT_DIR: Location of the self generated SSL certificate files directory in development environment (default is `/home/hydro/hydroshare/nginx/cert-files`)
 - SSL_CERT_FILE: SSL cert file name (default is `hydrodev-vb.example.org.cert`)
 - SSL_KEY_FILE: SSL key file name (default is `hydrodev-vb.example.org.key`)
+
+---
+
+## Advanced Configuration
+
+### VirtualBox Shared Volume
+
+If you are developing on a Mac, you can share the hydroshare repository from your local host with the hydrodev guest virtual machine.
+
+1. Withe the VM powered off, set up the share in the hydrodev settings
+    - From the VirtualBox Manager choose `Settings` then `Shared Folders`
+    - Choose to add a new folder and fill out the dialogue box
+    <img src="images/virtualboxsharedfolder.png" width="400">
+2. Create a mount directory on the hydrodev virtual machine
+    - Start the VM and create an empty hydroshare directory at `/home/hydro`
+    
+    ```
+    hydro@hydro-VirtualBox:~$ cd /home/hydro/
+    hydro@hydro-VirtualBox:~$ mkdir hydroshare
+    ```
+3. Add the mount parameters to `/etc/rc.local` 
+    - Edit the `/etc/rc.local` file to refect the folder that you want to bind
+    
+    ```
+    hydro@hydro-VirtualBox:~$ sudo vim /etc/rc.local
+    ```
+    
+    - The entries take the form of `mount --bind /media/sf_sharename /path/to/mountpoint`
+    
+    ```
+    #!/bin/sh -e
+    #
+    # rc.local
+    #
+    # This script is executed at the end of each multiuser runlevel.
+    # Make sure that the script will "exit 0" on success or any other
+    # value on error.
+    #
+    # In order to enable or disable this script just change the execution
+    # bits.
+    #
+    # By default this script does nothing.
+
+    ### HydroShare repository
+    mount --bind /media/sf_hydroshare /home/hydro/hydroshare
+
+    ### PyCharm Debugging directory
+    #mount --bind /media/sf_pycharm-debug /home/hydro/pycharm-debug
+
+    exit 0
+    ```
+4. Run the bind call using sudo
+
+    ```
+    hydro@hydro-VirtualBox:~$ sudo /etc/rc.local
+    ```
+    - This script will be executed automatically on subseqent reboots during the start process
