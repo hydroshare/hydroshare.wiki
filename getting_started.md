@@ -144,27 +144,27 @@ Meaning of each entry:
 
 If you are developing on a Mac, you can share the hydroshare repository from your local host with the hydrodev guest virtual machine.
 
-1. Withe the VM powered off, set up the share in the hydrodev settings
+1. With the VM powered off, set up the share in the hydrodev settings
     - From the VirtualBox Manager choose `Settings` then `Shared Folders`
     - Choose to add a new folder and fill out the dialogue box
     <img src="images/virtualboxsharedfolder.png" width="400">
 2. Create a mount directory on the hydrodev virtual machine
     - Start the VM and create an empty hydroshare directory at `/home/hydro`
     
-    ```
+    ```bash
     hydro@hydro-VirtualBox:~$ cd /home/hydro/
     hydro@hydro-VirtualBox:~$ mkdir hydroshare
     ```
 3. Add the mount parameters to `/etc/rc.local` 
     - Edit the `/etc/rc.local` file to refect the folder that you want to bind
     
-    ```
+    ```bash
     hydro@hydro-VirtualBox:~$ sudo vim /etc/rc.local
     ```
     
-    - The entries take the form of `mount --bind /media/sf_sharename /path/to/mountpoint`
+    - The entries take the form of: `mount -t vboxsf -o uid=1000,gid=1000 sharename /path/to/mountpoint`
     
-    ```
+    ```vim
     #!/bin/sh -e
     #
     # rc.local
@@ -179,16 +179,16 @@ If you are developing on a Mac, you can share the hydroshare repository from you
     # By default this script does nothing.
 
     ### HydroShare repository
-    mount --bind /media/sf_hydroshare /home/hydro/hydroshare
-
+    mount -t vboxsf -o uid=1000,gid=1000 hydroshare /home/hydro/hydroshare
+    
     ### PyCharm Debugging directory
-    #mount --bind /media/sf_pycharm-debug /home/hydro/pycharm-debug
-
+    #mount -t vboxsf -o uid=1000,gid=1000 pycharm-debug /home/hydro/pycharm-debug
+    
     exit 0
     ```
 4. Run the bind call using sudo
 
-    ```
+    ```bash
     hydro@hydro-VirtualBox:~$ sudo /etc/rc.local
     ```
     - This script will be executed automatically on subseqent reboots during the start process
