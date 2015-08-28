@@ -178,6 +178,9 @@ If you are developing on a Mac, you can share the hydroshare repository from you
     #
     # By default this script does nothing.
 
+    ### Optional settling time based on user observation
+    #sleep 10s
+
     ### HydroShare repository
     mount -t vboxsf -o uid=1000,gid=1000 hydroshare /home/hydro/hydroshare
     
@@ -192,3 +195,4 @@ If you are developing on a Mac, you can share the hydroshare repository from you
     hydro@hydro-VirtualBox:~$ sudo /etc/rc.local
     ```
     - This script will be executed automatically on subseqent reboots during the start process
+    - May want to allow a 10 second sleep to the `rc.local` script prior to the mount call being made to let the state of the VM settle. On occasion this script could be called prior to the system being ready to mount a shared volume.
