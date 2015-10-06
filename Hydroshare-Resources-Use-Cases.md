@@ -1,0 +1,155 @@
+# Model Resources use cases:
+## Model Program and Model Instance resources in HydroShare:
+**Model Program resource** describes the software component of a generic model within the water domain. This resource consists of specific metadata that enables scientists to retrieve all the content and information required to get a model up-and-running. This resource consists of uploaded content such as source code, compiled binaries, and documentation.
+
+**Model Instance resource** defines the input and output data for a generic hydrological model, for a specific time and place. This resource consists of specific metadata to describe the model content as well as the Model Program resource that is used to execute a simulation.
+
+The **Model Program resource** can be related to many **Model Instance resources** to completely describe a simulation and the exact software version used for a particular study, to make data replication possible.
+
+![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/1.png)
+
+[Hydroshare resources and their metadata terms definition](https://www.hydroshare.org/terms)
+
+## Use case No.1:
+### Use case description:
+
+* Rocky Branch is an urban watershed located in downtown Columbia, South Carolina, USA. Because a significant portion of the watershed is developed, high intensity storms that typically occur during the summertime result in flooding at many locations within the watershed.  Our research objective is to better understand the potential of distributed stormwater controls, rain gardens, as a retrofit for flood mitigation within an urbanized watershed.
+* The EPA stormwater management model (SWMM v.5) was applied to model the Rocky Branch watershed. The model consists of 134 subwatersheds and 188 river channels and conduits. River cross-sections were defined using surveyed measurements and conduit dimension were defined using measurements collected by site visits. The data used by the model were collected from local and national organizations and then were processed using Geographic Information System (GIS) to construct input files for the model.
+* For this study, two model instances were created. The first instance is a well calibrated and evaluated model that simulates flooding events in the Rocky Branch watershed. The second model instance extends the first model instance by including additional (hypothetical) stormwater controls to test if the controls mitigate flooding in the watershed. 
+
+![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/2.png)
+
+What is the **problem**?
+
+We submitted a journal paper describing our study and wish to also publish the model instances resulting from the study. We have already received requests for the model instances used in our study and we expect these requests to increase once the paper is published. We believe the model instance is an important product from our work and would like it to be published and citable as well. The research was funded by NSF and we would like to publish the model instance as part of our data management plan. 
+
+Why **HydroShare**?
+
+* **HydroShare** has “hydro value added” metadata and resource types designed specifically for sharing models (model instances and model programs).
+
+* **HydroShare** generates a unique identifier for each resource that can be used for citation.
+
+* **HydroShare** allows for larger files common with hydrologic modeling. Each resource can be up to 10 GB. 
+
+### HydroShare Implementation of Rocky Branch Use Case
+To share the use case instance through HydroShare, three resources should be created:
+* **Model Program resource** for the hydrologic mode used l (EPA SWMM)
+* **Model Instance resource** for the first instance “Rocky Branch watershed simulation without rain gardens implementation”
+* **Model Instance resource** for the second instance “Rocky Branch watershed simulation with rain gardens implementation”
+
+![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/usecaseworkflow.png)
+
+#### Use case Model Instance resource creation (step by step):
+**1.** Go to www.hydroshare.org and login using your username and password then click on “RESOURCES.”
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-1.png)
+
+**2.** Click on “+ Create new” to create new resource in HydroShare.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-2.png)
+
+**3.** From the dropdown list in front of “Select a resource type” select the required resource type. In our case select “Model Instance.”
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-3.png)
+
+**4.** Add a title for the Model Instance resource in front of “Title.” Click on “Choose files” tab and choose the required files to be uploaded to this Model Instance resource. In our case there are five files to be uploaded. Select all the five files and then click “Open.”
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-4.png)
+
+**5.** Now, we have a resource type, title, and selected files to be uploaded. Once we click on the “Create Resource” button the resource will be created and will be assigned by a Unique Identifier. 
+Note: You can only create the resource by selecting the resource type and then later to can modify the title and upload the associated files.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-5.png)
+
+**6.** Now, you can see the landing page of the created resource. It includes all of the information related to the created resource like type, owner, UI, file content, and the resource specific metadata. Click on the metadata edit button to start insert and edit the resource metadata
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-6.png)
+
+**7.** Modify the resource title if needed. Add an abstract. Add Subject. Select a license.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-7.png)
+
+**8.** Select “Contact” tab and add any author or contributor.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-8.png)
+
+**9.** Select “Coverage” tab and add the spatial and temporal coverage of the created resource.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-9.png)
+
+**10.** Select “Resource specific” tab which includes the specific metadata for the created resource. For the Model Instance resource there are two more metadata terms which are ModelOutput and ExecutedBy. For the ModelOutput term, if the uploaded files includes the output select “Yes” otherwise select “No.”
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-10.png)
+
+**11.** For the ExecutedBy term, From the dropdown list in front of “Model name” select the Model Program that is used to execute the Model Instance resource.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-11.png)
+
+**12.** Once the Model Program is selected, there are some related metadata show up to verify that you select the correct Model Program. Then click “Save changes” to save the selected Model Program resource.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-12.png)
+
+**There are two places for the resource specific metadata terms:**
+
+* The first place is through the “Resource Specific” landing page.
+
+![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-13.png)
+
+* The second place is located in downloaded resource content package in file called “resourcemetadata.xml”
+
+![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-14.png)
+
+Morsy, M.M. (2015). Rocky Branch watershed simulation, HydroShare, http://www.hydroshare.org/resource/12d195906f2c41918cb24e11a5c3ab60
+
+**What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?**
+
+In this case you need to create a new Model Program resource by applying the following steps, and then link it back to the Model Instance resource using the ExecutedBy metadata term.
+
+#### Use case Model Program resource creation (step by step):
+
+All the steps from **1** till **8** are the same as the creation of Model Instance resource but rather than select Model Instance select Model Program as the resource type.
+
+**9.** Select “Resource specific” which includes the specific metadata for the created resource. For the Model Program resource there are ten more metadata terms. For the “Version” tab insert SWMM model version which is 5.1.009.
+
+**10.** Under the “Language” insert the programming language(s) that the model was written in. In this case, C.
+
+**11.** Under the “Software Repository” insert a URL to the source code repository (e.g., Github, Bitbucket, etc.). The SWMM model does not have any.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/mp-1.png)
+
+**12.** Under the “Operating System” insert the compatible operating system with the hydrologic model which is Windows XP, and 7.
+
+**13.** Under the “Release Date” insert the date of the software release which is 2015-04-30.
+
+**14.** Under the “Website” insert a URL providing addition information about the software which is http://www2.epa.gov/water-research/storm-water-management-model-swmm?#downloads.
+
+**15.** Under “Release Notes” select from the dropdown list on of the uploaded files that represent notes about the software release.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/mp-2.png)
+
+
+**16.** Under “User Manual” select from the dropdown list on of the uploaded files that represent the user manual for the model.
+
+**17.** Under “Theoretical Manual” select from the dropdown list on of the uploaded files that represent the theoretical manual for the model.
+
+**18.** Under “Source Code” select from the dropdown list on of the uploaded files that represent the archive of the source code for the model.
+
+**19.** Click “Save changes” button to save all entries.
+
+  ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/mp-3.png)
+
+**There are two places for the resource specific metadata terms:**
+
+* The first place is through the “Resource Specific” landing page.
+
+![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/mp-4.png)
+
+* The second place is located in downloaded resource content package in file called “resourcemetadata.xml”
+
+![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/mp-5.png)
+
+Rossman, L., T.Schade, D.Sullivan, R.Dickinson, C.Chan, E.Burgess (2015). Storm Water Management Model (SWMM), HydroShare,http://www.hydroshare.org/resource/2cddae40e9594c21b947fdbbe4225439
+
+
+
+
