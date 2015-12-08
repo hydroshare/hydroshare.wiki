@@ -41,8 +41,8 @@ Installation and usage instructions for the Python client library can be found [
 
 The HydroShare REST API supports OAuth 2.0, which allows third-party applications to securely perform actions on behalf of HydroShare users.  Application authors wishing to use OAuth with HydroShare must first register their application [here](https://www.hydroshare.org/o/applications/).  Make sure you select the following options when you register your application: 
 
-    Client type: _Confidential_
-    Authorization grant type: _Authorization code_  
+    Client type: Confidential
+    Authorization grant type: Authorization code 
 
 You will also have to supply a redirect URL, which HydroShare will use to return an authorization code back to your application.
 
