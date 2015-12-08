@@ -42,7 +42,7 @@ The HydroShare REST API supports OAuth 2.0, which allows third-party application
 
 > Note: the web server that hosts the redirect URL must be configured to use HTTPS
 
-To integrate your application with HydroShare's OAuth 2.0 implementation, you will need to configure two URLs, the authorization URL, and the access token URL.  Your application makes a request to the authorization URL to identify itself as a valid OAuth client to HydroShare.  Once your client receives an authorization code, it can then make a request to the access token URL to obtain an access token.  Once the access token has been obtained, your application is then able to make REST API requests on behalf of the user.  Use the following URLs:
+To integrate your application with HydroShare's OAuth 2.0 implementation, you will need to configure two URLs, the authorization URL, and the access token URL.  Your application makes a request to the authorization URL to identify itself as a valid OAuth client to HydroShare.  Once your client receives an authorization code, it can then make a request to the access token URL to obtain an access token.  Once the access token has been obtained, your application is then able to make REST API requests on behalf of a user.  Use the following URLs:
 
     Authorization URL: https://hydroshare.org/o/authorize/
     Access token URL: https://hydroshare.org/o/token/
