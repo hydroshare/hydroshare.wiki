@@ -44,7 +44,7 @@ The HydroShare REST API supports OAuth 2.0, which allows third-party application
     Client type: Confidential
     Authorization grant type: Authorization code 
 
-You will also have to supply a redirect URL, which HydroShare will use to return an authorization code back to your application.
+You will also have to supply a redirect URL, which HydroShare will use to return an authorization code back to your application.  When you register your application, HydroShare will assign you a _client ID_ and a _client secret_.  You will need these to configure your OAuth 2.0 client.
 
 > Note: the web server that hosts the redirect URL must be configured to use HTTPS
 
