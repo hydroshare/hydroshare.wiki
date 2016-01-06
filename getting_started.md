@@ -1,8 +1,8 @@
-# Getting Started
+# Getting Started with HydroShare
 
 The HydroShare code is meant to be run by developers in a local Linux development environment making use of [Docker](https://docs.docker.com) and [docker-compose](https://docs.docker.com/compose/install/).
 
-A predefined Xubuntu image has been created in [VirtualBox](https://www.virtualbox.org) and is available for download here: [hydrodev-xubuntu-MM-DD-YYYY-vbox.ova](http://distribution.hydroshare.org/public_html/). 
+A predefined Lubuntu image has been created in [VirtualBox](https://www.virtualbox.org) and is available for download here: [hydrodev-lubuntu-MM-DD-YYYY-vbox.ova](http://distribution.hydroshare.org/public_html/). 
 
 - Use the most recent MM-DD-YYY image if there are multiples listed
 - This image is updated from time to time, but it is the developer's responsibility to keep the VM in good running order once they've installed it locally.
@@ -44,7 +44,7 @@ Switched to a new branch '123-my-development-branch'
 At this point the developer could deploy the base hydroshare code in hydrodev using the `hsctl` script.
 
 ```bash
-hydro@hydro-VirtualBox:~/hydroshare$ ./hsctl deploy
+hydro@hydro-VirtualBox:~/hydroshare$ ./hsctl rebuild --db
 ...
 Operations to perform:
   Synchronize unmigrated apps: debug_toolbar, galleries, irods_browser_app, accounts, conf, rest_framework, forms, gis, generic, boot, comments, blog, jquery_ui, crispy_forms, core, hs_metrics, filebrowser_safe, sitemaps, pages, mobile, autocomplete_light, djcelery, widget_tweaks, django_extensions
@@ -71,22 +71,32 @@ The supplied HydroShare Control script named `hsctl` has been created to provide
 ```bash
 hydro@hydro-VirtualBox:~/hydroshare$ ./hsctl --help
 *** HydroShare Control script ***
-usage: ./hsctl deploy      # deletes all database and container contents and deploys from scratch
-usage: ./hsctl loaddb      # loads database specified in hydroshare-config.yaml into running container
-usage: ./hsctl rebuild     # deletes hydroshare container contents only and deploys using exsiting database
-usage: ./hsctl restart     # restarts the hydroshare container without rebuilding
-usage: ./hsctl start       # attempts to start all containers
-usage: ./hsctl stop        # stops all running containers
+usage: ./hsctl loaddb          # loads database specified in hydroshare-config.yaml into running container
+usage: ./hsctl managepy [args] # use the arguments in a manage.py [args] call from the hydroshare container
+usage: ./hsctl maint_off       # removes maintenance page (only if USE_NGINX = true)
+usage: ./hsctl maint_on        # displays maintenance page (only if USE_NGINX = true)
+usage: ./hsctl rebuild         # deletes hydroshare container contents only and deploys using exsiting database
+usage: ./hsctl rebuild --db    # deletes all database and container contents and deploys from scratch
+usage: ./hsctl rebuild_index   # rebuild solr index in a non-interactive way
+usage: ./hsctl restart         # restarts the hydroshare container without rebuilding
+usage: ./hsctl start           # attempts to start all containers
+usage: ./hsctl stop            # stops all running containers
+usage: ./hsctl update_index    # update solr index in a non-interactive way to be run as a cron job
 ```
 
 Functionality
 
-- **deploy:** Fully stops, removes and deletes any prior hydroshare docker containers, images and database contents prior to installing a clean copy of the hydroshare codebase as defined in the `hydroshare-config.yaml` file
 - **loaddb:** Deletes existing database and reloads the database specified in the `hydroshare-config.yaml` file.
+- **managepy [args]** Executes a `python manage.py [args]` call on the running hydroshare container.
+- **maint_off** Removes the maintenance page from view (only if NGINX is being used).
+- **maint_on** Displays the maintenance page in the browser (only if NGINX is being used).
 - **rebuild:** Stops, removes and deletes only the hydroshare docker containers and images while retaining the database contents on the subsequent build as defined in the `hydroshare-config.yaml` file
+- **rebuild --db:** Fully stops, removes and deletes any prior hydroshare docker containers, images and database contents prior to installing a clean copy of the hydroshare codebase as defined in the `hydroshare-config.yaml` file.
+- **rebuild_index** Rebuilds the solr/haystack index in a non-interactive way.
 - **restart:** Restarts the django server only (and nginx if applicable).
 - **start:** Starts all containers as defined in the `docker-compose.yml` file (and nginx if applicable).
 - **stop:** Stops all containers as defined in the `docker-compose.yml` file.
+- **update_index** Updates the solr/haystack index in a non-interactive way.
 
 ### hydroshare-config.yaml
 
@@ -97,6 +107,7 @@ Located at `config/hydroshare-config.yaml` this file defines the local developme
 HS_PATH: /home/hydro/hydroshare
 HOST_SSL_DIR: /home/hydro/hs-certs
 HS_DATABASE: pg.development.sql
+HS_LOG_FILES: /home/hydro/hydroshare/log
 
 ### Deployment Options ###
 USE_NGINX: false
@@ -110,6 +121,8 @@ NGINX_DIR: /home/hydro/hydroshare/nginx
 SSL_CERT_DIR: /home/hydro/hydroshare/nginx/cert-files
 SSL_CERT_FILE: hydrodev-vb.example.org.cert
 SSL_KEY_FILE: hydrodev-vb.example.org.key
+
+### REQUIRES BLANK LINE AFTER LAST VARIABLE DEFINITION ###
 ```
 
 Meaning of each entry:
@@ -118,7 +131,8 @@ Meaning of each entry:
 
 - HS_PATH: Location of the hydroshare repository in development environment (default is `/home/hydro/hydroshare`).
 - HOST_SSL_DIR: Location of SSL certificate files in the local environment (default is `/home/hydro/hs-certs`).
-- HS_DATABASE: Which database to use for **deploy** or **loaddb** calls (default is `pg.development.sql`).
+- HS_DATABASE: Which database to use for **rebuild --db** or **loaddb** calls (default is `pg.development.sql`).
+- HS_LOG_FILES: Location where log files should be saved to (default is `/home/hydro/hydroshare/log`).
 
 **Deployment Options**
 
@@ -177,16 +191,16 @@ If you are developing on a Mac, you can share the hydroshare repository from you
     # bits.
     #
     # By default this script does nothing.
-
+	
     ### Optional settling time based on user observation
-    #sleep 10s
-
+    sleep 10s
+	
     ### HydroShare repository
     mount -t vboxsf -o uid=1000,gid=1000 hydroshare /home/hydro/hydroshare
-    
+	
     ### PyCharm Debugging directory
-    #mount -t vboxsf -o uid=1000,gid=1000 pycharm-debug /home/hydro/pycharm-debug
-    
+    mount -t vboxsf -o uid=1000,gid=1000 pycharm-debug /home/hydro/pycharm-debug
+	
     exit 0
     ```
 4. Run the `rc.local` script call using sudo
