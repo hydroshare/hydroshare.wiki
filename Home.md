@@ -2,7 +2,8 @@ Welcome to the Hydroshare wiki! Hydroshare is a online collaboration for sharing
 
 ### On this wiki:
 
-[Getting Started](getting_started) with HydroShare
+- [Getting Started](getting_started) with HydroShare
+- Remote Debugging with PyCharm: [work in progress](pycharm-remote-debugger)
 
 Git/Github [primer](git_overview_for_hydroshare)
 
