@@ -155,7 +155,7 @@ Once the local IP of the guest is known, there is no need to interact with it di
 
 With the **hydroshare** and **pycharm-debug** folders now being shared from the host to the guest it is time to configure PyCharm to work with the codebase as it runs HydroShare on the guest.
 
-It will be necesary to have the HydroShare applciaiton running on the guest in order to effectively configure PyCharm Remote Debugging. This can be accomplished by ssh-ing into the guest and running the application from the `hsctl` script.
+It will be necessary to have the HydroShare applciaiton running on the guest in order to effectively configure PyCharm Remote Debugging. This can be accomplished by ssh-ing into the guest and running the application from the `hsctl` script.
 
 ```bash
 $ ssh hydro@192.168.56.102
@@ -184,3 +184,26 @@ hydroshare_solr_1            /bin/bash -c /opt/solr/bin ...   Up      0.0.0.0:32
 Goto URL: **http://192.168.56.102:8000/** (The URL is based on the IP Address issued to the guest by VirtualBox)
 
 Launch PyCharm, and connect it to the **hydroshare** folder that you cloned the hydroshare repository to.
+
+### Create SFTP connection to HydroShare
+
+1. PyCharm Preferences > Build, Execution, Deployment > Deployment
+2. Click the **Add Server** icon
+	- Name: hydroshare_1338
+	- Type: SFTP
+	- Click **OK**
+3. Connection
+	- SFTP host: IP issued to guest (192.168.56.102)
+	- Port: 1338
+	- Root path: /
+	- User name: docker
+	- Auth type: Password
+	- Password: docker
+	- Web server root URL: http://192.168.56.102:8000
+	- Test SFTP connection 
+4. Mappings
+	- Local path: path_to_your_host_hydroshare_repository
+	- Deployment path: /home/docker/hydroshare
+	- Web path on server: /
+5. Excluded Paths
+	- Not necessary to change anything here
