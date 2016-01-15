@@ -54,3 +54,19 @@ To integrate your application with HydroShare's OAuth 2.0 implementation, you wi
     Access token URL: https://hydroshare.org/o/token/
 
 To learn more about OAuth 2.0, please refer to [RFC 6749](https://tools.ietf.org/html/rfc6749).
+
+Once you receive a valid access token for a user, you can query the userInfo API end point to learn about the user.  For example:
+
+```
+GET /hsapi/userInfo/
+
+HTTP 200 OK
+Content-Type: application/json
+Vary: Accept
+Allow: GET, HEAD, OPTIONS
+
+{
+    "username": "some_user_name",
+    "email": "some_user@domain.edu"
+}
+```
