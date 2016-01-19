@@ -64,33 +64,41 @@ Determine IP of the Host-only network **vboxnet0** for the host (In VirutalBox f
 - In this example, it was found **eth1** is set to **192.168.56.102** (It may be something different for you)
 		
 ```bash
-$ ifconfig
-docker0   Link encap:Ethernet  HWaddr 02:42:9e:14:78:36
+hydro@hydro-VirtualBox:~$ ifconfig
+docker0   Link encap:Ethernet  HWaddr 02:42:73:bb:8c:a0  
           inet addr:172.17.0.1  Bcast:0.0.0.0  Mask:255.255.0.0
-          inet6 addr: fe80::42:9eff:fe14:7836/64 Scope:Link
-          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
-          RX packets:200591 errors:0 dropped:0 overruns:0 frame:0
-          TX packets:235149 errors:0 dropped:0 overruns:0 carrier:0
-          collisions:0 txqueuelen:0
-          RX bytes:55700312 (55.7 MB)  TX bytes:52443369 (52.4 MB)
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
 
-eth0      Link encap:Ethernet  HWaddr 08:00:27:89:a9:d7
+eth0      Link encap:Ethernet  HWaddr 08:00:27:fe:94:af  
           inet addr:10.0.2.15  Bcast:10.0.2.255  Mask:255.255.255.0
-          inet6 addr: fe80::a00:27ff:fe89:a9d7/64 Scope:Link
+          inet6 addr: fe80::a00:27ff:fefe:94af/64 Scope:Link
           UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
-          RX packets:3701 errors:0 dropped:0 overruns:0 frame:0
-          TX packets:3118 errors:0 dropped:0 overruns:0 carrier:0
-          collisions:0 txqueuelen:1000
-          RX bytes:1379007 (1.3 MB)  TX bytes:316686 (316.6 KB)
+          RX packets:40 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:47 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:8246 (8.2 KB)  TX bytes:4298 (4.2 KB)
 
-eth1      Link encap:Ethernet  HWaddr 08:00:27:1f:97:a1
+eth1      Link encap:Ethernet  HWaddr 08:00:27:52:e2:50  
           inet addr:192.168.56.102  Bcast:192.168.56.255  Mask:255.255.255.0
-          inet6 addr: fe80::a00:27ff:fe1f:97a1/64 Scope:Link
+          inet6 addr: fe80::a00:27ff:fe52:e250/64 Scope:Link
           UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
-          RX packets:243296 errors:0 dropped:0 overruns:0 frame:0
-          TX packets:205466 errors:0 dropped:0 overruns:0 carrier:0
-          collisions:0 txqueuelen:1000
-          RX bytes:53340222 (53.3 MB)  TX bytes:59266080 (59.2 MB)
+          RX packets:8 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:9 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:2296 (2.2 KB)  TX bytes:1246 (1.2 KB)
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:158 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:158 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:16275 (16.2 KB)  TX bytes:16275 (16.2 KB)
 ```
 	
 Using the value found for **eth1**, ssh from the host to the guest (password is **hydro**)
