@@ -59,7 +59,7 @@ The **hydrodev** VM is distributed as a *VirtualBox Appliance* and can be instal
 - OS X: the built in **Terminal** is capable of this
 - Windows: [Git-bash](https://git-for-windows.github.io) has SSH capabilities as does [PowerShell](https://msdn.microsoft.com/en-us/powershell/mt173057.aspx)
 
-- determine IP of the Host-only network **vboxnet0** for the host (In VirutalBox for Windows this is named differently)
+Determine IP of the Host-only network **vboxnet0** for the host (In VirutalBox for Windows this is named differently)
 	- Launch the terminal from within the guest and get the value of **eth1** using `ifconfig`
 	- In this example, it was found **eth1** is set to **192.168.56.102** (It may be something different for you)
 		
@@ -93,7 +93,7 @@ eth1      Link encap:Ethernet  HWaddr 08:00:27:1f:97:a1
           RX bytes:53340222 (53.3 MB)  TX bytes:59266080 (59.2 MB)
 ```
 	
-- Using the value found for **eth1**, ssh from the host to the guest (password is **hydro**)
+Using the value found for **eth1**, ssh from the host to the guest (password is **hydro**)
 
 ```bash
 $ ssh hydro@192.168.56.102
