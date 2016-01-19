@@ -21,10 +21,21 @@ A pre-built Lubuntu image has been created for VirtualBox and is available for d
 
 The **hydrodev** VM is distributed as a *VirtualBox Appliance* and can be installed by choosing `File > Import Appliance` from the VirtualBox menu.
 
-- Check: **Reinitialize the MAC address of all network cards** box
+- Navigate to the downloaded hydrodev image and select it
+- Check the **Reinitialize the MAC address of all network cards** box
+- Press **Import**
 
 <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/vb-reinit-mac.png" width="600" style="float:left">
     
+- Select the VM from the VirtualBox Manager and press the **Settings** icon
+- From the Settings dialogue, check the **Network** configuration
+    - Adapter 1: configured for **NAT**
+    
+    <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/adapter-1.png" width="600" style="float:left">
+    
+    - Adapter 2: configured for **Host-only Adapter**
+    
+    <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/adapter-2.png" width="600" style="float:left">
 
 A predefined user named `hydro` with sudo rights has been designated as the default user.
 
