@@ -22,7 +22,8 @@ A pre-built Lubuntu image has been created for VirtualBox and is available for d
 The **hydrodev** VM is distributed as a *VirtualBox Appliance* and can be installed by choosing `File > Import Appliance` from the VirtualBox menu.
 
 - Check: **Reinitialize the MAC address of all network cards** box
-    <img src="https://github.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/vb-reinit-mac.png" width="200">
+
+<img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/vb-reinit-mac.png" width="600" style="float:left">
     
 
 A predefined user named `hydro` with sudo rights has been designated as the default user.
