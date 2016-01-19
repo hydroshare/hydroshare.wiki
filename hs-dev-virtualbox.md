@@ -28,16 +28,29 @@ The **hydrodev** VM is distributed as a *VirtualBox Appliance* and can be instal
 <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/vb-reinit-mac.png" width="600" style="float:left">
     
 - Select the VM from the VirtualBox Manager and press the **Settings** icon
+
+<img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/vm-import.png" width="600" style="float:left">
+
+
 - From the Settings dialogue, check the **Network** configuration
     - Adapter 1: configured for **NAT**
     
     <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/adapter-1.png" width="600" style="float:left">
     
-    - Adapter 2: configured for **Host-only Adapter**
+    - Adapter 2: configured for **Host-only Adapter**. (If Host-only Adapter is not an option, refer to [fix missing vboxnet1](http://islandora.ca/content/fixing-missing-vboxnet0))
     
     <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/adapter-2.png" width="600" style="float:left">
 
-A predefined user named `hydro` with sudo rights has been designated as the default user.
+- From the VirtualBox manager select **Start** and allow the VM to boot up
+    A predefined user named `hydro` with sudo rights has been designated as the default user, and should auto-login on boot.
 
-- User: **hydro**
-- Password: **hydro**
+    - User: **hydro**
+    - Password: **hydro**
+    
+    <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/hydrodev.png" width="600" style="float:left">
+
+- With the VM up, open the **LXTerminal** and check the network connections using `ifconfig`
+
+    <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/ifconfig.png" width="600" style="float:left">
+    
+    
