@@ -1,0 +1,31 @@
+## VirtualBox and the hydrodev VM
+
+The screenshots provided were taken using OS X. Some sections may appear differently on Windows, but the options shown should be the same.
+
+### Install VirtualBox
+
+VirtualBox is used to provide developers' a platform to run a pre-built virtual machine (VM) named hydrodev in their local environment.
+
+Install the latest revision of VirtualBox as outlined for your platform: [https://www.virtualbox.org](https://www.virtualbox.org)
+
+### Download the hydrodev VM
+
+The HydroShare code is meant to be run by developers in a local Linux development environment making use of [Docker](https://docs.docker.com) and [docker-compose](https://docs.docker.com/compose/install/).
+
+A pre-built Lubuntu image has been created for VirtualBox and is available for download here: [hydrodev-lubuntu-MM-DD-YYYY-vbox.ova](http://distribution.hydroshare.org/public_html/). 
+
+- Use the most recent MM-DD-YYY image if there are multiples listed
+- This image is updated from time to time, but it is the developer's responsibility to keep the VM in good running order once they've installed it locally.
+
+### Setup and Configure the hydrodev VM
+
+The **hydrodev** VM is distributed as a *VirtualBox Appliance* and can be installed by choosing `File > Import Appliance` from the VirtualBox menu.
+
+- Check: **Reinitialize the MAC address of all network cards** box
+    <img src="https://github.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/vb-reinit-mac.png" width="200">
+    
+
+A predefined user named `hydro` with sudo rights has been designated as the default user.
+
+- User: **hydro**
+- Password: **hydro**
