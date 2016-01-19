@@ -37,7 +37,7 @@ The **hydrodev** VM is distributed as a *VirtualBox Appliance* and can be instal
     
     <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/adapter-1.png" width="600" style="float:left">
     
-    - Adapter 2: configured for **Host-only Adapter**. (If Host-only Adapter is not an option, refer to [fix missing vboxnet1](http://islandora.ca/content/fixing-missing-vboxnet0))
+    - Adapter 2: configured for **Host-only Adapter**. (If Host-only Adapter is not an option, refer to [fix missing vboxnet0](http://islandora.ca/content/fixing-missing-vboxnet0))
     
     <img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-virtualbox/adapter-2.png" width="600" style="float:left">
 
@@ -113,6 +113,7 @@ Warning: Permanently added '192.168.56.102' (ECDSA) to the list of known hosts.
 hydro@192.168.56.102's password:
 Welcome to Ubuntu 15.10 (GNU/Linux 4.2.0-22-generic x86_64)
 ...
+hydro@hydro-VirtualBox:~$
 ```
 **NOTE**
 - If you've had other VMs that have used the same IP Address, you'll need to clear the entry in known hosts prior to being able to login
