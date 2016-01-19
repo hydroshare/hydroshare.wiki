@@ -60,8 +60,8 @@ The **hydrodev** VM is distributed as a *VirtualBox Appliance* and can be instal
 - Windows: [Git-bash](https://git-for-windows.github.io) has SSH capabilities as does [PowerShell](https://msdn.microsoft.com/en-us/powershell/mt173057.aspx)
 
 Determine IP of the Host-only network **vboxnet0** for the host (In VirutalBox for Windows this is named differently)
-	- Launch the terminal from within the guest and get the value of **eth1** using `ifconfig`
-	- In this example, it was found **eth1** is set to **192.168.56.102** (It may be something different for you)
+- Launch the terminal from within the guest and get the value of **eth1** using `ifconfig`
+- In this example, it was found **eth1** is set to **192.168.56.102** (It may be something different for you)
 		
 ```bash
 $ ifconfig
