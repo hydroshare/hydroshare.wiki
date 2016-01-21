@@ -18,7 +18,7 @@ Checking connectivity... done.
 $ cd hydroshare/
 ```
 
-The developer should base any new work they do from a copy of the updated **develop** branch. Typically new branches will be named  using a prefix that corresponds to a Github issue which the new branch will addresss. In this example, we use issue #123 as reference.
+The developer should base any new work they do from a copy of the updated **develop** branch. Typically new branches will be named  using a prefix that corresponds to a [Github issue](https://github.com/hydroshare/hydroshare/issues) which the new branch will addresss. In this example, we use issue #123 as reference.
 
 ```bash
 $ git checkout develop
@@ -68,6 +68,7 @@ usage: ./hsctl maint_on        # displays maintenance page (only if USE_NGINX = 
 usage: ./hsctl rebuild         # deletes hydroshare container contents only and deploys using exsiting database
 usage: ./hsctl rebuild --db    # deletes all database and container contents and deploys from scratch
 usage: ./hsctl rebuild_index   # rebuild solr index in a non-interactive way
+usage: ./hsctl reset_all       # remove all data, containers and images that were previously deployed
 usage: ./hsctl restart         # restarts the hydroshare container without rebuilding
 usage: ./hsctl start           # attempts to start all containers
 usage: ./hsctl stop            # stops all running containers
@@ -83,6 +84,7 @@ Functionality
 - **rebuild:** Stops, removes and deletes only the hydroshare docker containers and images while retaining the database contents on the subsequent build as defined in the `hydroshare-config.yaml` file
 - **rebuild --db:** Fully stops, removes and deletes any prior hydroshare docker containers, images and database contents prior to installing a clean copy of the hydroshare codebase as defined in the `hydroshare-config.yaml` file.
 - **rebuild_index** Rebuilds the solr/haystack index in a non-interactive way.
+- **reset_all** Attempts to remove all data, containers and images that were previously deployed.
 - **restart:** Restarts the django server only (and nginx if applicable).
 - **start:** Starts all containers as defined in the `docker-compose.yml` file (and nginx if applicable).
 - **stop:** Stops all containers as defined in the `docker-compose.yml` file.
