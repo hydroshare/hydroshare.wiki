@@ -6,6 +6,13 @@ HydroShare is an online, collaborative system being developed for the sharing of
 
 - HydroShare [Developers Guide](developers-guide)
 
+### Deployments
+
+- Production: [www.hydroshare.org](https://www.hydroshare.org)
+- Development: [dev.hydroshare.org](https://dev.hydroshare.org)
+
+##Why HydroShare?
+
 ###HydroShare functionality includes
 
 - Online model and data sharing
@@ -114,11 +121,6 @@ HydroShare is an online, collaborative system being developed for the sharing of
 - David Maidment, maidment@mail.utexas.edu
 - Tim Whiteaker, twhit@mail.utexas.edu
 - Xing Zheng, zhengxing@utexas.edu
-
-### Deployments
-
-- Production: [www.hydroshare.org](https://www.hydroshare.org)
-- Development: [dev.hydroshare.org](https://dev.hydroshare.org)
 
 ### Get Involved
 
