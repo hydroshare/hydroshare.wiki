@@ -11,16 +11,7 @@ HydroShare is an online, collaborative system being developed for the sharing of
 - Production: [www.hydroshare.org](https://www.hydroshare.org)
 - Development: [dev.hydroshare.org](https://dev.hydroshare.org)
 
-##Why HydroShare?
-
-###HydroShare functionality includes
-
-- Online model and data sharing
-- Sharing features added to [HydroDesktop](http://hydrodesktop.codeplex.com/) client software
-- Access to more types of hydrologic data, using standards-compliant data formats and interfaces
-- Enhanced search functionality that better supports discovery
-- Social media and collaboration functionality
-- Links to other data and modeling systems such as [USGS](http://waterdata.usgs.gov/nwis) and [CUAHSI data services](https://www.cuahsi.org/DataServices), [NASA earth exchange](https://nex.nasa.gov/nex/) and [CSDMS](http://csdms.colorado.edu/)
+---
 
 ### Why Use HydroShare?
 
@@ -44,6 +35,14 @@ HydroShare is an online, collaborative system being developed for the sharing of
 
 - HydroShare will provide formal data publication and citation capability to allow data and models you publish to be cited and for you to get credit for these citations.
 
+###HydroShare functionality includes
+
+- Online model and data sharing
+- Sharing features added to [HydroDesktop](http://hydrodesktop.codeplex.com/) client software
+- Access to more types of hydrologic data, using standards-compliant data formats and interfaces
+- Enhanced search functionality that better supports discovery
+- Social media and collaboration functionality
+- Links to other data and modeling systems such as [USGS](http://waterdata.usgs.gov/nwis) and [CUAHSI data services](https://www.cuahsi.org/DataServices), [NASA earth exchange](https://nex.nasa.gov/nex/) and [CSDMS](http://csdms.colorado.edu/)
 
 ### Collaborators
 
