@@ -15,6 +15,7 @@ This document is part of the [Hydroshare Developers' Guide](developers-guide).
 
 - **VirtualBox, the hydrodev VM, and configuration**: [wiki page](virtualbox-and-the-hydrodev-vm)
 - **Shared folders**: [wiki page](virtualbox-shared-folders)
+- **Running HydroShare with hsctl**: [wiki page](running-hydroshare)
 - **PyCharm debugging in hydrodev**: [wiki page](pycharm-debugging)
 - **hydrodev build "recipe"**: [wiki page](hydrodev-recipe)
 
