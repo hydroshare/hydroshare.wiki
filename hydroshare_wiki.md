@@ -1,8 +1,12 @@
-## HydroShare Wiki
+Replacement wiki home page
 
 ### HydroShare General Statement
 
 HydroShare is an online, collaborative system being developed for the sharing of hydrologic data and models. The goal of HydroShare is to enable you to easily discover and access data and models, retrieve them to your desktop or perform analyses in a distributed computing environment that includes grid, cloud or high performance computing model instances as necessary. You are then be able to publish outcomes (data, results or models) back to the system, sharing with whom you choose and use the system as a platform for collaboration. HydroShare expands the data sharing capability of the CUAHSI Hydrologic Information System by broadening the classes of data accommodated, expanding capability to include the sharing of models and model components, and taking advantage of social media functionality to enhance information about and collaboration around hydrologic data and models.
+
+### Developers
+
+- HydroShare [Developers Guide](developers-guide)
 
 ###HydroShare functionality includes
 
@@ -115,20 +119,10 @@ HydroShare is an online, collaborative system being developed for the sharing of
 
 ### Deployments
 
-- www.hydroshare.org
-- dev.hydroshare.org
+- Production: [www.hydroshare.org](https://www.hydroshare.org)
+- Development: [dev.hydroshare.org](https://dev.hydroshare.org)
 
 ### Get Involved
 
-- Contact informaiton for project
-- Developers' Guide
+- Contact us at: [HydroShare Suport](mailto:suport@hydroshare.org)
 
----
-
-## HydroShare Developers' Guide
-
-- VirtualBox and VM
-- Shared Folders
-- PyCharm debugging
-
-- Specialty items
