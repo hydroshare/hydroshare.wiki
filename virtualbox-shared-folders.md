@@ -1,3 +1,5 @@
+This document is part of the [Hydroshare Developers' Guide](developers-guide).
+
 ### Shared folders from host to guest in VirtualBox
 
 After downloading the hydrodev image and importing it into your VirtualBox installation you will want to share two host folders with the guest VM. For this example we will use the terminal application in OS X as the host.
@@ -20,20 +22,24 @@ After downloading the hydrodev image and importing it into your VirtualBox insta
 	- This results in a folder named `pycharm-debug` containing the appropriate **pycharm-debug.egg** file.
 3. Configure two new folder shares in the VirtualBox settings for the hydrodev guest.
 	- VirtualBox Manager > Settings > Shared Folders
+	
 	<img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-shared-folders/shared-folders-empty.png" width="600" style="float:left">
 	- Click the **Adds new shared folder** icon (**TODO** - add screenshots)
 		- Folder Path: Navigate to the location of the **hydroshare** directory on the host
 		- Folder Name: **hydroshare**
 		- Read-only: **Unchecked**
 		- Auto-mount: **Checked**
+		
 		<img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-shared-folders/share-hydroshare.png" width="400" style="float:left">
 	- Click the **Adds new shared folder** icon
 		- Folder Path: Navigate to the location of the **pycharm-debug** directory on the host
 		- Folder Name: **pycharm-debug**
 		- Read-only: **Unchecked**
 		- Auto-mount: **Checked**
+		
 		<img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-shared-folders/share-pycharm-debug.png" width="400" style="float:left">
 	- Click **OK** to save
+	
 	<img src="https://raw.githubusercontent.com/wiki/hydroshare/hydroshare/images/hs-dev-shared-folders/shared-folders-finish.png" width="600" style="float:left">
 4. On the next start up of the guest VM, a script will execute that mounts these two directories to preconfigured mount points within the guest VM.
 	- Reference: `/etc/rc.local`
@@ -68,7 +74,7 @@ After downloading the hydrodev image and importing it into your VirtualBox insta
 	
 ### Populate the pycharm-debug folder
 
-On the next run of the guest VM, login as user **hydro** and verify that both of the shared folders contain the data that was populated by the host.
+On the next run of the guest VM, login as user **hydro** (host SSH client or on guest directly) and verify that both of the shared folders contain the data that was populated by the host.
 
 - `/home/hydro/hydroshare/`: Contains the contents of the hydroshare repository
 - `/home/hydro/pycharm-debug/`: Contains the **pycharm-debug.egg** file

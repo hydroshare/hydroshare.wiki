@@ -1,3 +1,5 @@
+This document is part of the [Hydroshare Developers' Guide](developers-guide).
+
 ## HydroShare Developers' Guide
 
 ### Development team tools

@@ -1,3 +1,5 @@
+This document is part of the [Hydroshare Developers' Guide](developers-guide).
+
 ## VirtualBox and the hydrodev VM
 
 The screenshots provided were taken using OS X. Some sections may appear differently on Windows, but the options shown should be the same.

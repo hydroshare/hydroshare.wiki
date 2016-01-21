@@ -1,3 +1,5 @@
+This document is part of the [Hydroshare Developers' Guide](developers-guide).
+
 ## hydrodev image "recipe"
 
 Updated: 12/22/2015
