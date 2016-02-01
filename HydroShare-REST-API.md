@@ -67,6 +67,8 @@ Allow: GET, HEAD, OPTIONS
 
 {
     "username": "some_user_name",
+    "first_name": "First",
+    "last_name": "Last",
     "email": "some_user@domain.edu"
 }
 ```
