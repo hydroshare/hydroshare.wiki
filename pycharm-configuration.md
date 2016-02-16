@@ -66,8 +66,8 @@ Adding remote option from the small gear icon in the upper right corner of the p
 
 From the "**Run**" menu select "**Edit Configurations**". 
 
-    - In the "**Run/Debug Configurations**" window click on the "**+**" toolbar button to create a new debug configuration. 
-    - From the "**Add New Configuration**" dropdown menu, select "**Python Remote Debug**" option
+- In the "**Run/Debug Configurations**" window click on the "**+**" toolbar button to create a new debug configuration. 
+- From the "**Add New Configuration**" dropdown menu, select "**Python Remote Debug**" option
     
     <img src="images/hs-dev-pycharm-debug/python-remote-debug-1.png" width="700" style="float:left">
     
