@@ -84,3 +84,66 @@ From the "**Run**" menu select "**Edit Configurations**".
     - Press "OK"
     
     <img src="images/hs-dev-pycharm-debug/python-remote-debug-2.png" width="700" style="float:left">
+
+### Editing Hydroshare Code to Activate Debugging
+
+- Open the "\__init\__.py" located under the 'hs_core/views/' in PyCharm. Insert the following 4 lines of code as first 4 lines of code inside the function "my_resources". Use your discovered IP Address for **HOST_IP_ADDRESS**.
+
+```python
+import sys
+sys.path.append("/home/docker/pycharm-debug")
+import pydevd
+pydevd.settrace('HOST_IP_ADDRESS', port=21000, suspend=False)
+```
+
+- Put a breakpoint (this is only to test that debugging works) inside the "my_resources" function on the following line:
+
+```python
+user = request.user
+```
+
+- Open the "docker-compose.template" file in PyCharm. Uncomment the line of code for pycharm debugging" `# - "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"`.
+
+```bash
+  volumes:
+    # hydroshare repository
+    - "HS_PATH:/home/docker/hydroshare"
+    # pycharm debugging
+    - "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
+    # log files
+    - "HS_LOG_FILES:/var/log/hydroshare"
+    # shared location for uwsgi.sock between containers
+    - "/var/run"
+    # temp directory shared with celery workers
+    - /shared_temp
+```
+
+- Save the changes to the files
+
+### Running the debugger
+
+- From the PyCharm "Run" menu, select option "Debug 'hydroshare_debug'"  At this point within PyCharm console window you should see the following output:
+
+```
+Starting debug server at port 21000
+Waiting for process connection...
+Use the following code to connect to the debugger:
+import pydevd
+pydevd.settrace('HOST_IP_ADDRESS', port=21000, suspend=False)
+```
+
+### Rebuild Docker Containers to pick up changes
+
+- From a terminal, issue a rebuild call to pick up the changes made to the docker-compose.template file.
+
+```bash
+./hsctl rebuild
+```
+
+- Once rebuilt, click the my-resources tab of the running HydroShare instance in the browser and log in using built in admin user
+
+<img src="images/hs-dev-pycharm-debug/browser.png" width="700" style="float:left">
+
+- Upon signing in the PyCharm console should now display the debugging information for the chosen breakpoint
+
+<img src="images/hs-dev-pycharm-debug/debug.png" width="700" style="float:left">
