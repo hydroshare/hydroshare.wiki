@@ -14,11 +14,11 @@ From the PyCharm Preferences Panel (Settings on Windows)
     - Add Deployment server
         - Name: **hydrodev_1338**
         - Type: **SFTP**
-        - OK
+        - Press "OK"
         
-        <img src="images/hs-dev-pycharm-debug/deployment-server-1.png" width="600" style="float:left">
+        <img src="images/hs-dev-pycharm-debug/deployment-server-1.png" width="700" style="float:left">
         
-    - Connection
+    - Connection tab
         - SFTP host: **192.168.59.101** (IP of the hydrodev VM)
         - Port: **1338**
         - Root path: **/home/docker/hydroshare**
@@ -27,20 +27,20 @@ From the PyCharm Preferences Panel (Settings on Windows)
         - Password: **docker**
         - Save password: **checked**
         - Web server root URL: **http://192.168.59.103:8000**
-        - Test SFTP Connection
+        - Press "Test SFTP Connection"
         
         <img src="images/hs-dev-pycharm-debug/test-connection.png" width="300" style="float:left">
         
-        - Apply
+        - Choose the "Mappings" tab
         
-        <img src="images/hs-dev-pycharm-debug/deployment-server-2.png" width="600" style="float:left">
+        <img src="images/hs-dev-pycharm-debug/deployment-server-2.png" width="700" style="float:left">
         
-    - Mappings:
+    - Mappings tab
         - Local Path: **/PATH/TO/LOCAL/REPOSITORY** (should already be correct)
         - Deployment Path: **/home/docker/hydroshare**
         - Apply
         
-        <img src="images/hs-dev-pycharm-debug/deployment-server-3.png" width="600" style="float:left">
+        <img src="images/hs-dev-pycharm-debug/deployment-server-3.png" width="700" style="float:left">
  
 ### Configure the Project Interpreter        
 
@@ -48,16 +48,17 @@ Adding remote option from the small gear icon in the upper right corner of the p
         
 - Preferences > Project: > Project Interpreter > Add Remote
     - Deployment configuration: checked
+    - Press the highlighted "Create" option
     
-    <img src="images/hs-dev-pycharm-debug/project-interpreter-1.png" width="600" style="float:left">
+    <img src="images/hs-dev-pycharm-debug/project-interpreter-1.png" width="700" style="float:left">
     
-    - Create
+    - Press "OK"
     
     <img src="images/hs-dev-pycharm-debug/project-interpreter-2.png" width="600" style="float:left">
     
-    - OK
+    - Press "OK"
     
-    <img src="images/hs-dev-pycharm-debug/project-interpreter-3.png" width="600" style="float:left">
+    <img src="images/hs-dev-pycharm-debug/project-interpreter-3.png" width="700" style="float:left">
 
     - Should now observe the Python packages being loaded from the running hydroshare container on the VM
 
