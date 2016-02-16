@@ -134,7 +134,7 @@ pydevd.settrace('HOST_IP_ADDRESS', port=21000, suspend=False)
 
 ### Rebuild Docker Containers to pick up changes
 
-- From a terminal, issue a rebuild call to pick up the changes made to the docker-compose.template file.
+- From a terminal, issue a rebuild call to pick up the changes made to the docker-compose.template file. The rebuild call is only required once to establish the newly shared directory. Subsequent calls to re-ren the debugger can use `./hsctl restart`.
 
 ```bash
 ./hsctl rebuild
