@@ -15,6 +15,7 @@ From the PyCharm Preferences Panel (Settings on Windows)
         - Name: **hydrodev_1338**
         - Type: **SFTP**
         - OK
+        
         <img src="images/hs-dev-pycharm-debug/deployment-server-1.png" width="600" style="float:left">
         
     - Connection
@@ -27,15 +28,18 @@ From the PyCharm Preferences Panel (Settings on Windows)
         - Save password: **checked**
         - Web server root URL: **http://192.168.59.103:8000**
         - Test SFTP Connection
+        
         <img src="images/hs-dev-pycharm-debug/test-connection.png" width="300" style="float:left">
         
         - Apply
+        
         <img src="images/hs-dev-pycharm-debug/deployment-server-2.png" width="600" style="float:left">
         
     - Mappings:
         - Local Path: **/PATH/TO/LOCAL/REPOSITORY** (should already be correct)
         - Deployment Path: **/home/docker/hydroshare**
         - Apply
+        
         <img src="images/hs-dev-pycharm-debug/deployment-server-3.png" width="600" style="float:left">
  
 ### Configure the Project Interpreter        
@@ -44,12 +48,15 @@ Adding remote option from the small gear icon in the upper right corner of the p
         
 - Preferences > Project: > Project Interpreter > Add Remote
     - Deployment configuration: checked
+    
     <img src="images/hs-dev-pycharm-debug/project-interpreter-1.png" width="600" style="float:left">
     
     - Create
+    
     <img src="images/hs-dev-pycharm-debug/project-interpreter-2.png" width="600" style="float:left">
     
     - OK
+    
     <img src="images/hs-dev-pycharm-debug/project-interpreter-3.png" width="600" style="float:left">
 
     - Should now observe the Python packages being loaded from the running hydroshare container on the VM
