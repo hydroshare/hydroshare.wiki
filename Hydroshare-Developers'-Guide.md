@@ -66,12 +66,12 @@ These are beyond the scope of this wiki but there are many online resources.
 
 **_(Deprecated)_** (out of date and not maintained)
 * [HydroShare Development Environment - VirtualBox (hydrodev)](hydroshare_development_environment_virtualbox)
-    * hydrodev - [Creating a running hydrodev HydroShare](hydroshare_development_environment_runningcode)
-    * hydrodev - [Basic configuration for a specific developer](hydroshare_development_environment_setup)
-    * hydrodev and general development - [Email server configuration](hydroshare_email_using_gmail)
-    * hydrodev - [How to configure and use PyCharm](hydroshare_development_environment_pycharm)
-    * hydrodev - [How to use remote PyCharm debugging](hydroshare_development_environment_pycharm_remote_debugging)
-    * hydrodev - [[Developing on Linux with docker and PyCharm]]
-    * [[Developing with PyCharm Professional and the pre-built virtual machine]] 
-    * [[Developing on Windows or Mac with PyCharm Professional and Boot2Docker]]
-    * [[Developing on Mac with PyCharm Professional and Boot2Docker]]
+* hydrodev - [Creating a running hydrodev HydroShare](hydroshare_development_environment_runningcode)
+* hydrodev - [Basic configuration for a specific developer](hydroshare_development_environment_setup)
+* hydrodev and general development - [Email server configuration](hydroshare_email_using_gmail)
+* hydrodev - [How to configure and use PyCharm](hydroshare_development_environment_pycharm)
+* hydrodev - [How to use remote PyCharm debugging](hydroshare_development_environment_pycharm_remote_debugging)
+* hydrodev - [[Developing on Linux with docker and PyCharm]]
+* [[Developing with PyCharm Professional and the pre-built virtual machine]] 
+* [[Developing on Windows or Mac with PyCharm Professional and Boot2Docker]]
+* [[Developing on Mac with PyCharm Professional and Boot2Docker]]
