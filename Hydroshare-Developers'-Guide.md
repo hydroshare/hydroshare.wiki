@@ -19,22 +19,21 @@ Thus it is extremely difficult to build a deployment of HydroShare for developme
 
 The easiest way to begin with HydroShare development is to download VirtualBox and the VirtualBox image of HydroShare. Follow the instructions below to create a running HydroShare deployment within VirtualBox that contains all of the docker containers HydroShare needs to run (without data). 
 
-* [HydroShare Development Environment - VirtualBox (hydrodev)](hydroshare_development_environment_virtualbox)
-    * hydrodev - [Creating a running hydrodev HydroShare](hydroshare_development_environment_runningcode)
-    * hydrodev - [Basic configuration for a specific developer](hydroshare_development_environment_setup)
-    * hydrodev and general development - [Email server configuration](hydroshare_email_using_gmail)
-    * hydrodev - [How to configure and use PyCharm](hydroshare_development_environment_pycharm)
-    * hydrodev - [How to use remote PyCharm debugging](hydroshare_development_environment_pycharm_remote_debugging)
-    * hydrodev - [[Developing on Linux with docker and PyCharm]]
-* Deprecated information (out of date and not maintained)
-    * **_(Deprecated)_** [[Developing with PyCharm Professional and the pre-built virtual machine]] 
-    * **_(Deprecated)_** [[Developing on Windows or Mac with PyCharm Professional and Boot2Docker]]
-    * **_(Deprecated)_** [[Developing on Mac with PyCharm Professional and Boot2Docker]]
+* [VirtualBox, the hydrodev VM, and configuration](virtualbox-and-the-hydrodev-vm)
+    * [Build "recipe" for the hydrodev VM](hydrodev-recipe)
+* [Setting up Shared folders between the host and hydrodev](virtualbox-shared-folders) 
+* [Using hsctl: the HydroShare control script](running-hydroshare)
+* [PyCharm configuration and remote debugging](pycharm-configuration) 
 * [Policies & Procedures](Policies-&-Procedures)
 * [Getting started extending or customizing Hydroshare](Customizing-Hydroshare)
 * [Troubleshooting Hydroshare Development](https://github.com/hydroshare/hydroshare2/wiki/Troubleshooting-Hydroshare-Development)
 
 ## Other helpful information 
+
+### Tools
+* **Jenkins CI**: [HydroShare Continuous Integration](http://ci.hydroshare.org:8080)
+* **HipChat**: [HydroShare Chat Room](https://hydroshare.hipchat.com/chat/room/1412251) (Sign Up [here](https://www.hipchat.com/invite/330820/6ecfb17a72bd18d94b25703acf14065f))
+* **PyCharm**: [JetBrains](https://www.jetbrains.com/pycharm/) (HydroShare team license request: <a href=mailto:support@hydroshare.org?subject=HydroShare%20PyCharm%20license%20request>HydroShare Support</a>)
 
 It is extremely useful for the HydroShare developer to be familiar with: 
 
@@ -62,3 +61,17 @@ These are beyond the scope of this wiki but there are many online resources.
 ## Resources Lists
 * [Javascript libraries available to Hydroshare apps](Javascript-libraries-available-to-Hydroshare-web-applications)
 * [Python libraries available to Hydroshare](Python-libraries-available-to-Hydroshare)
+
+---
+
+**_(Deprecated)_** (out of date and not maintained)
+* [HydroShare Development Environment - VirtualBox (hydrodev)](hydroshare_development_environment_virtualbox)
+    * hydrodev - [Creating a running hydrodev HydroShare](hydroshare_development_environment_runningcode)
+    * hydrodev - [Basic configuration for a specific developer](hydroshare_development_environment_setup)
+    * hydrodev and general development - [Email server configuration](hydroshare_email_using_gmail)
+    * hydrodev - [How to configure and use PyCharm](hydroshare_development_environment_pycharm)
+    * hydrodev - [How to use remote PyCharm debugging](hydroshare_development_environment_pycharm_remote_debugging)
+    * hydrodev - [[Developing on Linux with docker and PyCharm]]
+    * [[Developing with PyCharm Professional and the pre-built virtual machine]] 
+    * [[Developing on Windows or Mac with PyCharm Professional and Boot2Docker]]
+    * [[Developing on Mac with PyCharm Professional and Boot2Docker]]
