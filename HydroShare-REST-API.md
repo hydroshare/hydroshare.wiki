@@ -50,8 +50,8 @@ You will also have to supply a redirect URL, which HydroShare will use to return
 
 To integrate your application with HydroShare's OAuth 2.0 implementation, you will need to configure two URLs, the authorization URL, and the access token URL.  Your application makes a request to the authorization URL to identify itself as a valid OAuth client to HydroShare.  Once your client receives an authorization code, it can then make a request to the access token URL to obtain an access token.  Once the access token has been obtained, your application is then able to make REST API requests on behalf of a user.  Use the following URLs:
 
-    Authorization URL: https://hydroshare.org/o/authorize/
-    Access token URL: https://hydroshare.org/o/token/
+    Authorization URL: https://www.hydroshare.org/o/authorize/
+    Access token URL: https://www.hydroshare.org/o/token/
 
 To learn more about OAuth 2.0, please refer to [RFC 6749](https://tools.ietf.org/html/rfc6749).
 
