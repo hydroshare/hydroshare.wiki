@@ -10,6 +10,7 @@ Contents:
 The original design document for the REST API can be found [here](/hydroshare/hydroshare/blob/master/docs/DesignDocs/API/index.md). Note that the API implementation differs from the specification in several ways.  Firstly, the entire API has not yet been implemented.  Secondly, some minor details of the implementation differ from the specification for practical reasons (e.g. ease implementation given the current state of HydroShare).  Therefore, the [implemented REST end points](#implemented-rest-end-points) should be used as authoritative documentation.
 
 ## Implemented REST end points
+The following REST end points are currently supported by HydroShare:
 
 - getResourceTypes: GET http://www.hydroshare.org/hsapi/resourceTypes/
 - getResourceList: GET http://www.hydroshare.org/hsapi/resourceList/
@@ -33,6 +34,19 @@ The original design document for the REST API can be found [here](/hydroshare/hy
 - addResourceFile: POST http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/
 - getResourceFile: GET http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/FILENAME
 - deleteResourceFile: DELETE http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/FILENAME
+
+HydroShare currently supports the following resource types (internal system names in parentheses):
+- Generic (GenericResource)
+- Geographic Raster (RasterResource)
+- HIS References Time Series (RefTimeSeriesResource)
+- Time Series (TimeSeriesResource)
+- Multidimentional (NetCDF) (NetcdfResource)
+- Model Program (ModelProgramResource)
+- Model Instance (ModelInstanceResource)
+- Web App (ToolResource)
+- SWAT Model Instance (SWATModelInstanceResource)
+- Geographic Feature (ESRI Shapefiles) (GeographicFeatureResource)
+- Script (ScriptResource)
 
 ## Python client library
 Installation and usage instructions for the Python client library can be found [here](https://github.com/hydroshare/hs_restclient).
