@@ -24,6 +24,8 @@ The following REST end points are currently supported by HydroShare:
     - to_date (created after date)
 - getSystemMetadata: GET http://www.hydroshare.org/hsapi/sysmeta/RESOURCE_ID/
   - Return essential system metadata for a resource
+- getScienceMetadata: GET http://www.hydroshare.org/hsapi/scimeta/RESOURCE_ID/
+  - Return XML+RDF serialization of science metadata for a resource
 - getResource: GET http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/
   - Get zipped BagIt archive representation of a resource
 - createResource: POST http://www.hydroshare.org/hsapi/resource/
@@ -33,7 +35,9 @@ The following REST end points are currently supported by HydroShare:
     - public=true|false
 - addResourceFile: POST http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/
 - getResourceFile: GET http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/FILENAME
+- getResourceFileList: GET http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/file_list/
 - deleteResourceFile: DELETE http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/FILENAME
+- getUserInfo: GET http://www.hydroshare.org/hsapi/userInfo/
 
 HydroShare currently supports the following resource types (internal system names in parentheses):
 - Generic (GenericResource)
