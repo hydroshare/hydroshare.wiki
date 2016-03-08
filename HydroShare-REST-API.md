@@ -4,6 +4,7 @@ Contents:
 - [Design document](#design-document)
 - [Implemented REST end points](#implemented-rest-end-points)
 - [Python client library](#python-client-library)
+- [Accessing REST API using CURL](Accessing-HydroShare-REST-API-using-CURL)
 - [OAuth 2.0 support](#oauth-20-support)
 
 ## Design document
