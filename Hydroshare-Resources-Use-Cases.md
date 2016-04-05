@@ -1,15 +1,4 @@
 # Model Resources use cases:
-## Model Program and Model Instance resources in HydroShare:
-**Model Program resource** describes the software component of a generic model within the water domain. This resource consists of specific metadata that enables scientists to retrieve all the content and information required to get a model up-and-running. This resource consists of uploaded content such as source code, compiled binaries, and documentation.
-
-**Model Instance resource** defines the input and output data for a generic hydrological model, for a specific time and place. This resource consists of specific metadata to describe the model content as well as the Model Program resource that is used to execute a simulation.
-
-The **Model Program resource** can be related to many **Model Instance resources** to completely describe a simulation and the exact software version used for a particular study, to make data replication possible.
-
-![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/1.png)
-
-[Hydroshare resources and their metadata terms definition](https://www.hydroshare.org/terms)
-
 ## Use case No.1:
 ### Use case description:
 
@@ -151,5 +140,17 @@ All the steps from **1** till **8** are the same as the creation of Model Instan
 Rossman, L., T.Schade, D.Sullivan, R.Dickinson, C.Chan, E.Burgess (2015). Storm Water Management Model (SWMM), HydroShare,http://www.hydroshare.org/resource/2cddae40e9594c21b947fdbbe4225439
 
 # Appendices:
+## Architecture of the Model program and Instances for HydroShare:
+
+
+**Model Program resource** describes the software component of a generic model within the water domain. This resource consists of specific metadata that enables scientists to retrieve all the content and information required to get a model up-and-running. This resource consists of uploaded content such as source code, compiled binaries, and documentation.
+
+**Model Instance resource** defines the input and output data for a generic hydrological model, for a specific time and place. This resource consists of specific metadata to describe the model content as well as the Model Program resource that is used to execute a simulation.
+
+The **Model Program resource** can be related to many **Model Instance resources** to completely describe a simulation and the exact software version used for a particular study, to make data replication possible.
+
+![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/1.png)
+
+[Hydroshare resources and their metadata terms definition](https://www.hydroshare.org/terms)
 
 
