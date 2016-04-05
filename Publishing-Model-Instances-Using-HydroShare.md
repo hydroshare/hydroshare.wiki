@@ -1,6 +1,5 @@
-# Model Resources use cases:
-## Use case No.1:
-### Use case description:
+# Example use case:
+## Use case description:
 
 * Rocky Branch is an urban watershed located in downtown Columbia, South Carolina, USA. Because a significant portion of the watershed is developed, high intensity storms that typically occur during the summertime result in flooding at many locations within the watershed.  Our research objective is to better understand the potential of distributed stormwater controls, rain gardens, as a retrofit for flood mitigation within an urbanized watershed.
 * The EPA stormwater management model (SWMM v.5) was applied to model the Rocky Branch watershed. The model consists of 134 subwatersheds and 188 river channels and conduits. River cross-sections were defined using surveyed measurements and conduit dimension were defined using measurements collected by site visits. The data used by the model were collected from local and national organizations and then were processed using Geographic Information System (GIS) to construct input files for the model.
@@ -20,7 +19,7 @@ Why **HydroShare**?
 
 * **HydroShare** allows for larger files common with hydrologic modeling. Each resource can be up to 10 GB. 
 
-### HydroShare Implementation of Rocky Branch Use Case
+## HydroShare Implementation of Rocky Branch Use Case
 To share the use case instance through HydroShare, three resources should be created:
 * **Model Program resource** for the hydrologic mode used l (EPA SWMM)
 * **Model Instance resource** for the first instance “Rocky Branch watershed simulation without rain gardens implementation”
@@ -28,7 +27,7 @@ To share the use case instance through HydroShare, three resources should be cre
 
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/usecaseworkflow.png)
 
-#### Use case Model Instance resource creation (step by step):
+# Publishing Model Instance resource type (step by step):
 **1.** Go to www.hydroshare.org and login using your username and password then click on “RESOURCES.”
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-1.png)
@@ -94,9 +93,9 @@ Morsy, M.M. (2015). Rocky Branch watershed simulation, HydroShare, http://www.h
 
 In this case you need to create a new Model Program resource by applying the following steps, and then link it back to the Model Instance resource using the ExecutedBy metadata term.
 
-#### Use case Model Program resource creation (step by step):
+# Publishing Model Program resource type (step by step):
 
-All the steps from **1** till **8** are the same as the creation of Model Instance resource but rather than select Model Instance select Model Program as the resource type.
+All the steps from **1** till **8** are the same as the creation of Model Instance resource type but rather than select Model Instance select Model Program as the resource type.
 
 **9.** Select “Resource specific” which includes the specific metadata for the created resource. For the Model Program resource there are ten more metadata terms. For the “Version” tab insert SWMM model version which is 5.1.009.
 
