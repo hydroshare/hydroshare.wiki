@@ -1,11 +1,19 @@
-Welcome to the HydroShare wiki!
+Welcome to the HydroShare wiki! This page includes all information and steps required to create a new Model Instance and Program resource types a full detailed real example.
 
 ### On this page:
+* [Example use case](#example-use-case)
+ * [Use case description](#use-case-description)
+ * [What is the problem?](#what-is-the-problem)
+ * [Why HydroShare?](#why-hydroshare)
+ * [How to implement the use case in HydroShare](#how-to-implement-the-use-case-in-hydroshare)
+* [Publishing Model Instance resource type (step by step)](#publishing-model-instance-resource-type-step-by-step)
+* [What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?](#what-if-you-did-not-find-the-required-model-program-resource-for-specific-model-instance-resource-in-hydroshare)
+* [Publishing Model Program resource type (step by step)](#publishing-model-program-resource-type-step-by-step)
+* [Appendices](#appendices)
+ * [Architecture of the Model Program and Instance resource types for HydroShare](#architecture-of-the-model-program-and-instance-resource-types-for-hydroshare)
 
-
-
-### Example use case:
-#### Use case description:
+# Example use case
+## Use case description
 
 * Rocky Branch is an urban watershed located in downtown Columbia, South Carolina, USA. Because a significant portion of the watershed is developed, high intensity storms that typically occur during the summertime result in flooding at many locations within the watershed.  Our research objective is to better understand the potential of distributed stormwater controls, rain gardens, as a retrofit for flood mitigation within an urbanized watershed.
 * The EPA stormwater management model (SWMM v.5) was applied to model the Rocky Branch watershed. The model consists of 134 subwatersheds and 188 river channels and conduits. River cross-sections were defined using surveyed measurements and conduit dimension were defined using measurements collected by site visits. The data used by the model were collected from local and national organizations and then were processed using Geographic Information System (GIS) to construct input files for the model.
@@ -13,11 +21,11 @@ Welcome to the HydroShare wiki!
 
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/2.png)
 
-What is the **problem**?
+## What is the **problem**?
 
 We submitted a journal paper describing our study and wish to also publish the model instances resulting from the study. We have already received requests for the model instances used in our study and we expect these requests to increase once the paper is published. We believe the model instance is an important product from our work and would like it to be published and citable as well. The research was funded by NSF and we would like to publish the model instance as part of our data management plan. 
 
-Why **HydroShare**?
+## Why **HydroShare**?
 
 * **HydroShare** has “hydro value added” metadata and resource types designed specifically for sharing models (model instances and model programs).
 
@@ -25,7 +33,7 @@ Why **HydroShare**?
 
 * **HydroShare** allows for larger files common with hydrologic modeling. Each resource can be up to 10 GB. 
 
-#### HydroShare Implementation of Rocky Branch Use Case
+## How to implement the use case in HydroShare
 To share the use case instance through HydroShare, three resources should be created:
 * **Model Program resource** for the hydrologic mode used l (EPA SWMM)
 * **Model Instance resource** for the first instance “Rocky Branch watershed simulation without rain gardens implementation”
@@ -33,7 +41,7 @@ To share the use case instance through HydroShare, three resources should be cre
 
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/usecaseworkflow.png)
 
-### Publishing Model Instance resource type (step by step):
+# Publishing Model Instance resource type (step by step)
 **1.** Go to www.hydroshare.org and login using your username and password then click on “RESOURCES.”
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-1.png)
@@ -95,11 +103,11 @@ Note: You can only create the resource by selecting the resource type and then l
 
 Morsy, M.M. (2015). Rocky Branch watershed simulation, HydroShare, http://www.hydroshare.org/resource/12d195906f2c41918cb24e11a5c3ab60
 
-**What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?**
+# **What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?**
 
-In this case you need to create a new Model Program resource by applying the following steps, and then link it back to the Model Instance resource using the ExecutedBy metadata term.
+In this case you need to create a new Model Program resource by applying the following steps, and then link it back to the Model Instance resource by using the **ExecutedBy** metadata element.
 
-### Publishing Model Program resource type (step by step):
+# Publishing Model Program resource type (step by step)
 
 All the steps from **1** till **8** are the same as the creation of Model Instance resource type but rather than select Model Instance select Model Program as the resource type.
 
@@ -144,11 +152,11 @@ All the steps from **1** till **8** are the same as the creation of Model Instan
 
 Rossman, L., T.Schade, D.Sullivan, R.Dickinson, C.Chan, E.Burgess (2015). Storm Water Management Model (SWMM), HydroShare,http://www.hydroshare.org/resource/2cddae40e9594c21b947fdbbe4225439
 
-### Appendices:
-#### Architecture of the Model program and Instances for HydroShare:
+# Appendices
+## Architecture of the Model Program and Instance resource types for HydroShare
 
 
-**Model Program resource** describes the software component of a generic model within the water domain. This resource consists of specific metadata that enables scientists to retrieve all the content and information required to get a model up-and-running. This resource consists of uploaded content such as source code, compiled binaries, and documentation.
+**Model Program resource type** describes the software component of a generic model within the water domain. This resource consists of specific metadata that enables scientists to retrieve all the content and information required to get a model up-and-running. This resource consists of uploaded content such as source code, compiled binaries, and documentation.
 
 **Model Instance resource** defines the input and output data for a generic hydrological model, for a specific time and place. This resource consists of specific metadata to describe the model content as well as the Model Program resource that is used to execute a simulation.
 
