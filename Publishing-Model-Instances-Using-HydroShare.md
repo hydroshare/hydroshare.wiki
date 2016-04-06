@@ -1,4 +1,4 @@
-Welcome to the HydroShare wiki! This page includes all information and steps required to create a new Model Instance and Program resource types a full detailed real example.
+Welcome to the HydroShare wiki! This page includes all information and steps required to create new Model Instance and Program resource types using a full detailed real use case example.
 
 ### On this page:
 * [Example use case](#example-use-case)
@@ -11,6 +11,7 @@ Welcome to the HydroShare wiki! This page includes all information and steps req
 * [Publishing Model Program resource type (step by step)](#publishing-model-program-resource-type-step-by-step)
 * [Appendices](#appendices)
  * [Architecture of the Model Program and Instance resource types for HydroShare](#architecture-of-the-model-program-and-instance-resource-types-for-hydroshare)
+* [ HydroShare namespace for metadata classes and elements](https://www.hydroshare.org/terms/)
 
 # Example use case
 ## Use case description
@@ -26,6 +27,8 @@ Welcome to the HydroShare wiki! This page includes all information and steps req
 We submitted a journal paper describing our study and wish to also publish the model instances resulting from the study. We have already received requests for the model instances used in our study and we expect these requests to increase once the paper is published. We believe the model instance is an important product from our work and would like it to be published and citable as well. The research was funded by NSF and we would like to publish the model instance as part of our data management plan. 
 
 ## Why **HydroShare**?
+
+* **HydroShare** has “hydro value added” to share an instance for a specific place and time with the used hydrological model version for the execution to encourage the reusability of the instance and reproducibility of the instance output. 
 
 * **HydroShare** has “hydro value added” metadata and resource types designed specifically for sharing models (model instances and model programs).
 
