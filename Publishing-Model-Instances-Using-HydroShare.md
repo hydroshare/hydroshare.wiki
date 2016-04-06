@@ -1,8 +1,8 @@
 ## Why Publish Your Model Instance?
 
-Because computer models are an integral part of hydrology and water resource engineering, publishing a model instance has many benefits including
-* Sharing your model with collaborators or those interested in your work
-* Having a 'frozen' copy of the model which can be cited
+Computer models are an integral part of hydrology and water resource engineering. Producing a useful model instance (the input and output data and model parameters) for these models requires significant investments in time and effort. Publishing a model instance enhances the investment made for its creation by: 
+* Enabling the sharing your model with collaborators or those interested in your work
+* Creating a 'frozen' copy of the model which can be cited
 * Making the model publicly available as an important product of publicly funded research (e.g. by the NSF) as part of a data management plan
 * Facilitating scientific reproducibility and model instance reuse
  
@@ -20,7 +20,6 @@ Because computer models are an integral part of hydrology and water resource eng
 
  * [Use case description](#use-case-description)
  * [What is the problem?](#what-is-the-problem)
- * [Why HydroShare?](#why-hydroshare)
  * [How to implement the use case in HydroShare](#how-to-implement-the-use-case-in-hydroshare)
 * [Publishing Model Instance resource type (step by step)](#publishing-model-instance-resource-type-step-by-step)
 * [What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?](#what-if-you-did-not-find-the-required-model-program-resource-for-specific-model-instance-resource-in-hydroshare)
@@ -108,7 +107,11 @@ Note: You can also create the resource by selecting the resource type and then l
 
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-14.png)
 
+**Here is the finished product!**
 Morsy, M.M. (2015). Rocky Branch watershed simulation, HydroShare, http://www.hydroshare.org/resource/12d195906f2c41918cb24e11a5c3ab60
+
+##Specific Model Instance Resource Types:
+The basic model instance resource type metadata has been expanded to support specific, more common, model instance metadata: SWAT Model Instance (ready), MODFLOW Model Instance (in progress), and Utah Energy Balance (UEB)(in progress).
 
 # **What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?**
 
