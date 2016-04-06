@@ -22,10 +22,10 @@ Computer models are an integral part of hydrology and water resource engineering
  * [Use case description](#use-case-description)
  * [What is the problem?](#what-is-the-problem)
  * [How to implement the use case in HydroShare](#how-to-implement-the-use-case-in-hydroshare)
-* [Publishing Model Instance resource type (step by step)](#publishing-model-instance-resource-type-step-by-step)
+* [Step-by-step instructions for publishing the Model Instance resource type](#step-by-step-instructions-for-publishing-the-model-instance-resource-type)
  * [Specific Model Instance Resource Types](#specific-model-instance-resource-types)
 * [What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?](#what-if-you-did-not-find-the-required-model-program-resource-for-specific-model-instance-resource-in-hydroshare)
-* [Publishing Model Program resource type (step by step)](#publishing-model-program-resource-type-step-by-step)
+* [Step-by-step instructions for publishing the Model Program resource type](#step-by-step-instructions-for-publishing-the-model-program-resource-type)
 * [ HydroShare namespace for metadata classes and elements](https://www.hydroshare.org/terms/)
 * [Appendix](#appendix)
  * [Architecture of the Model Program and Instance resource types for HydroShare](#architecture-of-the-model-program-and-instance-resource-types-for-hydroshare)
@@ -129,7 +129,7 @@ The basic model instance resource type metadata has been expanded to support spe
 
 In this case you need to create a new Model Program resource by using the following steps, and then link it back to the Model Instance resource by using the **ExecutedBy** metadata element.
 
-# Publishing Model Program resource type (step by step)
+# Step-by-step instructions for publishing the Model Program resource type
 
 Steps **1** to **8** are the same as the creation of Model Instance resource type but rather than select Model Instance select Model Program as the resource type.
 
