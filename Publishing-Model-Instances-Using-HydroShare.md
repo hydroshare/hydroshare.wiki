@@ -1,3 +1,4 @@
+
 ## Why Publish Your Model Instance?
 
 Computer models are an integral part of hydrology and water resource engineering. Producing a useful model instance (the input and output data and model parameters) for these models requires significant investments in time and effort. Publishing a model instance enhances the investment made for its creation by: 
@@ -15,19 +16,22 @@ Computer models are an integral part of hydrology and water resource engineering
 * **HydroShare** generates a unique identifier for your model instance that can be used for citation. Your model instance can also be assigned a permanent digital identifier (i.e. DOI).
 
 * **HydroShare** allows for larger files common with hydrologic modeling with a file upload limit of up to 10 GB. 
-
-# Example use case
-
+# Table of content
+* [Example use case](#example-use-case)
  * [Use case description](#use-case-description)
  * [What is the problem?](#what-is-the-problem)
  * [How to implement the use case in HydroShare](#how-to-implement-the-use-case-in-hydroshare)
 * [Publishing Model Instance resource type (step by step)](#publishing-model-instance-resource-type-step-by-step)
+ *[Specific Model Instance Resource Types](#specific-model-instance-resource-types)
 * [What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?](#what-if-you-did-not-find-the-required-model-program-resource-for-specific-model-instance-resource-in-hydroshare)
 * [Publishing Model Program resource type (step by step)](#publishing-model-program-resource-type-step-by-step)
+* [ HydroShare namespace for metadata classes and elements](https://www.hydroshare.org/terms/)
 * [Appendix](#appendix)
  * [Architecture of the Model Program and Instance resource types for HydroShare](#architecture-of-the-model-program-and-instance-resource-types-for-hydroshare)
-* [ HydroShare namespace for metadata classes and elements](https://www.hydroshare.org/terms/)
 
+
+
+# Example use case
 ## Use case description
 
 * Rocky Branch is an urban watershed located in downtown Columbia, South Carolina, USA. Because a significant portion of the watershed is developed, high intensity storms that typically occur during the summertime result in flooding at many locations within the watershed.  Our research objective is to better understand the potential of distributed stormwater controls, rain gardens, as a retrofit for flood mitigation within an urbanized watershed.
@@ -175,4 +179,3 @@ The **Model Program resource** can be related to many **Model Instance resources
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/1.png)
 
 [Hydroshare resources and their metadata terms definition](https://www.hydroshare.org/terms)
-
