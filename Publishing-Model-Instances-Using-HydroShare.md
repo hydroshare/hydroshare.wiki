@@ -22,7 +22,7 @@ Computer models are an integral part of hydrology and water resource engineering
  * [What is the problem?](#what-is-the-problem)
  * [How to implement the use case in HydroShare](#how-to-implement-the-use-case-in-hydroshare)
 * [Publishing Model Instance resource type (step by step)](#publishing-model-instance-resource-type-step-by-step)
- *[Specific Model Instance Resource Types](#specific-model-instance-resource-types)
+ * [Specific Model Instance Resource Types](#specific-model-instance-resource-types)
 * [What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?](#what-if-you-did-not-find-the-required-model-program-resource-for-specific-model-instance-resource-in-hydroshare)
 * [Publishing Model Program resource type (step by step)](#publishing-model-program-resource-type-step-by-step)
 * [ HydroShare namespace for metadata classes and elements](https://www.hydroshare.org/terms/)
