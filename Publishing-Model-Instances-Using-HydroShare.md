@@ -1,21 +1,22 @@
 
 ## Why Publish Your Model Instance?
 
-Computer models are an integral part of hydrology and water resource engineering. Producing a useful model instance (the input and output data and model parameters) for these models requires significant investments in time and effort. Publishing a model instance enhances the investment made for its creation by: 
-* Enabling the sharing your model with collaborators or those interested in your work
-* Creating a 'frozen' copy of the model which can be cited
-* Making the model publicly available as an important product of publicly funded research (e.g. by the NSF) as part of a data management plan
-* Facilitating scientific reproducibility and model instance reuse
+Computer models are an integral part of hydrology and water resource engineering. Producing a useful model instance (the input and output data for a specific model program) requires a significant investment of time and effort. Publishing a model instance enhances this investment by: 
+* Sharing your model instance with collaborators and others interested in your work
+* Creating a 'frozen' copy of the model instance that can be cited using a DOI
+* Making the model instance publicly available as a product of publicly funded research
+* Facilitating scientific reproducibility and reuse of model instances
  
 ## Why **HydroShare**?
 
-* **HydroShare** supports the sharing of a model instance for a specific place and time, and with the corresponding hydrological model program version used for the execution. This encourages the reusability of the model instance and reproducibility of the model instance output. 
+* **HydroShare** supports the sharing of a model instances along with the model program version used for its execution. This encourages the reuse of the model instances and reproducibility of the model instance output by tracking the exact version of a model program used to execute the model instance. 
 
-* **HydroShare** supports metadata and resource types designed specifically for sharing models (model instances and model programs).
+* **HydroShare** supports metadata and resource types designed specifically for sharing hydrologic data and models. Hydrologic-specific metadata allows scientists to properly annotate their resources so that they can be more effecitvely discovered by other hydrologists. 
 
 * **HydroShare** generates a unique identifier for your model instance that can be used for citation. Your model instance can also be assigned a permanent digital identifier (i.e. DOI).
 
 * **HydroShare** allows for larger files common with hydrologic modeling with a file upload limit of up to 10 GB. 
+
 # Table of content
 * [Example use case](#example-use-case)
  * [Use case description](#use-case-description)
@@ -32,16 +33,23 @@ Computer models are an integral part of hydrology and water resource engineering
 
 
 # Example use case
+
+This example use case walks through a scenario where a hydrologists uses HydroShare to publish the results of a modeling study. 
+
 ## Use case description
 
-* Rocky Branch is an urban watershed located in downtown Columbia, South Carolina, USA. Because a significant portion of the watershed is developed, high intensity storms that typically occur during the summertime result in flooding at many locations within the watershed.  Our research objective is to better understand the potential of distributed stormwater controls, rain gardens, as a retrofit for flood mitigation within an urbanized watershed.
-* The EPA stormwater management model (SWMM v.5) was applied to model the Rocky Branch watershed. The model consists of 134 subwatersheds and 188 river channels and conduits. River cross-sections were defined using surveyed measurements and conduit dimension were defined using measurements collected by site visits. The data used by the model were collected from local and national organizations and then were processed using Geographic Information System (GIS) to construct input files for the model.
-* For this study, two model instances were created. The first instance is a well calibrated and evaluated model that simulates flooding events in the Rocky Branch watershed. The second model instance extends the first model instance by including additional (hypothetical) stormwater controls to test if the controls mitigate flooding in the watershed. 
+* The hydrologists has created a model of the Rocky Branch watershed located in Columbia, SC. The model is used to understand how green infrastructure could be used to mitigate urban flooding within the watershed. 
+* The EPA stormwater management model (SWMM v.5) was applied to model the Rocky Branch watershed. The model consists of 134 subwatersheds and 188 river channels and conduits. River cross-sections were defined using surveyed measurements and conduit dimension were defined using measurements collected by site visits. 
+* The data used by the model were collected from local and national organizations and then processed using Geographic Information System (GIS) to construct input files for the model. These input files for the model are considered the 'model instance' whereas the SWMM v. 5 engine is considered the 'model program' used to execute the model instance.
+* For this study, two model instances were created. The first instance is a well calibrated and evaluated model that simulates flooding events in the Rocky Branch watershed. The second model instance extends the first model instance by including additional (hypothetical) stormwater controls to test if these controls can mitigate flooding in the watershed. 
 
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/2.png)
 
 ## What is the Problem?
 We submitted a journal paper describing our study and wish to also publish the model instances resulting from the study. We have already received requests for the model instances used in our study and we expect these requests to increase once the paper is published. We believe the model instance is an important product from our work and would like it to be published and citable as well. The research was funded by NSF and we would like to publish the model instance as part of our data management plan. 
+
+## Why HydroShare?
+We publish the model instances in HydroShare because (1) we can control access to the files, (2) it is a repostiory tailored for hydrologists (e.g., we can add hydrology-specific metadata to the instances), (3) the model instances can be their own citable products, rather than just a supplementary document of a journal publication.
 
 ## How to implement the use case in HydroShare
 To share the use case instance through HydroShare, three resources should be created:
@@ -51,7 +59,7 @@ To share the use case instance through HydroShare, three resources should be cre
 
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/usecaseworkflow.png)
 
-# Publishing Model Instance resource type (step by step)
+# Step-by-step instructions for publishing the Model Instance resource type 
 **1.** Go to www.hydroshare.org and login using your username and password then click on “RESOURCES.”
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-1.png)
