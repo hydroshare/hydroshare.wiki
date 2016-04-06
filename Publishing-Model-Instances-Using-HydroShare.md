@@ -21,6 +21,7 @@ Computer models are an integral part of hydrology and water resource engineering
 * [Example use case](#example-use-case)
  * [Use case description](#use-case-description)
  * [What is the problem?](#what-is-the-problem)
+ * [Why HydroShare?](#why-hydroshare-1)
  * [How to implement the use case in HydroShare](#how-to-implement-the-use-case-in-hydroshare)
 * [Step-by-step instructions for publishing the Model Instance resource type](#step-by-step-instructions-for-publishing-the-model-instance-resource-type)
  * [Specific Model Instance Resource Types](#specific-model-instance-resource-types)
