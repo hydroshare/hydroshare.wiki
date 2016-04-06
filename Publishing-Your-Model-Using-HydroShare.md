@@ -1,4 +1,4 @@
-Welcome to the HydroShare wiki! This page includes all information and steps required to create new Model Instance and Program resource types using a full detailed real use case example.
+This page includes all information and steps required to create new Model Instance and Program resource types using a full detailed real use case example.
 
 ### On this page:
 * [Example use case](#example-use-case)
