@@ -1,5 +1,5 @@
 
-## Why Publish Your Model Instance?
+## Why Publish Your Model Online?
 
 Computer models are an integral part of hydrology and water resource engineering. Producing a useful model instance (the input and output data for a specific model program) requires a significant investment of time and effort. Publishing a model instance enhances this investment by: 
 * Sharing your model instance with collaborators and others interested in your work
@@ -7,15 +7,15 @@ Computer models are an integral part of hydrology and water resource engineering
 * Making the model instance publicly available as a product of publicly funded research
 * Facilitating scientific reproducibility and reuse of model instances
  
-## Why **HydroShare**?
+## Why use **HydroShare** to Publish Your Model?
 
 * **HydroShare** supports the sharing of a model instances along with the model program version used for its execution. This encourages the reuse of the model instances and reproducibility of the model instance output by tracking the exact version of a model program used to execute the model instance. 
 
 * **HydroShare** supports metadata and resource types designed specifically for sharing hydrologic data and models. Hydrologic-specific metadata allows scientists to properly annotate their resources so that they can be more effecitvely discovered by other hydrologists. 
 
-* **HydroShare** generates a unique identifier for your model instance that can be used for citation. Your model instance can also be assigned a permanent digital identifier (i.e. DOI).
+* **HydroShare** generates a unique identifier for your model instance that can be used for citation. Your model instance therefore becomes a independent product of your research. Your model instance can also be assigned a permanent digital identifier (i.e. DOI).
 
-* **HydroShare** allows for larger files common with hydrologic modeling with a file upload limit of up to 10 GB. 
+* **HydroShare** allows for larger files common with hydrologic modeling with a file upload limit of up to 2 GB using the web interface and up to 10 GB using iRODS for file transfer. 
 
 # Table of content
 * [Example use case](#example-use-case)
