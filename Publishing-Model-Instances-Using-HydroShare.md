@@ -124,7 +124,7 @@ Note: You can also create the resource by selecting the resource type and then l
 Morsy, M.M. (2015). Rocky Branch watershed simulation, HydroShare, http://www.hydroshare.org/resource/12d195906f2c41918cb24e11a5c3ab60
 
 ##Specific Model Instance Resource Types:
-The basic model instance resource type metadata has been expanded to support specific, more common, model instance metadata: SWAT Model Instance (ready), MODFLOW Model Instance (in progress), and Utah Energy Balance (UEB)(in progress).
+The basic model instance resource type metadata has been expanded to support specific, more common, model instance metadata: SWAT Model Instance (ready), MODFLOW Model Instance (in progress), RHESSys Model Instance (in progress) and UEB Snow Model Instance (in progress).
 
 # **What if you did not find the required Model Program resource for specific Model Instance resource in HydroShare?**
 
