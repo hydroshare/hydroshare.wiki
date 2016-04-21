@@ -134,32 +134,33 @@ In this case you need to create a new Model Program resource by using the follow
 
 Steps **1** to **8** are the same as the creation of Model Instance resource type but rather than select Model Instance select Model Program as the resource type.
 
-**9.** Select “Resource specific” which includes the specific metadata for the created resource. For the Model Program resource there are ten more metadata terms. For the “Version” tab insert SWMM model version which is 5.1.009.
+**9.** Select “Resource specific” which includes the specific metadata for the created resource. For the Model Program resource there are ten more metadata terms.
 
-**10.** Under the “Language” insert the programming language(s) that the model was written in. In this case, C.
+**10.** Under “Computational Engine” select from the drop list the uploaded files related to the model computational engine (e.g., source code, and binary, etc.)
 
-**11.** Under the “Software Repository” insert a URL to the source code repository (e.g., Github, Bitbucket, etc.). The SWMM model does not have any.
+**11.** Under "Software" select from the drop list the uploaded files related to the model software (e.g., executable, utilities software, etc.)
+
+**12.** Under "Documentation select from the drop list the uploaded files related to the model documentation (e.g., User manual, theoretical manual, reports, etc.)
+
+**13.**  Under “Release Notes” select from the drop list the uploaded files related to the model release notes.
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/mp-1.png)
 
-**12.** Under the “Operating System” insert the compatible operating system with the hydrologic model which is Windows XP, and 7.
+**14.** Under the “Release Date” insert the date of the software release which is 2015-04-30.
 
-**13.** Under the “Release Date” insert the date of the software release which is 2015-04-30.
-
-**14.** Under the “Website” insert a URL providing addition information about the software which is http://www2.epa.gov/water-research/storm-water-management-model-swmm?#downloads.
-
-**15.** Under “Release Notes” select from the dropdown list of the uploaded files the file that represent notes about the software release.
+**15.** Under  “Version” insert SWMM model version which is 5.1.009.
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/mp-2.png)
 
+**16.** Under the “Website” insert a URL that provides additional information about the software which is [http://www2.epa.gov/water-research/storm-water-management-model-swmm?#downloads](http://www2.epa.gov/water-research/storm-water-management-model-swmm?#downloads).
 
-**16.** Under “User Manual” select from the dropdown list of the uploaded files the file that represents the user manual for the model.
+**17.** Under “Language” insert the programming language(s) that the model was written in. In this case the programming language is C.
 
-**17.** Under “Theoretical Manual” select from the dropdown list of the uploaded files the file that represents the theoretical manual for the model.
+**18.** Under “Operating System” insert the compatible operating system with the hydrologic model which is Windows XP, and 7.
 
-**18.** Under “Source Code” select from the dropdown list of the uploaded files the file that represents the archive of the source code for the model.
+**19.** Under “Software Repository” insert a URL to the source code repository (e.g., Github, Bitbucket, etc.). The SWMM model does not have any.
 
-**19.** Click “Save changes” button to save all entries.
+**20.** Click “Save changes” button to save all entries.
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/mp-3.png)
 
