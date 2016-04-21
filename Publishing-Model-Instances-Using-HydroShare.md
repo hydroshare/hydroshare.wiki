@@ -61,7 +61,7 @@ To share the use case instance through HydroShare, three resources should be cre
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/usecaseworkflow.png)
 
 # Step-by-step instructions for publishing the Model Instance resource type 
-**1.** Go to www.hydroshare.org and login using your username and password then click on “RESOURCES.”
+**1.** Go to www.hydroshare.org and login using your username and password then click on “MY RESOURCES.”
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-1.png)
 
@@ -69,7 +69,7 @@ To share the use case instance through HydroShare, three resources should be cre
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-2.png)
 
-**3.** From the dropdown list in front of “Select a resource type” select the required resource type. In our case select “Model Instance.”
+**3.** From the dropdown list in front of “Select a resource type,” select the required resource type. In our case select “Model Instance.”
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-3.png)
 
@@ -82,7 +82,7 @@ Note: You can also create the resource by selecting the resource type and then l
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-5.png)
 
-**6.** Now, you can see the landing page of the created resource. It includes all of the information related to the resource like type, owner, unique identifier, file content, and the resource specific metadata. Click on the metadata edit button to start inserting and edit the resource metadata
+**6.** Now, you can see the landing page of the created resource. It includes all of the information related to the resource like type, owner, unique identifier, file content, and the resource specific metadata. Click on the metadata edit button to start inserting and editing the resource metadata.
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-6.png)
 
@@ -94,15 +94,15 @@ Note: You can also create the resource by selecting the resource type and then l
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-8.png)
 
-**9.** Select “Coverage” tab and add the spatial and temporal coverage of the created resource.
+**9.** Select “Coverage” tab and add the spatial and temporal coverage for the created resource.
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-9.png)
 
-**10.** Select “Resource specific” tab which includes the specific metadata for the created resource. For the Model Instance resource there are two more metadata terms which are ModelOutput and ExecutedBy. For the ModelOutput term, if the uploaded files includes the output select “Yes” otherwise select “No.”
+**10.** Select “Resource specific” tab which includes the specific metadata for the created resource. For the Model Instance resource there are two more metadata terms which are ModelOutput and ExecutedBy. For the ModelOutput term, if the uploaded files include the output files select “Yes” otherwise select “No.”
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-10.png)
 
-**11.** For the ExecutedBy term, select the Model Program that is used to execute the Model Instance resource from the dropdown list in front of “Model name”.
+**11.** For the ExecutedBy term, select the Model Program that is used to execute the Model Instance resource from the drop list under “Model name”.
 
   ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-11.png)
 
@@ -121,7 +121,7 @@ Note: You can also create the resource by selecting the resource type and then l
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/ms-14.png)
 
 **Here is the finished product!**
-Morsy, M.M. (2015). Rocky Branch watershed simulation, HydroShare, http://www.hydroshare.org/resource/12d195906f2c41918cb24e11a5c3ab60
+Morsy, M.M. (2015). Rocky Branch watershed simulation, HydroShare, [http://www.hydroshare.org/resource/12d195906f2c41918cb24e11a5c3ab60](http://www.hydroshare.org/resource/12d195906f2c41918cb24e11a5c3ab60)
 
 ##Specific Model Instance Resource Types:
 The basic model instance resource type metadata has been expanded to support specific, more common, model instance metadata: SWAT Model Instance (ready), MODFLOW Model Instance (in progress), RHESSys Model Instance (in progress) and UEB Snow Model Instance (in progress).
@@ -174,7 +174,8 @@ Steps **1** to **8** are the same as the creation of Model Instance resource typ
 
 ![](https://github.com/mohamedmorsy/Hydroshare-use-case-images/blob/master/Usecase1/mp-5.png)
 
-Rossman, L., T.Schade, D.Sullivan, R.Dickinson, C.Chan, E.Burgess (2015). Storm Water Management Model (SWMM), HydroShare,http://www.hydroshare.org/resource/2cddae40e9594c21b947fdbbe4225439
+**Here is the finished product!**
+Rossman, L., T.Schade, D.Sullivan, R.Dickinson, C.Chan, E.Burgess (2015). Storm Water Management Model (SWMM), HydroShare,[http://www.hydroshare.org/resource/2cddae40e9594c21b947fdbbe4225439](http://www.hydroshare.org/resource/2cddae40e9594c21b947fdbbe4225439)
 
 # Appendix
 ## Architecture of the Model Program and Instance resource types for HydroShare
