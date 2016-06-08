@@ -7,9 +7,7 @@ This guide will get students of the National Flood Interoperability Experiment (
 -----------
 ## Get Your Linux Account Credentials
 Contact one of the following individuals to get your linux and iRODS account credentials on Azure, and information on where and how to login to Azure:
-* Fernando Salas <fernando.r.salas@gmail.com>
-* Marcelo Somos Valenzuela <marcelo.somos1@gmail.com>
-* Kevin Smith <Kevin.Smith@tufts.edu>
+* Adnan Rajib <adnan.purdue@gmail.com>
 
 -----------
 ## Setup Your Personal iRODS Information
@@ -31,7 +29,7 @@ Change the line that says "your_irods_user_name" to your iRODS user name:
 {
     "irods_host": "nfie.hydroshare.org",
     "irods_port": 1247,
-    "irods_default_resource": "nfieBASE_Resc",
+    "irods_default_resource": "nfieALABAMA_Resc",
     "irods_user_name": "your_irods_user_name",
     "irods_zone_name": "nfiehydroZone"
 }
@@ -40,7 +38,7 @@ Then save and exit these changes
 
 
 -----------
-### Make sure your irods_environment.json file has a line that says:  "irods_default_resource": "nfieBASE_Resc",
+### Make sure your irods_environment.json file has a line that says:  "irods_default_resource": "nfieALABAMA_Resc",
 
 or iRODS won't work correctly for you.
 
