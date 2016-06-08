@@ -8,6 +8,8 @@ This guide will get students of the National Flood Interoperability Experiment (
 ## Get Your Linux Account Credentials
 Contact one of the following individuals to get your linux and iRODS account credentials on Azure, and information on where and how to login to Azure:
 * Adnan Rajib <adnan.purdue@gmail.com>
+* Joseph Gutenson <jlgutenson@gmail.com>
+* Peirong Lin <peironglinlin@gmail.com>
 
 -----------
 ## Setup Your Personal iRODS Information
