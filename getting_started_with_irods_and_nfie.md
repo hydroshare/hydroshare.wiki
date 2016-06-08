@@ -13,7 +13,7 @@ Contact one of the following individuals to get your linux and iRODS account cre
 
 -----------
 ## Setup Your Personal iRODS Information
-Type the following after logging into linux on Azure:
+Type the following after logging into linux:
 ```
 cd
 mkdir .irods
