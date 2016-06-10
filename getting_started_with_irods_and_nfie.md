@@ -99,7 +99,7 @@ It should print out something like the following on your computer screen, where 
   testfile.txt
 [testuser@nfie-teamtest ~]$ ils -l
 /nfiehydroZone/home/testuser:
-  testuser          0 nfieBASE_Resc           93 2015-06-12.19:14 & testfile.txt
+  testuser          0 nfieALABAMA_Resc           93 2015-06-12.19:14 & testfile.txt
 [testuser@nfie-teamtest ~]$ 
 ```
 
