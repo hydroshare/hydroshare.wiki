@@ -36,6 +36,8 @@ Cyberduck is a libre FTP, SFTP, WebDAV, S3, Backblaze B2, Azure & OpenStack Swif
 
 1. Download and install [FUSE](https://osxfuse.github.io/) for OSX  
 
+        $ brew install osxfuse
+
 2. Install required libraries
 
         $ brew tap homebrew/dupes
