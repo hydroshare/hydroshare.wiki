@@ -22,7 +22,7 @@ From the PyCharm Preferences Panel (Settings on Windows)
         - SFTP host: **192.168.59.101** (IP of the hydrodev VM)
         - Port: **1338**
         - Root path: **/home/docker/hydroshare**
-        - Username: **root**
+        - Username: **root** (previously this was username:docker)
         - Auth type: **password**
         - Password: **docker**
         - Save password: **checked**
