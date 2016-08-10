@@ -14,7 +14,7 @@ This page documents methods for overcoming the filesize limit in HydroShare by u
 The HydroShare userspace is located on an iRods file server that supports high-throughput and parallel data transfer capabilities which enables fast file uploads for large files.  There are two options for uploading large files to this userspace:
 
 1. [Cyberduck](#cyberduck)
-2. [iCommands](#icommands)
+2. [iCommands](#icommands) (incomplete)
 
 <a name="cyberduck"/>
 ### CyberDuck  <img src="https://media.cyberduck.io/img/cyberduck-icon-384.png" width="30" height="30" />
@@ -35,7 +35,7 @@ Cyberduck is a libre FTP, SFTP, WebDAV, S3, Backblaze B2, Azure & OpenStack Swif
 6. Drag a large file into this window to upload it to HydroShare 
 
 <a name="icommands"/>
-### iCommands (OSX)
+### iCommands (OSX)  (incomplete)
 
 1. Download and install [FUSE](https://osxfuse.github.io/) for OSX  
 
