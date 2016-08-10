@@ -4,7 +4,10 @@ This page documents methods for overcoming the filesize limit in HydroShare by u
 
 ## Create HydroShare Userspace
 
-**todo**
+1. Navigate to HydroShare.com
+2. View your profile
+3. Select the edit button (pencil icon in the top right corner of the page)
+4. Activate your iRODS user account
 
 ## Upload file to Hydroshare Userspace
 
