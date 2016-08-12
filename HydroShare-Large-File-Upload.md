@@ -31,6 +31,7 @@ Cyberduck is a libre FTP, SFTP, WebDAV, S3, Backblaze B2, Azure & OpenStack Swif
 <string>hydroshareuserZone</string>
 ```     
 3. Open this file by simply double clicking on it.
+4. 
 4. Cyberduck will prompt you for your iRods username and password
 5. You should now see a bookmark, which can be opened by double clicking on it.
 6. Drag a large file into this window to upload it to HydroShare 
@@ -55,3 +56,4 @@ Cyberduck is a libre FTP, SFTP, WebDAV, S3, Backblaze B2, Azure & OpenStack Swif
 
         $ cd irods
         $ ./packaging/build.sh --run-in-place --ignore-prereqs icommands
+
