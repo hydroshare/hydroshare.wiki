@@ -31,25 +31,3 @@ Cyberduck is a libre FTP, SFTP, WebDAV, S3, Backblaze B2, Azure & OpenStack Swif
 4. Cyberduck will prompt you for your iRods username and password
 5. You should now see a bookmark, which can be opened by double clicking on it.
 6. Drag a large file into this window to upload it to HydroShare 
-
-<a name="icommands"/>
-### iCommands (OSX)  (incomplete)
-
-1. Download and install [FUSE](https://osxfuse.github.io/) for OSX  
-
-        $ brew install osxfuse
-
-2. Install required libraries
-
-        $ brew tap homebrew/dupes
-        $ brew install autoconf automake curl wget libiconv help2man libtool mysql openssl pcre pkg-config shtool zlib bzip2 libxml2
-
-2. Clone the irods source code
-
-        git clone https://github.com/irods/irods.git
-
-3. Build icommands 
-
-        $ cd irods
-        $ ./packaging/build.sh --run-in-place --ignore-prereqs icommands
-
