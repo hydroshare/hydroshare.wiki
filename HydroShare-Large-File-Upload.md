@@ -17,7 +17,7 @@ This page documents methods for overcoming the file size limit in HydroShare by 
 
 ## Upload a large file to Hydroshare Userspace
 
-The HydroShare userspace is located on an iRods file server that supports high-throughput and parallel data transfer capabilities which enables fast file uploads for large files.  
+The HydroShare userspace is located on an iRods file server that supports high-throughput and parallel data transfer capabilities which enables fast upload of large files.  
 
 ### 1. Install CyberDuck 
 
