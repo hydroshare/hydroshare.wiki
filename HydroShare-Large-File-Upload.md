@@ -1,13 +1,20 @@
 ## Introduction
 
-This page documents methods for overcoming the filesize limit in HydroShare by uploading files to iRods userspace and then attaching them to new or existing resources.
+This page documents methods for overcoming the file size limit in HydroShare by uploading files to iRods userspace and then attaching them to new or existing resources.
 
 ## Create HydroShare Userspace
 
-1. Navigate to HydroShare.com
-2. View your profile
+1. Navigate to HydroShare.com and navigate to your user profile (top right corner of page)
+
+![view-profile](http://i.imgur.com/YrA4b5o.png)
+
 3. Select the edit button (pencil icon in the top right corner of the page)
-4. Activate your iRODS user account
+
+4. You should see a link to activate your iRODs account.  You will need to provide a password for this account.
+
+![irods-setup](http://i.imgur.com/3ceXA4x.png)
+
+
 
 ## Upload file to Hydroshare Userspace
 
