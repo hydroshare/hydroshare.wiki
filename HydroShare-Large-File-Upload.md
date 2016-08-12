@@ -17,11 +17,12 @@ The HydroShare userspace is located on an iRods file server that supports high-t
 2. [iCommands](#icommands) (incomplete)
 
 <a name="cyberduck"/>
-### CyberDuck  <img src="https://media.cyberduck.io/img/cyberduck-icon-384.png" width="30" height="30" />
+### CyberDuck 
 
 Cyberduck is a libre FTP, SFTP, WebDAV, S3, Backblaze B2, Azure & OpenStack Swift browser for Mac and Windows.  We will use this application connect to the HydroShare userspace to browse and transfer large files.
 
 1. Download and install the [Cyberduck](https://cyberduck.io/?l=en) gui.
+2. Download an iRODs template file [here](http://people.renci.org/~danb/FOR_DEMOS/cyberduck/irods.cyberduckprofile)
 2. Open this file and edit the **Default Hostname** and **Region** values to the following:
 ```        
 <key>Default Hostname</key>
