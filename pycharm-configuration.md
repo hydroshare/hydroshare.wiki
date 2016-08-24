@@ -1,5 +1,7 @@
 This document is part of the [Hydroshare Developers' Guide](developers-guide).
 
+**NOTE** Screenshots may not exactly match with current settings
+
 The following has been written with the assumption that you're using the [hydrodev VM](virtualbox-and-the-hydrodev-vm) and have shared the **hydroshare** and **pycharm-debug** folders from your host machine as outlined in [virtualbox shared folders](virtualbox-shared-folders).
 
 ## PyCharm configuration and debugging
@@ -21,12 +23,12 @@ From the PyCharm Preferences Panel (Settings on Windows)
     - Connection tab
         - SFTP host: **192.168.59.101** (IP of the hydrodev VM)
         - Port: **1338**
-        - Root path: **/home/docker/hydroshare**
-        - Username: **root** (previously this was username:docker)
+        - Root path: **/hydroshare**
+        - Username: **hydro-service** (previously this was username:docker)
         - Auth type: **password**
         - Password: **docker**
         - Save password: **checked**
-        - Web server root URL: **http://192.168.59.101:8000**
+        - Web server root URL: **http://192.168.59.101:8000** (your IP may vary)
         - Press "Test SFTP Connection"
         
         <img src="images/hs-dev-pycharm-debug/test-connection.png" width="300" style="float:left">
@@ -37,7 +39,7 @@ From the PyCharm Preferences Panel (Settings on Windows)
         
     - Mappings tab
         - Local Path: **/PATH/TO/LOCAL/REPOSITORY** (should already be correct)
-        - Deployment Path: **/home/docker/hydroshare**
+        - Deployment Path: **/hydroshare**
         - Apply
         
         <img src="images/hs-dev-pycharm-debug/deployment-server-3.png" width="700" style="float:left">
@@ -76,7 +78,7 @@ From the "**Run**" menu select "**Edit Configurations**".
     - Port: **21000**
     - Path Mappings: Add new
         - Local path: **/PATH/TO/LOCAL/REPOSITORY**
-        - Remote path: **/home/docker/hydroshare**
+        - Remote path: **/hydroshare**
     - Share: **checked**
     - Single instance only: **checked**
     - Redirect output to console: **unchecked**
@@ -102,20 +104,20 @@ pydevd.settrace('HOST_IP_ADDRESS', port=21000, suspend=False)
 user = request.user
 ```
 
-- Open the "docker-compose.template" file in PyCharm. Uncomment the line of code for pycharm debugging" `# - "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"`.
+- Open the "docker-compose.template" file in PyCharm. Uncomment the line of code for pycharm debugging" `# - "/home/hydro/pycharm-debug:/pycharm-debug"`.
 
 ```bash
   volumes:
     # hydroshare repository
-    - "HS_PATH:/home/docker/hydroshare"
+    - "HS_PATH:/hydroshare"
     # pycharm debugging
     - "/home/hydro/pycharm-debug:/home/docker/pycharm-debug"
     # log files
     - "HS_LOG_FILES:/var/log/hydroshare"
     # shared location for uwsgi.sock between containers
-    - "/var/run"
+    - "/hs_tmp"
     # temp directory shared with celery workers
-    - /shared_temp
+    - /shared_tmp
 ```
 
 - Save the changes to the files
