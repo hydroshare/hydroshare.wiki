@@ -26,8 +26,6 @@ App A can store above properties in its web session. Do NOT store them in DB. Th
 
 This call returns a resource id.
 
-TODO: I do not know how to create a raster resource. The REST API seems to need more information to create a raster resource. But I couldn't find the request parameter schema.
-
 ## scimeta
 `curl -L -X GET --header "Authorization: Bearer OAUTH_ACCESSTOKEN" https://www.hydroshare.org/hsapi/scimeta/RES_ID/`
 
