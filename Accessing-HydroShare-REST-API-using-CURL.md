@@ -33,3 +33,36 @@ TODO: I do not know how to create a raster resource. The REST API seems to need 
 
 ## addResourceFile
 `curl -XPOST -F file=@/gpfs_scratch/gisolve/dev_jobsub/execpath/5097/1/0/results/output/a.tif --header "Authorization: Bearer OAUTH_ACCESSTOKEN" https://www.hydroshare.org/hsapi/resource/RES_ID/files/`
+
+## Download resource using the asynchronous API
+```bash
+ddir=/tmp/hsdata
+dataid='8d3496cc15de49ddac07beb98eee46b3'
+token='XXXXXXXXXXX'
+resurl='https://www.hydroshare.org/hsapi/resource/8d3496cc15de49ddac07beb98eee46b3/'
+
+# Send download request, it may or may not return the zip file
+content_type=`curl --silent -w "%{content_type}" -o $ddir/$dataid.zip --create-dirs -L -X GET --header "Authorization: Bearer $token" $resurl`
+[[ "$content_type" != "application/json" && "$content_type" != "application/zip" ]] && echo "ERROR: failed to fetch download url $resurl" && exit 1
+
+# check return data type
+if [ "$content_type" == "application/json" ]; then
+    # extract 'bag_status' and 'task_id' from the json return
+    bagstatus="`python $rdir/simplejsonget.py $ddir/$dataid.zip bag_status`" # you can use any json util to extract attr
+    taskid=`python $rdir/simplejsonget.py $ddir/$dataid.zip task_id`
+    if [ "$bagstatus" == "Not ready" ]; then # call task api to poll status
+        taskurl="https://www.hydroshare.org/hsapi/taskstatus/$taskid/"
+        status="null"
+        maxPolls=1200 # 20min max for waiting
+        while [[ $status != "True" && $maxPolls -gt 0 ]]; do
+            sleep 5
+            curl --silent -o $ddir/.status.json --create-dirs -L -X GET --header "Authorization: Bearer $token" $taskurl
+            status=`python $rdir/simplejsonget.py $ddir/.status.json status`
+            let "maxPolls-=5"
+        done
+        [ $status != "True" ] && echo "ERROR: server could not get data ready in time. Task URL: $taskurl" && exit 1
+    fi
+    echo "[`date`] Data ready. Downloading..." # download it again
+    curl --silent -o $ddir/$dataid.zip --create-dirs -L -X GET --header "Authorization: Bearer $token" $resurl
+fi
+```
