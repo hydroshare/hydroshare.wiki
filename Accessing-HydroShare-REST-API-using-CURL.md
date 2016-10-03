@@ -36,6 +36,7 @@ TODO: I do not know how to create a raster resource. The REST API seems to need 
 
 ## Download resource using the asynchronous API
 ```bash
+#!/bin/bash
 ddir=/tmp/hsdata
 dataid='8d3496cc15de49ddac07beb98eee46b3'
 token='XXXXXXXXXXX'
