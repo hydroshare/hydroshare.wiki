@@ -41,6 +41,7 @@ The following REST end points are currently supported by HydroShare:
 - getUserInfo: GET http://www.hydroshare.org/hsapi/userInfo/
 
 HydroShare currently supports the following resource types (internal system names in parentheses):
+- Composite (CompositeResource)
 - Generic (GenericResource)
 - Geographic Raster (RasterResource)
 - HIS References Time Series (RefTimeSeriesResource)
