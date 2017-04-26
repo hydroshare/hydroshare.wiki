@@ -13,7 +13,7 @@ The original design document for the REST API can be found [here](/hydroshare/hy
 ## Implemented REST end points
 The following REST end points are currently supported by HydroShare:
 
-- getResourceTypes: GET http://www.hydroshare.org/hsapi/resourceTypes/
+- getResourceTypes: GET http://www.hydroshare.org/hsapi/resource/types/
 - getResourceList: GET http://www.hydroshare.org/hsapi/resource/
   - Supported filters:
     - creator (HydroShare user ID)
