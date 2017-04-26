@@ -36,7 +36,7 @@ The following REST end points are currently supported by HydroShare:
     - public=true|false
 - addResourceFile: POST http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/
 - getResourceFile: GET http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/FILENAME
-- getResourceFileList: GET http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/file_list/
+- getResourceFileList: GET http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/
 - deleteResourceFile: DELETE http://www.hydroshare.org/hsapi/resource/RESOURCE_ID/files/FILENAME
 - getUserInfo: GET http://www.hydroshare.org/hsapi/userInfo/
 
