@@ -25,7 +25,7 @@ In order to use Gmail as your email server, there are a few steps that need to o
 2. Ensure port 587 is open on the VM you are using
 3. Update the Email configuration section
 
-    ```
+```
 # Email configuration
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST_USER = 'YOUR_GMAIL_ACCOUNT@gmail.com'
