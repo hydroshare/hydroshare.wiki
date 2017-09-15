@@ -15,7 +15,7 @@ $ echo "{
      \"irods_port\": 1247,
      \"irods_user_name\": \"nwm-reader\",
      \"irods_home\": \"/nwmZone/home/nwm/data\"
-    } > .irods/irods_environment.json
+    }" > .irods/irods_environment.json
      
 # echo " this is line one
 > this is line two
@@ -32,7 +32,7 @@ Initialize iCommands
 $ iinit
 ```
 
-Enter your iRODS password when prompted (`nwmReader`). 
+Enter your iRODS password when prompted (`nwmreader`). 
 
 
 ## Test the Configuration
@@ -56,19 +56,28 @@ Change Directories
 
 ```
 $ icd /nwmZone/home/nwm/data/medium_range
+  C- /nwmZone/home/nwm/data/analysis_assim
+  C- /nwmZone/home/nwm/data/fe_analysis_assim
+  C- /nwmZone/home/nwm/data/forcing_analysis_assim
+  C- /nwmZone/home/nwm/data/forcing_medium_range
+  C- /nwmZone/home/nwm/data/forcing_short_range
+  C- /nwmZone/home/nwm/data/long_range
+  C- /nwmZone/home/nwm/data/medium_range
+  C- /nwmZone/home/nwm/data/short_range
+  C- /nwmZone/home/nwm/data/usgs_timeslices
 ```
-
 
 Copy a file to your local system  
 
 ```
-$ iget ????
+$ iget /nwmZone/home/nwm/data/medium_range/20170806/nwm.t18z.medium_range.channel_rt.f240.conus.nc
 ```
 
 Verify that the file exists on your local machine  
 
 ```
-$ ls 
+$ ls *.nc
+nwm.t18z.medium_range.channel_rt.f240.conus.nc
 ```
 
 ## Inspect NWM data
