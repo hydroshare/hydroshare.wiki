@@ -2,8 +2,7 @@ This guide is designed to get users quickly up-to-speed on using basic iRODS ico
 
 
 ## Install and Initialize iRODs iCommands
-HydroShare maintains a readonly archive of National Water Model forcasts (moving window of ~5 weeks) using an implementation of the iRODs distributed file system.  To access these data, you first need to install the iRODs iCommands, and initialize them on your system.
-
+HydroShare maintains a readonly archive of National Water Model forecasts (moving window of ~5 weeks) using an implementation of the iRODs distributed file system.  To access these data, you first need to install the iRODs iCommands, and then initialize them on your system.  Installation instructions for iCommands can be found [here](https://pods.iplantcollaborative.org/wiki/display/DS/Setting+Up+iCommands).
 
 Create the iRODs environment directory and configure it to connect to HydroShare iRODs:  
 
