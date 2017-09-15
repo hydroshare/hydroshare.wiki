@@ -90,7 +90,7 @@ $ python
 >>> import netCDF4 as nc
 
 # load the first NWM outut file into memory
->>> data = nc.Dataset("nwm.t00z.medium_range.channel_rt.f003.conus.nc")
+>>> data = nc.Dataset("nwm.t18z.medium_range.channel_rt.f240.conus.nc")
 
 # interrogate dimensions
 >>> data.dimensions.keys()
@@ -112,3 +112,8 @@ reference_time
 
 ## Visualize NWM Data
 
+Use ncview (installation [here](http://meteora.ucsd.edu/~pierce/ncview_home_page.html)) to visualize the data we downloaded.
+
+```
+$ ncview nwm.t18z.medium_range.channel_rt.f240.conus.nc
+```
