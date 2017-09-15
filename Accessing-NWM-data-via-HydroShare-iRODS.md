@@ -9,14 +9,20 @@ Create the iRODs environment directory and configure it to connect to HydroShare
 ```
 $ cd ~
 $ mkdir .irods
-$ echo     {
-     "irods_host": "nwm.renci.org",
-     "irods_zone_name": "nwmZone",
-     "irods_port": 1247,
-     "irods_user_name": "nwm-reader",
-     "irods_home": "/nwmZone/home/nwm/data"
-    } > .irods/irods_environment.json:w
+$ echo "{
+     \"irods_host\": \"nwm.renci.org\",
+     \"irods_zone_name\": \"nwmZone\",
+     \"irods_port\": 1247,
+     \"irods_user_name\": \"nwm-reader\",
+     \"irods_home\": \"/nwmZone/home/nwm/data\"
+    } > .irods/irods_environment.json
      
+# echo " this is line one
+> this is line two
+> this is line thre
+> rats, spelling is off" > file.txt
+
+
 ```
 
 
