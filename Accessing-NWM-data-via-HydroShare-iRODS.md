@@ -16,11 +16,7 @@ $ echo "{
      \"irods_user_name\": \"nwm-reader\",
      \"irods_home\": \"/nwmZone/home/nwm/data\"
     }" > .irods/irods_environment.json
-     
-# echo " this is line one
-> this is line two
-> this is line thre
-> rats, spelling is off" > file.txt
+    
 
 
 ```
