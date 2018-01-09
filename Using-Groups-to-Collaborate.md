@@ -1,4 +1,4 @@
-Groups on HydroShare are designed to support the research process through efficient sharing processes of private, discoverable, and public groups.  
+Groups on HydroShare enable collaboration among members of research groups by facilitating collective ownership of HydroShare resources. Groups are similar to resources in that they can be public, discoverable or private.  
 
 Before initiating a group, 
 1. Decide who will manage and 'own' the responsibility of email communications with the group. 
@@ -10,4 +10,4 @@ Public - Any user can find the group and see who has membership.
 Discoverable - Any user can find this group, but membership information is hidden.
 Private - Only users who are invited members can find this group. 
 
-4. Find a photo. This infographic appears as a icon or visual label that contributes to the brand identity of the group. 
+4. Find a photo. This logo appears as a icon or visual label that contributes to the brand identity of the group. 
