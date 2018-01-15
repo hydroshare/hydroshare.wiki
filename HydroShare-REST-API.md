@@ -1,5 +1,7 @@
 # HydroShare REST API
 
+*Note:* This documentation is deprecated in favor of the [interactive Swagger-basedAPI documentation](hydroshare.org/hsapi).
+
 Contents:
 - [Design document](#design-document)
 - [Implemented REST end points](#implemented-rest-end-points)
