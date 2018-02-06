@@ -54,6 +54,8 @@ Adding remote option from the small gear icon in the upper right corner of the p
     
     <img src="images/hs-dev-pycharm-debug/project-interpreter-1.png" width="700" style="float:left">
     
+    - Python interpreter path = "/usr/local/bin/python"
+    - PyCharm helpers path = "/hydroshare/.pycharm_helpers"
     - Press "OK"
     
     <img src="images/hs-dev-pycharm-debug/project-interpreter-2.png" width="600" style="float:left">
