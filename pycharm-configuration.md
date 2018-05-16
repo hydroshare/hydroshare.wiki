@@ -2,8 +2,6 @@ This document is part of the [Hydroshare Developers' Guide](developers-guide).
 
 **NOTE** Screenshots may not exactly match with current settings
 
-The following has been written with the assumption that you're using the [hydrodev VM](virtualbox-and-the-hydrodev-vm) and have shared the **hydroshare** and **pycharm-debug** folders from your host machine as outlined in [virtualbox shared folders](virtualbox-shared-folders).
-
 ## PyCharm configuration and debugging
 
 Ensure that you already have a running instance of HydroShare and that it is up and ready to receive connections.
@@ -21,14 +19,14 @@ From the PyCharm Preferences Panel (Settings on Windows)
         <img src="images/hs-dev-pycharm-debug/deployment-server-1.png" width="700" style="float:left">
         
     - Connection tab
-        - SFTP host: **192.168.59.101** (IP of the hydrodev VM)
+        - SFTP host: **localhost** (Assuming you're running docker and pycharm on the same machine)
         - Port: **1338**
         - Root path: **/hydroshare**
         - Username: **hydro-service** (previously this was username:docker)
         - Auth type: **password**
         - Password: **docker**
         - Save password: **checked**
-        - Web server root URL: **http://192.168.59.101:8000** (your IP may vary)
+        - Web server root URL: **http://localhost**
         - Press "Test SFTP Connection"
         
         <img src="images/hs-dev-pycharm-debug/test-connection.png" width="300" style="float:left">
