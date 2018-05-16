@@ -28,19 +28,6 @@ From the PyCharm Preferences Panel (Settings on Windows)
         - Save password: **checked**
         - Web server root URL: **http://localhost**
         - Press "Test SFTP Connection"
-        
-        <img src="images/hs-dev-pycharm-debug/test-connection.png" width="300" style="float:left">
-        
-        - Choose the "Mappings" tab
-        
-        <img src="images/hs-dev-pycharm-debug/deployment-server-2.png" width="700" style="float:left">
-        
-    - Mappings tab
-        - Local Path: **/PATH/TO/LOCAL/REPOSITORY** (should already be correct)
-        - Deployment Path: **/hydroshare**
-        - Apply
-        
-        <img src="images/hs-dev-pycharm-debug/deployment-server-3.png" width="700" style="float:left">
  
 ### Configure the Project Interpreter        
 
@@ -52,7 +39,6 @@ Adding remote option from the small gear icon in the upper right corner of the p
     
     <img src="images/hs-dev-pycharm-debug/project-interpreter-1.png" width="700" style="float:left">
     
-    - TODO - update image to reflect new paths
     - Python interpreter path = "/usr/local/bin/python"
     - PyCharm helpers path = "/hydroshare/.pycharm_helpers"
     - Press "OK"
