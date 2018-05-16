@@ -17,11 +17,8 @@ Thus it is extremely difficult to build a deployment of HydroShare for developme
 
 ## Where to Begin
 
-The easiest way to begin with HydroShare development is to download VirtualBox and the VirtualBox image of HydroShare. Follow the instructions below to create a running HydroShare deployment within VirtualBox that contains all of the docker containers HydroShare needs to run (without data). 
+The easiest way to begin with HydroShare development is to use Docker. Follow the instructions on the [README](https://github.com/hydroshare/hydroshare/blob/develop/README.md#install) of the HydroShare repository to get docker installed and setup for HydroShare.
 
-* [VirtualBox, the hydrodev VM, and configuration](virtualbox-and-the-hydrodev-vm)
-    * [Build "recipe" for the hydrodev VM](hydrodev-recipe)
-* [Setting up Shared folders between the host and hydrodev](virtualbox-shared-folders) 
 * [Using hsctl: the HydroShare control script](running-hydroshare)
 * [PyCharm configuration and remote debugging](pycharm-configuration) 
 * [Policies & Procedures](Policies-&-Procedures)
