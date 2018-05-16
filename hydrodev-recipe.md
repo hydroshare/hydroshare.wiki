@@ -1,3 +1,5 @@
+# Deprecated
+
 This document is part of the [Hydroshare Developers' Guide](developers-guide).
 
 ## hydrodev image "recipe"
