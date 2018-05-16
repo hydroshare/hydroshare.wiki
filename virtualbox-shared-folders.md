@@ -1,3 +1,4 @@
+# DEPRECATED
 This document is part of the [Hydroshare Developers' Guide](developers-guide).
 
 ### Shared folders from host to guest in VirtualBox
