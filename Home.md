@@ -9,6 +9,7 @@ Welcome to the Hydroshare wiki! Hydroshare is a online collaboration for sharing
 * [[Server troubleshooting]]
 * [NFIE: Getting Started With HydroShare, iRODS, and NFIE](getting_started_with_irods_and_nfie)
 * [Team and Managing Issues](Team-and-Managers-for-Issues)
+* [Knowledge Management](Knowledge-Management)
 
 [Git/Github primer](git_overview_for_hydroshare)
 
