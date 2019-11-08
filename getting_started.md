@@ -1,68 +1,9 @@
-# Getting Started with HydroShare
+# Setting up Local Developer Environment
 
-The HydroShare code is meant to be run by developers in a local Linux development environment making use of [Docker](https://docs.docker.com) and [docker-compose](https://docs.docker.com/compose/install/).
+https://docs.google.com/document/d/1_8ClNiIBVSEI3jY4UJKOWrV6uwKilKug-69LoVizezk/edit?ts=5d9e54b8#heading=h.7bjq8wfcap0
 
-A predefined Lubuntu image has been created in [VirtualBox](https://www.virtualbox.org) and is available for download here: [hydrodev-lubuntu-MM-DD-YYYY-vbox.ova](http://distribution.hydroshare.org/public_html/). 
-
-- Use the most recent MM-DD-YYY image if there are multiples listed
-- This image is updated from time to time, but it is the developer's responsibility to keep the VM in good running order once they've installed it locally.
-
-The **hydrodev** VM is distributed as a *VirtualBox Appliance* and can be installed by choosing `File > Import Appliance` from the VirtualBox menu.
-
-A predefined user named `hydro` with sudo rights has been designated as the default user.
-
-- User: **hydro**
-- Password: **hydro**
-
-## Running HydroShare
-
-The hydroshare code is configured with the assumption that the developer is using the **hydrodev** VM and will be operating as user **hydro** from the `/home/hydro` directory.
-
-A new installation would first require the cloning of the hydroshare repository.
-
-```bash
-hydro@hydro-VirtualBox:~$ cd /home/hydro/
-hydro@hydro-VirtualBox:~$ git clone https://github.com/hydroshare/hydroshare.git
-Cloning into 'hydroshare'...
-remote: Counting objects: 15029, done.
-remote: Compressing objects: 100% (169/169), done.
-remote: Total 15029 (delta 76), reused 0 (delta 0), pack-reused 14856
-Receiving objects: 100% (15029/15029), 50.64 MiB | 27.23 MiB/s, done.
-Resolving deltas: 100% (10077/10077), done.
-Checking connectivity... done.
-hydro@hydro-VirtualBox:~$ cd hydroshare/
-```
-The developer should base any work they do from the develop branch as follows.
-
-```bash
-hydro@hydro-VirtualBox:~/hydroshare$ git checkout develop
-Branch develop set up to track remote branch develop from origin.
-Switched to a new branch 'develop'
-hydro@hydro-VirtualBox:~/hydroshare$ git checkout -b 123-my-development-branch
-Switched to a new branch '123-my-development-branch'
-```
-At this point the developer could deploy the base hydroshare code in hydrodev using the `hsctl` script.
-
-```bash
-hydro@hydro-VirtualBox:~/hydroshare$ ./hsctl rebuild --db
-...
-Operations to perform:
-  Synchronize unmigrated apps: debug_toolbar, galleries, irods_browser_app, accounts, conf, rest_framework, forms, gis, generic, boot, comments, blog, jquery_ui, crispy_forms, core, hs_metrics, filebrowser_safe, sitemaps, pages, mobile, autocomplete_light, djcelery, widget_tweaks, django_extensions
-  Apply all migrations: redirects, ref_ts, sessions, admin, hs_swat_modelinstance, hs_model_program, sites, auth, hs_geo_raster_resource, theme, contenttypes, hs_tools_resource, ga_resources, hs_app_netCDF, hs_core, django_docker_processes, ga_ows, django_irods, hs_modelinstance, hs_app_timeseries
-Synchronizing apps without migrations:
-  Creating tables...
-  Installing custom SQL...
-  Installing indexes...
-Running migrations:
-  No migrations to apply.
-```
-
-When the build is finished the developer would be able to access the running hydroshare site at [http://localhost:8000/](http://localhost:8000/)
-
-A single administrative user is included with the django deployment of HydroShare.
-
-- username: **admin**
-- password: **default**
+LEGACY INFORMATION: (deprecated by above link, preserved for historical record):
+the information below is deprecated and not functional in the current local developer setup. Some items may have been carried over, so this information can be a good starting point for troubleshooting and historical settings.
 
 ### hsctl
 
