@@ -4,7 +4,9 @@ The Official Setup is here:
 
 https://docs.google.com/document/d/1_8ClNiIBVSEI3jY4UJKOWrV6uwKilKug-69LoVizezk/edit?ts=5d9e54b8#heading=h.7bjq8wfcap0
 
-----------
+
+***
+
 
 LEGACY INFORMATION: (deprecated by above link, preserved for historical record):
 the information below is deprecated and not functional in the current local developer setup. Some items may have been carried over, so this information can be a good starting point for troubleshooting and historical settings.
