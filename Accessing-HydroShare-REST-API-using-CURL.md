@@ -27,10 +27,10 @@ REAL_WEBAPP_URL must be exactly the same string as you register Aoauth. This cal
 
 App A can store above properties in its web session. Do NOT store them in DB. The access token is what we need to access REST API.
 
-# Group Whitelisting
-You may use a HydroShare group to limit access to your web app to those who belong to a group you moderate.  This is helpful if you have limited resources and can't make it available to all HydroShare users, or to reduce abuse of your system by only allowing trusted users you have vetted.
+# Group Authentication
+You may limit access to your web app to vetted members of a HydroShare group. When a group is authorized with your app, it provides a "whitelist," granting access to all group members. In this manner, you can moderate access if you have limited resources, if the app should not be available to all HydroShare users, or to prevent abuse of your system.
 
-Register an application following the instructions above.  Create a group and note the group id found as the last path parameter in the url of the group's page (i.e. for https://www.hydroshare.org/group/83, the group id would be 83).  
+To implement group authentication, register an application following the instructions above. Identify the HydroShare group to authorize (you may need to create a group and add trusted users). On the url of the group landing page, note the group id in the last path parameter (e.g., for https://www.hydroshare.org/group/83, the group id would be 83).  
 
 Now replace the Oauth url: 
 
@@ -40,7 +40,7 @@ with the url below, replacing GROUP_ID with the id of the group you created.
 
 `https://www.hydroshare.org/o/groupauthorize/GROUP_ID?response_type=code&client_id=YOUR_CLIENT_ID&state=ENCODED_CALLBACK_APP_URL`
 
-Once you've done the above, when a user authenticates within your webapp, HydroShare will check if the user belongs to the group.  If the user belongs to the group, the authentication will complete just as before with the instructions above.  If the user does not belong to the group, the user will be redirected to the group home page, where they may request to join.  Visit the Group help pages to learn how to manage a group.  https://help.hydroshare.org/participation-and-collaboration/group-membership/
+Once the group authorization is added, when a user authenticates within the webapp, HydroShare will check whether the user belongs to the group. If so, the authentication will complete as before. If the user does not belong to the group, they will be redirected to the group home page, where they may request to join. Visit the Group help pages to learn how to manage a group. https://help.hydroshare.org/participation-and-collaboration/group-membership/
 
 # REST API access
 ## userInfo
